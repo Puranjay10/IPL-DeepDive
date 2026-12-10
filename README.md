@@ -120,10 +120,31 @@ The published dashboard is also available through the live dashboard link above.
 - Advanced player comparison and matchup recommendations.
 - Deeper performance analysis across IPL seasons.
 
+
+## Data Sources & Attribution
+
+### 1. IPL Ball-by-Ball Match Data
+The original IPL match and delivery data used in this project was obtained from [Cricsheet](https://cricsheet.org/).
+
+- Format: JSON
+- Usage: Ball-by-ball analysis, batting and bowling statistics, team performance, venue analysis, and player matchups.
+- Licence: [Open Data Commons Attribution License (ODC-By 1.0)](https://opendatacommons.org/licenses/by/1.0/).
+
+The processed datasets, analytical tables, and dashboard visualizations are derived from this original match data.
+
+**Attribution:** Match data provided by [Cricsheet](https://cricsheet.org/), licensed under ODC-By 1.0.
+
+### 2. Player Metadata
+Player metadata was obtained from the [`mavaali/cricket-mcp`](https://github.com/mavaali/cricket-mcp) repository.
+
+The metadata was used to enrich player records with attributes such as batting style, bowling style, playing role, and player identifiers.
+
+The original metadata file is retained locally as `data/reference/player_meta_cricketdata.csv`.
+
+
 ## Author
 
 **Puranjay Kapoor**  
 B.Tech Computer Science and Engineering  
-VIT Bhopal
 
 [GitHub](https://github.com/) · [LinkedIn](https://www.linkedin.com/in/puranjay-kapoor-06a3a52ab/)
