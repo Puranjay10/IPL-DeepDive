@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "66d0974b1f6635e6eb9d",
+  "position": {
+    "x": 24,
+    "y": 150,
+    "z": 0,
+    "height": 125,
+    "width": 288,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics batter_innings"
+                    }
+                  },
+                  "Property": "Batting Runs"
+                }
+              },
+              "queryRef": "ipl_analytics batter_innings.Batting Runs",
+              "nativeQueryRef": "Batting Runs",
+              "displayName": "Total Runs"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ipl_analytics batter_innings"
+                  }
+                },
+                "Property": "Batting Runs"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "076764b67baa40adb9e3",
+  "position": {
+    "x": 656,
+    "y": 150,
+    "z": 100,
+    "width": 608,
+    "height": 125,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bowler vs Batter Hand"
+                    }
+                  },
+                  "Property": "Bowler Economy by Hand"
+                }
+              },
+              "queryRef": "Bowler vs Batter Hand.Bowler Economy by Hand",
+              "nativeQueryRef": "Bowler Economy by Hand",
+              "displayName": "Economy"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Bowler vs Batter Hand.Bowler Economy by Hand"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

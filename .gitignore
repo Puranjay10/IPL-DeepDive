@@ -1,0 +1,47 @@
+﻿# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Jupyter temporary files
+*.tmp
+
+# Raw datasets
+data/raw/
+data/processed/deliveries.csv
+data/processed/ipl_deliveries.csv
+
+# Power BI local cache and settings
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/.pbi/editorSettings.json
+
+# Power BI backups
+**/backups/
+**/*Backup*/
+**/*backup*/
+powerbi_backups/
+powerbi_backup_*/
+powerbi_pre_*/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Additional Power BI backup and temporary files
+**/*backup*.json
+**/*before*.json
+**/*.bak
+**/*.damaged.*
+
+# Power BI exports and logs
+*.pbix
+*.pbit
+*.log

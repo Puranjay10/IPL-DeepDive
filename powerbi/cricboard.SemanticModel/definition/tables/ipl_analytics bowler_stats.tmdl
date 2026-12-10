@@ -1,0 +1,182 @@
+table 'ipl_analytics bowler_stats'
+	lineageTag: 31214d3a-8787-425a-8a2e-c4f8105e6d00
+
+	column bowler
+		dataType: string
+		lineageTag: 54f6a0d6-736e-4019-abc0-cac4b664fb91
+		summarizeBy: none
+		sourceColumn: bowler
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: 18d46a19-7100-4fbe-b319-356b400b6039
+		summarizeBy: sum
+		sourceColumn: runs_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column wickets
+		dataType: int64
+		formatString: 0
+		lineageTag: 362496d4-36d2-47bc-8079-63cf4b06eb20
+		summarizeBy: sum
+		sourceColumn: wickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 5c31bbf1-95df-4da3-9914-3ae8e811519c
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column deliveries
+		dataType: int64
+		formatString: 0
+		lineageTag: 925e5ed9-a846-4aec-bd6d-f9a47e59fa35
+		summarizeBy: sum
+		sourceColumn: deliveries
+
+		annotation SummarizationSetBy = Automatic
+
+	column overs
+		dataType: double
+		lineageTag: 4a427f96-4407-4d2a-a7e8-ec40441fdd93
+		summarizeBy: sum
+		sourceColumn: overs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column economy
+		dataType: double
+		lineageTag: 4d3a5832-766f-4079-99d5-598cc3158275
+		summarizeBy: sum
+		sourceColumn: economy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column bowling_average
+		dataType: double
+		lineageTag: 39dc92a0-0dbb-4210-8bf6-733796640c7e
+		summarizeBy: sum
+		sourceColumn: bowling_average
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column bowling_strike_rate
+		dataType: double
+		lineageTag: af6bdd19-3f6e-4ea5-ae6d-846ed1679d23
+		summarizeBy: sum
+		sourceColumn: bowling_strike_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dot_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 8bdbeec1-feb5-44e2-a973-5823bbb800fa
+		summarizeBy: sum
+		sourceColumn: dot_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column dot_ball_percentage
+		dataType: double
+		lineageTag: c69778ca-9f3f-443f-bc14-c33bd07cf60d
+		summarizeBy: sum
+		sourceColumn: dot_ball_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fours_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: e64a6684-3053-441b-902f-ecb4680b63a3
+		summarizeBy: sum
+		sourceColumn: fours_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column sixes_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: 26958eae-c391-413a-b069-d973d25b8e32
+		summarizeBy: sum
+		sourceColumn: sixes_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column boundary_runs_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: bcb4ac96-d0c9-46d2-9d77-72ec65bdb1b3
+		summarizeBy: sum
+		sourceColumn: boundary_runs_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column boundary_concession_percentage
+		dataType: double
+		lineageTag: 448f4ddc-cea5-4baf-817f-20bf31e07c13
+		summarizeBy: sum
+		sourceColumn: boundary_concession_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column boundary_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 7692caa5-c771-43f9-9b8c-18e8722b7026
+		summarizeBy: sum
+		sourceColumn: boundary_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column boundary_frequency
+		dataType: double
+		lineageTag: 036acbd0-f3dc-4080-beed-a0a960a708cd
+		summarizeBy: sum
+		sourceColumn: boundary_frequency
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column maiden_overs
+		dataType: int64
+		formatString: 0
+		lineageTag: ecbd4b05-c140-4592-a84c-9567d8ccffbb
+		summarizeBy: sum
+		sourceColumn: maiden_overs
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics bowler_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_bowler_stats = Source{[Schema="ipl_analytics",Item="bowler_stats"]}[Data]
+				in
+				    ipl_analytics_bowler_stats
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,105 @@
+table 'ipl_analytics phase_batting_stats'
+	lineageTag: 99c0aee5-4d4f-4aaa-8040-5950a5886f9c
+
+	column phase
+		dataType: string
+		lineageTag: b26ea68a-2a6d-4ac1-97d3-c3ad0ce45c93
+		summarizeBy: none
+		sourceColumn: phase
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: 5f3c05b7-38ab-4b58-9c90-961a0aa30741
+		summarizeBy: sum
+		sourceColumn: total_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column batter_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: b90877b9-1fe8-4049-b44c-96f0a3398dc8
+		summarizeBy: sum
+		sourceColumn: batter_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column boundary_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: 66c155bc-d118-446d-a4d5-04300c35b96a
+		summarizeBy: sum
+		sourceColumn: boundary_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column fours
+		dataType: int64
+		formatString: 0
+		lineageTag: f158723e-e2b1-479b-b3f8-104ce51791a4
+		summarizeBy: sum
+		sourceColumn: fours
+
+		annotation SummarizationSetBy = Automatic
+
+	column sixes
+		dataType: int64
+		formatString: 0
+		lineageTag: b04c0f2f-b741-4669-85a6-e07d8a4fb3c1
+		summarizeBy: sum
+		sourceColumn: sixes
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 1aea80af-fc34-4959-88d6-bb87c430cfd1
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column dot_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: d685db1c-3e53-4894-8708-28b6bd70d833
+		summarizeBy: sum
+		sourceColumn: dot_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column run_rate
+		dataType: double
+		lineageTag: a268fc23-af9f-4236-b37c-dfd28ce20700
+		summarizeBy: sum
+		sourceColumn: run_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dot_ball_percentage
+		dataType: double
+		lineageTag: ebe99591-fd74-47a6-89ac-77458b792b52
+		summarizeBy: sum
+		sourceColumn: dot_ball_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'ipl_analytics phase_batting_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_phase_batting_stats = Source{[Schema="ipl_analytics",Item="phase_batting_stats"]}[Data]
+				in
+				    ipl_analytics_phase_batting_stats
+
+	annotation PBI_ResultType = Table
+

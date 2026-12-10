@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "4ac1cbae80c04bbc9935",
+  "position": {
+    "x": 1272,
+    "y": 150,
+    "z": 400,
+    "height": 125,
+    "width": 288,
+    "tabOrder": 400
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics venue_dashboard"
+                    }
+                  },
+                  "Property": "Venue Avg First Innings Score"
+                }
+              },
+              "queryRef": "ipl_analytics venue_dashboard.Venue Avg First Innings Score",
+              "nativeQueryRef": "Venue Avg First Innings Score",
+              "displayName": "Avg 1st Innings"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ipl_analytics venue_dashboard"
+                  }
+                },
+                "Property": "Venue Avg First Innings Score"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

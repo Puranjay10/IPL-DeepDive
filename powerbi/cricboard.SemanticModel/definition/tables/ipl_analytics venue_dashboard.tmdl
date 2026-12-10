@@ -1,0 +1,138 @@
+table 'ipl_analytics venue_dashboard'
+	lineageTag: 0dac851d-fe36-45a6-ae6c-32660464e08c
+
+	measure 'Venue Matches' = SUM('ipl_analytics venue_dashboard'[matches])
+		formatString: #,0
+		lineageTag: 7b9b9b1f-8df4-48cb-b16e-c316358e8e32
+
+	measure 'Venue Decided Matches' = SUM('ipl_analytics venue_dashboard'[decided_matches])
+		formatString: #,0
+		lineageTag: a451eaac-e07c-46e3-84ca-7c32af18d8af
+
+	measure 'Venue Count' = COUNTROWS('ipl_analytics venue_dashboard')
+		formatString: #,0
+		lineageTag: a4461dc2-5056-4edb-8802-29f493ac4968
+
+	measure 'Venue Avg First Innings Score' = AVERAGE('ipl_analytics venue_dashboard'[avg_first_innings_score])
+		formatString: 0.0
+		lineageTag: d1603bd3-982c-4e6c-a67a-2af9c1b9bde3
+
+	measure 'Venue Batting First Win Percentage' = AVERAGE('ipl_analytics venue_dashboard'[batting_first_win_pct])
+		formatString: 0.0
+		lineageTag: 0ea6e6a6-f40d-4353-8aaf-a9e2f31b9665
+
+	measure 'Venue Chasing Win Percentage' = AVERAGE('ipl_analytics venue_dashboard'[chasing_win_pct])
+		formatString: 0.0\%
+		lineageTag: 3a7ba3c0-4feb-4f51-b2da-23f152accb70
+
+	measure 'Venue Toss Winner Win Percentage' = AVERAGE('ipl_analytics venue_dashboard'[toss_winner_win_pct])
+		formatString: 0.0
+		lineageTag: 73f0b8f8-c28a-40c3-a936-29384d5d0c25
+
+	column venue
+		dataType: string
+		lineageTag: eb21715c-ebf5-45de-b2e3-a4f527c42534
+		summarizeBy: none
+		sourceColumn: venue
+
+		annotation SummarizationSetBy = Automatic
+
+	column matches
+		dataType: int64
+		lineageTag: 1b095525-38dc-424c-83d3-8b5c3f1cc5a0
+		summarizeBy: sum
+		sourceColumn: matches
+
+		annotation SummarizationSetBy = Automatic
+
+	column decided_matches
+		dataType: int64
+		lineageTag: b8ff0a11-35f7-4b48-9f00-1e22d887e72f
+		summarizeBy: sum
+		sourceColumn: decided_matches
+
+		annotation SummarizationSetBy = Automatic
+
+	column batting_first_wins
+		dataType: int64
+		lineageTag: 97f7a51b-3a3e-4107-8f54-4f5cfb9104c4
+		summarizeBy: sum
+		sourceColumn: batting_first_wins
+
+		annotation SummarizationSetBy = Automatic
+
+	column chasing_wins
+		dataType: int64
+		lineageTag: 11275ec2-189b-4b28-ac5d-0d5dc72cd06b
+		summarizeBy: sum
+		sourceColumn: chasing_wins
+
+		annotation SummarizationSetBy = Automatic
+
+	column toss_winner_matches_won
+		dataType: int64
+		lineageTag: a9bc4592-726d-411a-b9ec-31aaf0ea6f6a
+		summarizeBy: sum
+		sourceColumn: toss_winner_matches_won
+
+		annotation SummarizationSetBy = Automatic
+
+	column avg_first_innings_score
+		dataType: double
+		lineageTag: a915e095-e05b-4a0c-9cc4-93881c9698dd
+		summarizeBy: sum
+		sourceColumn: avg_first_innings_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column batting_first_win_pct
+		dataType: double
+		lineageTag: 5bc22c68-c6d0-4c47-98fd-1b0e191c2ff5
+		summarizeBy: sum
+		sourceColumn: batting_first_win_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column chasing_win_pct
+		dataType: double
+		lineageTag: 6d51fc24-cf72-47a6-88f9-6bdfdcde4c31
+		summarizeBy: sum
+		sourceColumn: chasing_win_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column toss_winner_win_pct
+		dataType: double
+		lineageTag: 8bf25e74-51d6-498c-be28-86480d93cd75
+		summarizeBy: sum
+		sourceColumn: toss_winner_win_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column venue_match_rank
+		dataType: int64
+		lineageTag: 87359aac-49bd-4877-ba87-bf88cec08417
+		summarizeBy: sum
+		sourceColumn: venue_match_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column sample_group
+		dataType: string
+		lineageTag: 33cff0ff-5d89-472e-b2d8-81113bdaf400
+		summarizeBy: none
+		sourceColumn: sample_group
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics venue_dashboard' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    DashboardTable = Source{[Schema="ipl_analytics",Item="venue_dashboard"]}[Data]
+				in
+				    DashboardTable
+
+	annotation PBI_ResultType = Table
+

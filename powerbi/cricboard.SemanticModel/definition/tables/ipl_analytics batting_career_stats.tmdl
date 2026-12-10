@@ -1,0 +1,266 @@
+table 'ipl_analytics batting_career_stats'
+	lineageTag: 7bacb6dc-66bf-42a2-9404-1018b5566b8f
+
+	column batter
+		dataType: string
+		lineageTag: cd517107-aaf0-45f4-87b3-9ae7b12d6b99
+		summarizeBy: none
+		sourceColumn: batter
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: 5a0b6b7f-c2d3-46e9-bc02-ae0a309c86c8
+		summarizeBy: sum
+		sourceColumn: total_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column seasons_played
+		dataType: int64
+		formatString: 0
+		lineageTag: ba6c756e-4ee7-49a9-a08f-3ff900f04a31
+		summarizeBy: sum
+		sourceColumn: seasons_played
+
+		annotation SummarizationSetBy = Automatic
+
+	column innings
+		dataType: int64
+		formatString: 0
+		lineageTag: e7af5257-0fa3-4ed8-ba2e-81e75ab20edc
+		summarizeBy: sum
+		sourceColumn: innings
+
+		annotation SummarizationSetBy = Automatic
+
+	column balls_faced
+		dataType: int64
+		formatString: 0
+		lineageTag: 2c1a04f7-3bfc-4542-81af-5675eb1eb11b
+		summarizeBy: sum
+		sourceColumn: balls_faced
+
+		annotation SummarizationSetBy = Automatic
+
+	column dismissals
+		dataType: int64
+		formatString: 0
+		lineageTag: 145b5671-ebdf-43f5-87c7-309aacd98efb
+		summarizeBy: sum
+		sourceColumn: dismissals
+
+		annotation SummarizationSetBy = Automatic
+
+	column highest_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 8265be0d-add0-4460-a42a-3c0045602115
+		summarizeBy: sum
+		sourceColumn: highest_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column scores_30_plus
+		dataType: int64
+		formatString: 0
+		lineageTag: 758a2ace-5e98-4e6c-a000-de7a39bd3868
+		summarizeBy: sum
+		sourceColumn: scores_30_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column scores_50_plus
+		dataType: int64
+		formatString: 0
+		lineageTag: 5c950858-56bd-4a73-82be-41e33efee5c6
+		summarizeBy: sum
+		sourceColumn: scores_50_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	column centuries
+		dataType: int64
+		formatString: 0
+		lineageTag: 863cdc1b-b068-486e-9920-ce638c1e5f97
+		summarizeBy: sum
+		sourceColumn: centuries
+
+		annotation SummarizationSetBy = Automatic
+
+	column ducks
+		dataType: int64
+		formatString: 0
+		lineageTag: 4fc25e32-2713-4987-a23f-908fbd2f9d97
+		summarizeBy: sum
+		sourceColumn: ducks
+
+		annotation SummarizationSetBy = Automatic
+
+	column fours
+		dataType: double
+		lineageTag: 84c53e78-6614-46a4-a4e9-ddd3c73c5757
+		summarizeBy: sum
+		sourceColumn: fours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column sixes
+		dataType: double
+		lineageTag: b0abc7bf-03e5-4763-8396-174dcf4652ed
+		summarizeBy: sum
+		sourceColumn: sixes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column boundary_runs
+		dataType: double
+		lineageTag: 7630a9e7-aeb7-4d63-ae8f-8b198732860d
+		summarizeBy: sum
+		sourceColumn: boundary_runs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column running_runs
+		dataType: double
+		lineageTag: feca8ed5-9e2e-49f4-a45d-331b434e92e0
+		summarizeBy: sum
+		sourceColumn: running_runs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dot_balls
+		dataType: double
+		lineageTag: e2b3d7cb-de89-4b48-913b-0173facd9f31
+		summarizeBy: sum
+		sourceColumn: dot_balls
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column batting_average
+		dataType: double
+		lineageTag: 61882d0a-762c-40fd-a268-05e112b413e2
+		summarizeBy: sum
+		sourceColumn: batting_average
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column strike_rate
+		dataType: double
+		lineageTag: e2a79c9d-1ed5-42bb-ac10-78a85a8fbc1c
+		summarizeBy: sum
+		sourceColumn: strike_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column runs_per_innings
+		dataType: double
+		lineageTag: 45b27544-0df1-4754-acf6-4bcb61f0dcc5
+		summarizeBy: sum
+		sourceColumn: runs_per_innings
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column boundary_percentage
+		dataType: double
+		lineageTag: 983553ab-078a-4423-a860-c66449615ee9
+		summarizeBy: sum
+		sourceColumn: boundary_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dot_ball_percentage
+		dataType: double
+		lineageTag: d0913310-d2c4-41be-be69-a8b10f5825aa
+		summarizeBy: sum
+		sourceColumn: dot_ball_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column runs_std_dev
+		dataType: double
+		lineageTag: 0f003819-6c48-4701-ad01-dfede8bd45db
+		summarizeBy: sum
+		sourceColumn: runs_std_dev
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column median_runs
+		dataType: double
+		lineageTag: 9704378f-b33b-4a25-899e-f587b44541ee
+		summarizeBy: sum
+		sourceColumn: median_runs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column minimum_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 94a8ff17-367e-48a3-902a-9b71a626e63c
+		summarizeBy: sum
+		sourceColumn: minimum_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column innings_0_to_9
+		dataType: int64
+		formatString: 0
+		lineageTag: f22d8f76-ca33-4fe9-b828-9773248ace94
+		summarizeBy: sum
+		sourceColumn: innings_0_to_9
+
+		annotation SummarizationSetBy = Automatic
+
+	column innings_10_to_29
+		dataType: int64
+		formatString: 0
+		lineageTag: b602c3bb-5af2-45fc-a99f-2ff7b347b5fc
+		summarizeBy: sum
+		sourceColumn: innings_10_to_29
+
+		annotation SummarizationSetBy = Automatic
+
+	column innings_30_plus
+		dataType: int64
+		formatString: 0
+		lineageTag: dd8815d3-6a5f-471d-9cc9-d2814e1ea417
+		summarizeBy: sum
+		sourceColumn: innings_30_plus
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics batting_career_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_batting_career_stats = Source{[Schema="ipl_analytics",Item="batting_career_stats"]}[Data]
+				in
+				    ipl_analytics_batting_career_stats
+

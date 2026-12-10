@@ -1,0 +1,165 @@
+table 'ipl_analytics batting_phase_stats'
+	lineageTag: 4fffc8e6-a3d8-48d7-854c-6c6e8728fb12
+
+	column batter
+		dataType: string
+		lineageTag: 24a7788e-e21b-477f-a693-6e0cd25d15b0
+		summarizeBy: none
+		sourceColumn: batter
+
+		annotation SummarizationSetBy = Automatic
+
+	column season
+		dataType: string
+		lineageTag: fc0ac95e-0e23-4713-a772-ae1fc603bf9e
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	column phase
+		dataType: string
+		lineageTag: ed708aa8-921e-4fea-9309-dd85d78f89c7
+		summarizeBy: none
+		sourceColumn: phase
+		sortByColumn: phase_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column innings
+		dataType: int64
+		formatString: 0
+		lineageTag: 78e5bce0-a1e4-4179-a865-69fac081dcaa
+		summarizeBy: sum
+		sourceColumn: innings
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs
+		dataType: double
+		lineageTag: bef2b499-730e-4653-81ba-6a3d3ccee198
+		summarizeBy: sum
+		sourceColumn: runs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column balls_faced
+		dataType: double
+		lineageTag: e60b8614-a5c9-4ec1-b0b4-2ed6736a06de
+		summarizeBy: sum
+		sourceColumn: balls_faced
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column legal_balls
+		dataType: double
+		lineageTag: ec54b160-f618-4080-92f0-3531de5cb000
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column fours
+		dataType: double
+		lineageTag: bf823bdf-af00-4d6f-838b-fed581c5155c
+		summarizeBy: sum
+		sourceColumn: fours
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column sixes
+		dataType: double
+		lineageTag: d5ce2250-d657-4eaa-8653-984ec66f4564
+		summarizeBy: sum
+		sourceColumn: sixes
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column boundary_runs
+		dataType: double
+		lineageTag: 0c2c09cb-2c00-438d-9599-3f8498fbb74c
+		summarizeBy: sum
+		sourceColumn: boundary_runs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dot_balls
+		dataType: double
+		lineageTag: 57404bbe-b1e4-48c2-ad8a-905b7c3e3f69
+		summarizeBy: sum
+		sourceColumn: dot_balls
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column strike_rate
+		dataType: double
+		lineageTag: ec11fb5f-7da0-44b2-9119-c20b8576cd6f
+		summarizeBy: sum
+		sourceColumn: strike_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column running_runs
+		dataType: double
+		lineageTag: 5ecdc577-3556-4d02-b028-a910b8d35d03
+		summarizeBy: sum
+		sourceColumn: running_runs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column boundary_percentage
+		dataType: double
+		lineageTag: 95f47082-8f8e-4173-90a3-3aee830875f8
+		summarizeBy: sum
+		sourceColumn: boundary_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dot_ball_percentage
+		dataType: double
+		lineageTag: 18bcaec5-29f6-4e20-b9b1-6aae52e3c4f2
+		summarizeBy: sum
+		sourceColumn: dot_ball_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column phase_order
+		dataType: int64
+		formatString: 0
+		lineageTag: ca54cd40-0513-4614-97f8-2811b779a56f
+		summarizeBy: none
+		sourceColumn: phase_order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics batting_phase_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_batting_phase_stats = Source{[Schema="ipl_analytics",Item="batting_phase_stats"]}[Data]
+				in
+				    ipl_analytics_batting_phase_stats
+

@@ -1,0 +1,48 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["ipl_analytics bowler_stats","ipl_analytics batter_innings","ipl_analytics chase_progress","ipl_analytics deliveries","ipl_analytics innings_stats","ipl_analytics matches","ipl_analytics matchup_stats","ipl_analytics phase_batting_stats","ipl_analytics phase_bowling_stats","ipl_analytics season_phase_batting_stats","ipl_analytics dim_season","ipl_analytics dim_venue","ipl_analytics season_venue_phase_batting_stats","ipl_analytics dim_batter","ipl_analytics batting_career_stats","ipl_analytics batting_phase_stats","ipl_analytics batting_season_stats","ipl_analytics min_innings_parameter","ipl_analytics bowler_season_stats","ipl_analytics bowler_season_phase","ipl_analytics bowling_approach_stats","ipl_analytics bowler_match_stats","ipl_analytics dim_bowler","ipl_analytics matchup_intelligence","ipl_analytics venue_dashboard","ipl_analytics team_dashboard","Batter vs Bowling Type","Bowler vs Batter Hand"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'ipl_analytics bowler_stats'
+ref table 'ipl_analytics batter_innings'
+ref table 'ipl_analytics chase_progress'
+ref table 'ipl_analytics deliveries'
+ref table 'ipl_analytics innings_stats'
+ref table 'ipl_analytics matches'
+ref table DateTableTemplate_a3f67bf7-906f-43f3-b1aa-45bd3cd1b9d0
+ref table LocalDateTable_2c340591-d2d4-4ae7-b787-1e481aad63bb
+ref table 'ipl_analytics matchup_stats'
+ref table 'ipl_analytics phase_batting_stats'
+ref table 'ipl_analytics phase_bowling_stats'
+ref table 'ipl_analytics season_phase_batting_stats'
+ref table 'ipl_analytics dim_season'
+ref table 'ipl_analytics dim_venue'
+ref table 'ipl_analytics season_venue_phase_batting_stats'
+ref table 'ipl_analytics dim_batter'
+ref table 'ipl_analytics batting_career_stats'
+ref table 'ipl_analytics batting_phase_stats'
+ref table 'ipl_analytics batting_season_stats'
+ref table 'ipl_analytics min_innings_parameter'
+ref table 'ipl_analytics bowler_season_stats'
+ref table 'ipl_analytics bowler_season_phase'
+ref table 'ipl_analytics bowling_approach_stats'
+ref table 'ipl_analytics bowler_match_stats'
+ref table 'ipl_analytics dim_bowler'
+ref table 'ipl_analytics matchup_intelligence'
+ref table 'ipl_analytics venue_dashboard'
+ref table 'ipl_analytics team_dashboard'
+ref table 'Batter vs Bowling Type'
+ref table 'Bowler vs Batter Hand'
+
+ref cultureInfo en-US
+

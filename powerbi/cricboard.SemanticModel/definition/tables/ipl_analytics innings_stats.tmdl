@@ -1,0 +1,145 @@
+table 'ipl_analytics innings_stats'
+	lineageTag: eb330a1e-3ae1-4043-ac7c-ed32b61e699a
+
+	measure 'Innings Runs' = SUM('ipl_analytics innings_stats'[total_runs])
+		formatString: #,0
+		lineageTag: c59392fc-a471-459d-a7f4-b55be21604c2
+
+	measure 'Regular Innings Runs' = CALCULATE(SUM('ipl_analytics innings_stats'[total_runs]), 'ipl_analytics innings_stats'[innings] IN {1, 2})
+		formatString: #,0
+		lineageTag: 10bb992b-8f88-4ed0-ba6e-059d7e2e7216
+
+	column match_id
+		dataType: string
+		lineageTag: da2499e1-9bec-4931-9c06-0951b34c68c3
+		summarizeBy: none
+		sourceColumn: match_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column innings
+		dataType: int64
+		formatString: 0
+		lineageTag: 3e1f7647-c366-41a5-acdd-c9164755ed85
+		summarizeBy: sum
+		sourceColumn: innings
+
+		annotation SummarizationSetBy = Automatic
+
+	column batting_team
+		dataType: string
+		lineageTag: 80faec6a-7fe2-4cb6-a810-aaa68eb66ed3
+		summarizeBy: none
+		sourceColumn: batting_team
+
+		annotation SummarizationSetBy = Automatic
+
+	column batting_team_franchise
+		dataType: string
+		lineageTag: 358849e5-37d8-43ef-8e23-c71c25aeeaed
+		summarizeBy: none
+		sourceColumn: batting_team_franchise
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: cfe9d742-6274-4ed6-9509-f365c7b18540
+		summarizeBy: sum
+		sourceColumn: total_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column batter_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: 6176fa72-bf21-4f3d-a139-68e044916123
+		summarizeBy: sum
+		sourceColumn: batter_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 403cdb2e-3f80-4c27-836e-726c856276a4
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column fours
+		dataType: int64
+		formatString: 0
+		lineageTag: 6407bd16-254c-444e-9ad9-0127b28f5cb0
+		summarizeBy: sum
+		sourceColumn: fours
+
+		annotation SummarizationSetBy = Automatic
+
+	column sixes
+		dataType: int64
+		formatString: 0
+		lineageTag: 982fc5e2-54d5-41fc-a625-28e4eddb10f4
+		summarizeBy: sum
+		sourceColumn: sixes
+
+		annotation SummarizationSetBy = Automatic
+
+	column extras
+		dataType: int64
+		formatString: 0
+		lineageTag: 832f2a87-ef90-4a33-a2cd-1d92d0b9c5f3
+		summarizeBy: sum
+		sourceColumn: extras
+
+		annotation SummarizationSetBy = Automatic
+
+	column overs
+		dataType: double
+		formatString: 0.00
+		lineageTag: 1298cd4e-d12c-480c-b2e6-c58212979289
+		summarizeBy: sum
+		sourceColumn: overs
+
+		annotation SummarizationSetBy = Automatic
+
+	column run_rate
+		dataType: double
+		formatString: 0.00
+		lineageTag: 3cb0a3f2-0fb0-41eb-9f8e-8902a160c11b
+		summarizeBy: none
+		sourceColumn: run_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	column wickets_remaining
+		dataType: int64
+		formatString: 0
+		lineageTag: 8e9565d8-959c-4668-b493-bb8d943f7ed3
+		summarizeBy: sum
+		sourceColumn: wickets_remaining
+
+		annotation SummarizationSetBy = Automatic
+
+	column wickets
+		dataType: int64
+		formatString: 0
+		lineageTag: 45f39ba4-2cf3-436c-b340-34171ce65a46
+		summarizeBy: sum
+		sourceColumn: wickets
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics innings_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_innings_stats = Source{[Schema="ipl_analytics",Item="innings_stats"]}[Data]
+				in
+				    ipl_analytics_innings_stats
+
+	annotation PBI_ResultType = Table
+

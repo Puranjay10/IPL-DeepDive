@@ -1,0 +1,331 @@
+table 'ipl_analytics bowler_season_stats'
+	lineageTag: d3837729-458b-41ad-90e3-a82a7a784a63
+
+	measure 'Bowling Wickets' = SUM('ipl_analytics bowler_season_stats'[wickets])
+		formatString: 0
+		lineageTag: a97263aa-9857-4da8-8afe-2afa33d12c9c
+
+	measure 'Bowling Runs Conceded' = SUM('ipl_analytics bowler_season_stats'[runs_conceded])
+		formatString: 0
+		lineageTag: 3799d725-215d-4f9d-b62f-d17997624f42
+
+	measure 'Bowling Legal Balls' = SUM('ipl_analytics bowler_season_stats'[legal_balls])
+		formatString: 0
+		lineageTag: 11b54484-4f59-46c4-83e9-5b02bb3a8cf6
+
+	measure 'Bowling Average' = DIVIDE([Bowling Runs Conceded], [Bowling Wickets])
+		formatString: 0.00
+		lineageTag: ff9d338e-52c1-42b9-86cf-456ebb1ab686
+
+	measure 'Economy Rate' = DIVIDE([Bowling Runs Conceded] * 6, [Bowling Legal Balls])
+		formatString: 0.00
+		lineageTag: 8127811f-3d61-4dd2-87c5-50a33670c8be
+
+	measure 'Bowling Strike Rate' = DIVIDE([Bowling Legal Balls], [Bowling Wickets])
+		formatString: 0.00
+		lineageTag: 56ad5a54-7f0e-4e5d-94ce-a40aaca56ae2
+
+	measure 'Bowling Dot Balls' = SUM('ipl_analytics bowler_season_stats'[dot_balls])
+		formatString: 0
+		lineageTag: b76eeb13-04ab-48b1-9ba5-af87bc98936d
+
+	measure 'Bowling Dot Ball Percentage' = DIVIDE([Bowling Dot Balls], [Bowling Legal Balls])
+		formatString: 0.0%
+		lineageTag: 6e6729f1-bf15-4d54-8fff-c1082b275df5
+
+	measure 'Best Bowling Figures' =
+			MAXX(
+			    TOPN(
+			        1,
+			        'ipl_analytics bowler_match_stats',
+			        'ipl_analytics bowler_match_stats'[wickets], DESC,
+			        'ipl_analytics bowler_match_stats'[runs_conceded], ASC,
+			        'ipl_analytics bowler_match_stats'[match_id], ASC
+			    ),
+			    'ipl_analytics bowler_match_stats'[bowling_figures]
+			)
+		lineageTag: 71c65edf-c247-4b8c-87cb-cba01d50cfa2
+
+	measure 'Phase Economy Rate' =
+			DIVIDE(
+			    SUM('ipl_analytics bowler_season_phase'[runs_conceded]) * 6,
+			    SUM('ipl_analytics bowler_season_phase'[legal_balls])
+			)
+		formatString: 0.00
+		lineageTag: 4186271c-1351-459c-a11f-6acd6fca8d48
+
+	measure 'Top 9 Wicket Takers' =
+			VAR TopBowlers =
+			    TOPN(
+			        9,
+			        ALLSELECTED('ipl_analytics dim_bowler'[bowler]),
+			        [Bowling Wickets], DESC,
+			        'ipl_analytics dim_bowler'[bowler], ASC
+			    )
+			VAR CurrentBowler = SELECTEDVALUE('ipl_analytics dim_bowler'[bowler])
+			RETURN
+			    IF(
+			        CONTAINS(TopBowlers, 'ipl_analytics dim_bowler'[bowler], CurrentBowler),
+			        [Bowling Wickets]
+			    )
+		formatString: 0
+		lineageTag: 04c798b7-d0e0-4ac5-bd5e-b97c96ca20ff
+
+	measure 'Approach Economy Rate' =
+			DIVIDE(
+			    SUM('ipl_analytics bowling_approach_stats'[runs_conceded]) * 6,
+			    SUM('ipl_analytics bowling_approach_stats'[legal_balls])
+			)
+		formatString: 0.00
+		lineageTag: b967ee98-66f6-4606-955d-2cf55c296add
+
+	measure 'Approach Dot Ball Percentage' =
+			DIVIDE(
+			    SUM('ipl_analytics bowling_approach_stats'[dot_balls]),
+			    SUM('ipl_analytics bowling_approach_stats'[legal_balls])
+			)
+		formatString: 0.0%
+		lineageTag: c0690f79-3c1c-4595-8398-e67c8c68ade9
+
+	measure 'Approach Wickets' = SUM('ipl_analytics bowling_approach_stats'[wickets])
+		formatString: 0
+		lineageTag: c537d477-cb60-45d8-9003-66d3ee402bb0
+
+	measure 'Bowling Scatter Eligibility' =
+			VAR CareerOvers =
+			    DIVIDE(
+				        MAX('ipl_analytics bowler_stats'[legal_balls]),
+				        6
+			    )
+			VAR CareerWickets =
+			    MAX('ipl_analytics bowler_stats'[wickets])
+			RETURN
+			    IF(
+				        CareerOvers >= 60 &&
+				        CareerWickets >= 20,
+				        1,
+				        0
+			    )
+		formatString: 0
+		lineageTag: 3cd52169-0e86-45d4-9c0e-acf7b30b8b02
+
+	measure 'Top Wicket Takers Dynamic Title' =
+			VAR SelectedBowler =
+			    SELECTEDVALUE('ipl_analytics dim_bowler'[bowler])
+			VAR IsBowlerFiltered =
+			    ISFILTERED('ipl_analytics dim_bowler'[bowler])
+			RETURN
+			    SWITCH(
+				    TRUE(),
+				    IsBowlerFiltered && NOT ISBLANK(SelectedBowler),
+				        SelectedBowler & " — Bowling Performance",
+				    IsBowlerFiltered,
+				        "Bowling Intelligence — Bowler Comparison",
+				    "Top Wicket Takers"
+			    )
+		lineageTag: afd31be5-1926-45d5-9dd0-14a74a632cbb
+
+	measure 'Phase Economy Rate Dynamic Title' =
+			VAR SelectedBowler =
+			    SELECTEDVALUE('ipl_analytics dim_bowler'[bowler])
+			VAR IsBowlerFiltered =
+			    ISFILTERED('ipl_analytics dim_bowler'[bowler])
+			RETURN
+			    SWITCH(
+				    TRUE(),
+				    IsBowlerFiltered && NOT ISBLANK(SelectedBowler),
+				        SelectedBowler & " — Bowling Performance",
+				    IsBowlerFiltered,
+				        "Bowling Intelligence — Bowler Comparison",
+			        "Economy Rate by Innings Phase"
+			    )
+		lineageTag: 7dbb88a5-d2b2-4716-892d-0cdba4086964
+
+	measure 'Bowling Performance Dynamic Title' =
+			VAR SelectedBowler =
+			    SELECTEDVALUE('ipl_analytics dim_bowler'[bowler])
+			VAR IsBowlerFiltered =
+			    ISFILTERED('ipl_analytics dim_bowler'[bowler])
+			RETURN
+			    SWITCH(
+				    TRUE(),
+				    IsBowlerFiltered && NOT ISBLANK(SelectedBowler),
+				        SelectedBowler & " — Bowling Performance",
+				    IsBowlerFiltered,
+				        "Bowling Intelligence — Bowler Comparison",
+				    "Bowling Performance by Season"
+			    )
+		lineageTag: 535fa821-6420-4860-a643-09c6c612201d
+
+	measure 'Bowling Approach Dynamic Title' =
+			VAR SelectedBowler =
+			    SELECTEDVALUE('ipl_analytics dim_bowler'[bowler])
+			VAR IsBowlerFiltered =
+			    ISFILTERED('ipl_analytics dim_bowler'[bowler])
+			RETURN
+			    SWITCH(
+				    TRUE(),
+				    IsBowlerFiltered && NOT ISBLANK(SelectedBowler),
+				        SelectedBowler & " — Bowling Performance",
+				    IsBowlerFiltered,
+				        "Bowling Intelligence — Bowler Comparison",
+				    "Bowling Approach"
+			    )
+		lineageTag: 407e0ec8-6590-46f5-97e2-08f53907f5b6
+
+	column season
+		dataType: string
+		lineageTag: 931d252c-4c77-4d58-b53e-c02d5b548c70
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	column bowler
+		dataType: string
+		lineageTag: ca429743-11ab-4f88-8a29-1b6a1c7b8eb3
+		summarizeBy: none
+		sourceColumn: bowler
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b5c27b1-25f0-4d09-9fd3-2ed89514309f
+		summarizeBy: sum
+		sourceColumn: runs_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column wickets
+		dataType: int64
+		formatString: 0
+		lineageTag: 7a54c7cf-60bf-4cd1-9511-a6826cb73e43
+		summarizeBy: sum
+		sourceColumn: wickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 010b739d-a18e-460a-842a-727b5681024e
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column deliveries
+		dataType: int64
+		formatString: 0
+		lineageTag: a9ff9509-8b15-4715-8f4e-caf64f9c1312
+		summarizeBy: sum
+		sourceColumn: deliveries
+
+		annotation SummarizationSetBy = Automatic
+
+	column dot_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: b605fa2a-e568-4253-8bd0-42d8b7a62b13
+		summarizeBy: sum
+		sourceColumn: dot_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column fours_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: f4d7fe67-585a-4f15-b658-b6b9b2c823d6
+		summarizeBy: sum
+		sourceColumn: fours_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column sixes_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: c418a884-336f-48e4-9d64-ce4609b7dbde
+		summarizeBy: sum
+		sourceColumn: sixes_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column matches
+		dataType: int64
+		formatString: 0
+		lineageTag: f1da2966-f4a5-48ca-bf2a-a01e5424a2f1
+		summarizeBy: sum
+		sourceColumn: matches
+
+		annotation SummarizationSetBy = Automatic
+
+	column overs
+		dataType: double
+		lineageTag: 40616473-45fe-44e4-acd9-c2fcc895791d
+		summarizeBy: sum
+		sourceColumn: overs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column economy
+		dataType: double
+		lineageTag: a542a48c-38a0-4180-9e30-5efe9abd6e66
+		summarizeBy: sum
+		sourceColumn: economy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column bowling_average
+		dataType: double
+		lineageTag: 1a130116-ae50-476e-843b-6bd3608169e0
+		summarizeBy: sum
+		sourceColumn: bowling_average
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column bowling_strike_rate
+		dataType: double
+		lineageTag: 359a3bc1-0d1f-441f-9dbb-ba61997c72bc
+		summarizeBy: sum
+		sourceColumn: bowling_strike_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dot_ball_percentage
+		dataType: double
+		lineageTag: 5b292902-12ab-446a-843b-77d72c1d6b0a
+		summarizeBy: sum
+		sourceColumn: dot_ball_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column boundary_runs_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: a918ca8a-9ac8-4940-a3e1-929bedce675e
+		summarizeBy: sum
+		sourceColumn: boundary_runs_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics bowler_season_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_bowler_season_stats = Source{[Schema="ipl_analytics",Item="bowler_season_stats"]}[Data]
+				in
+				    ipl_analytics_bowler_season_stats
+

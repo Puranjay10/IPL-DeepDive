@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "8666f2649b414e17ba74",
+  "position": {
+    "x": 966,
+    "y": 145,
+    "z": 6,
+    "height": 112,
+    "width": 288
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics matchup_intelligence"
+                    }
+                  },
+                  "Property": "Bowler Upper Hand Matchups"
+                }
+              },
+              "queryRef": "ipl_analytics matchup_intelligence.Bowler Upper Hand Matchups",
+              "nativeQueryRef": "Bowler Upper Hand Matchups",
+              "displayName": "Bowler Upper Hand"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

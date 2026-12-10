@@ -1,0 +1,22 @@
+table 'ipl_analytics dim_bowler'
+	lineageTag: 132df72b-e7d1-4a15-bb20-0e187dba987e
+
+	column bowler
+		dataType: string
+		lineageTag: 2be00982-7f5c-4035-8ca2-2e76c181b883
+		summarizeBy: none
+		sourceColumn: bowler
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics dim_bowler' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_dim_bowler = Source{[Schema="ipl_analytics",Item="dim_bowler"]}[Data]
+				in
+				    ipl_analytics_dim_bowler
+
+	annotation PBI_ResultType = Table
+

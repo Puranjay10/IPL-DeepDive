@@ -1,0 +1,68 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e76d3f5460d64a499c06",
+  "position": {
+    "x": 24,
+    "y": 150,
+    "z": 0,
+    "width": 608,
+    "height": 125,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bowler vs Batter Hand"
+                    }
+                  },
+                  "Property": "Wickets by Hand"
+                }
+              },
+              "queryRef": "Bowler vs Batter Hand.Wickets by Hand",
+              "nativeQueryRef": "Wickets by Hand",
+              "displayName": "Wickets"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Bowler vs Batter Hand.Wickets by Hand"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

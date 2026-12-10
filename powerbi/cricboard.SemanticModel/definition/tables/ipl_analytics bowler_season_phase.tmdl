@@ -1,0 +1,111 @@
+table 'ipl_analytics bowler_season_phase'
+	lineageTag: b52ff456-1273-41e7-ac0c-f2dced2c7820
+
+	column season
+		dataType: string
+		lineageTag: 9cb5c78b-fe59-4eec-81dc-8d9d28887be0
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	column bowler
+		dataType: string
+		lineageTag: 0522f3da-44e0-44c3-844b-336f70594f43
+		summarizeBy: none
+		sourceColumn: bowler
+
+		annotation SummarizationSetBy = Automatic
+
+	column phase
+		dataType: string
+		lineageTag: 3580294b-020e-4f66-a338-ecf81f8a6760
+		summarizeBy: none
+		sourceColumn: phase
+		sortByColumn: phase_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: 19c280d0-c309-4847-9c7b-e776fca7dbf3
+		summarizeBy: sum
+		sourceColumn: runs_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column wickets
+		dataType: int64
+		formatString: 0
+		lineageTag: 977d168d-e8cc-43f2-80a8-6ed348b9f13a
+		summarizeBy: sum
+		sourceColumn: wickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: ff140ff8-19d6-4081-a98c-5d6db1c60629
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column dot_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: bb4f2d2e-d4ca-456a-9ca3-382bf9b3a85f
+		summarizeBy: sum
+		sourceColumn: dot_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column economy
+		dataType: double
+		lineageTag: a4b27d30-755b-414b-9b19-4b38256deaeb
+		summarizeBy: sum
+		sourceColumn: economy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dot_ball_percentage
+		dataType: double
+		lineageTag: be133ea3-1fd6-4594-acc8-c5a95461b3f1
+		summarizeBy: sum
+		sourceColumn: dot_ball_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column wickets_per_100_balls
+		dataType: double
+		lineageTag: 715f8a62-9149-4909-9b35-88c0e62cefdf
+		summarizeBy: sum
+		sourceColumn: wickets_per_100_balls
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column phase_sort
+		dataType: int64
+		lineageTag: cd6f24dc-aa3b-4f19-b491-b8f86d2c4548
+		summarizeBy: none
+		sourceColumn: phase_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics bowler_season_phase' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_bowler_season_phase = Source{[Schema="ipl_analytics",Item="bowler_season_phase"]}[Data]
+				in
+				    ipl_analytics_bowler_season_phase
+

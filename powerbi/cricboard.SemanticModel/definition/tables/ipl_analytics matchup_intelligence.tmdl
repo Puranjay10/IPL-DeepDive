@@ -1,0 +1,219 @@
+table 'ipl_analytics matchup_intelligence'
+	lineageTag: c6d8147d-8f63-4afb-96ef-ca27774274ee
+
+	measure 'Total Matchups' = COUNTROWS('ipl_analytics matchup_intelligence')
+		formatString: #,0
+		lineageTag: a6ac8b6a-de2c-40fe-9b0e-5421c136345c
+
+	measure 'Reliable Matchups' = CALCULATE([Total Matchups], 'ipl_analytics matchup_intelligence'[sample_category] = "Reliable")
+		formatString: #,0
+		lineageTag: 8b9a0573-bd4b-4661-b2ad-a78ad79dde98
+
+	measure 'Batter Upper Hand Matchups' = CALCULATE([Total Matchups], 'ipl_analytics matchup_intelligence'[matchup_classification] = "Batter Had Upper Hand")
+		formatString: #,0
+		lineageTag: 30e066d1-c5c3-48fe-93bd-fc324cc3c00d
+
+	measure 'Bowler Upper Hand Matchups' = CALCULATE([Total Matchups], 'ipl_analytics matchup_intelligence'[matchup_classification] = "Bowler Had Upper Hand")
+		formatString: #,0
+		lineageTag: 4e132147-bd7b-4389-8031-311f9fab4375
+
+	measure 'Average SR Advantage' = CALCULATE(AVERAGE('ipl_analytics matchup_intelligence'[strike_rate_advantage]), 'ipl_analytics matchup_intelligence'[sample_category] = "Reliable")
+		formatString: 0.00
+		lineageTag: 14fe1377-c183-46e0-ad40-bf600388932e
+
+	measure 'Matchup Runs' = SUM('ipl_analytics matchup_intelligence'[runs])
+		formatString: #,0
+		lineageTag: d05402a3-f690-4c94-bd81-ce3e2e3a2bb2
+
+	measure 'Matchup Balls' = SUM('ipl_analytics matchup_intelligence'[balls_faced])
+		formatString: #,0
+		lineageTag: 5ef0f6c7-8c7b-4e1b-9de3-7aa380522849
+
+	measure 'Matchup Dismissals' = SUM('ipl_analytics matchup_intelligence'[dismissals])
+		formatString: #,0
+		lineageTag: 8e08934e-3d3d-427a-9882-3870ec544d3a
+
+	measure 'Matchup Strike Rate' = DIVIDE([Matchup Runs] * 100, [Matchup Balls])
+		formatString: 0.00
+		lineageTag: 5aaf221f-4ec6-483a-b728-0fe44fb0d764
+
+	measure 'Matchup Dismissal Rate' = DIVIDE([Matchup Dismissals] * 100, [Matchup Balls])
+		formatString: 0.00
+		lineageTag: 290c4760-4888-4398-aab3-429143438587
+
+	measure 'Career Strike Rate' = MAX('ipl_analytics matchup_intelligence'[career_strike_rate])
+		formatString: 0.00
+		lineageTag: 35301df0-14ce-4427-8b88-948c8032e616
+
+	measure 'Career Dismissal Rate' = MAX('ipl_analytics matchup_intelligence'[career_dismissal_rate])
+		formatString: 0.00
+		lineageTag: c2557239-7313-4971-830a-063fb8c79fe8
+
+	measure 'Matchup Dynamic Title' = VAR SelectedBatter = SELECTEDVALUE('ipl_analytics dim_batter'[batter]) VAR SelectedBowler = SELECTEDVALUE('ipl_analytics dim_bowler'[bowler]) VAR BatterFiltered = ISFILTERED('ipl_analytics dim_batter'[batter]) VAR BowlerFiltered = ISFILTERED('ipl_analytics dim_bowler'[bowler]) RETURN SWITCH(TRUE(), BatterFiltered && BowlerFiltered, SelectedBatter & " vs " & SelectedBowler, BatterFiltered, SelectedBatter & " — Bowler Matchups", BowlerFiltered, SelectedBowler & " — Batter Matchups", "Matchup Intelligence — IPL Overview")
+		lineageTag: cb51a51c-f716-4d5f-8eba-e961571d46d3
+
+	measure 'Average Dismissal Rate Difference' = CALCULATE(AVERAGE('ipl_analytics matchup_intelligence'[dismissal_rate_difference]), 'ipl_analytics matchup_intelligence'[sample_category] = "Reliable")
+		formatString: +0.00;-0.00;0.00
+		lineageTag: 79e2c0b4-5e48-49d6-889c-96d7dd1f0774
+
+	measure 'Batter Top 10 Eligibility' = VAR CurrentValue = [Average SR Advantage] VAR EligibleBatters = FILTER(ALLSELECTED('ipl_analytics dim_batter'[batter]), NOT ISBLANK(CALCULATE([Average SR Advantage]))) VAR BatterRank = RANKX(EligibleBatters, [Average SR Advantage],, DESC, DENSE) RETURN IF(NOT ISBLANK(CurrentValue) && BatterRank <= 10, 1, 0)
+		formatString: 0
+		lineageTag: 8cf8a82f-bbc1-4dc8-83a6-380656a36bb4
+
+	measure 'Bowler Top 10 Eligibility' = VAR CurrentValue = [Average SR Advantage] VAR EligibleBowlers = FILTER(ALLSELECTED('ipl_analytics dim_bowler'[bowler]), NOT ISBLANK(CALCULATE([Average SR Advantage]))) VAR BowlerRank = RANKX(EligibleBowlers, [Average SR Advantage],, ASC, DENSE) RETURN IF(NOT ISBLANK(CurrentValue) && BowlerRank <= 10, 1, 0)
+		formatString: 0
+		lineageTag: df032d88-bfa0-44a7-a46b-a05fca625f33
+
+	measure 'Reliable Classification Count' = VAR Classification = SELECTEDVALUE('ipl_analytics matchup_intelligence'[matchup_classification]) RETURN IF(Classification = "Below Reliability Threshold", BLANK(), CALCULATE([Total Matchups], 'ipl_analytics matchup_intelligence'[sample_category] = "Reliable"))
+		formatString: 0
+		lineageTag: 919b82f5-8300-4627-a28a-d2774b1289de
+
+	measure 'Batter Chart Dynamic Title' = VAR BatterCount = CALCULATE(COUNTROWS(ALLSELECTED('ipl_analytics dim_batter'[batter])), REMOVEFILTERS('ipl_analytics matchup_intelligence')) VAR BowlerCount = CALCULATE(COUNTROWS(ALLSELECTED('ipl_analytics dim_bowler'[bowler])), REMOVEFILTERS('ipl_analytics matchup_intelligence')) VAR BatterTotal = COUNTROWS(ALL('ipl_analytics dim_batter'[batter])) VAR BowlerTotal = COUNTROWS(ALL('ipl_analytics dim_bowler'[bowler])) VAR BatterSelected = BatterCount < BatterTotal VAR BowlerSelected = BowlerCount < BowlerTotal VAR BatterSingle = BatterSelected && BatterCount = 1 VAR BowlerSingle = BowlerSelected && BowlerCount = 1 VAR SelectedBatter = CALCULATE(SELECTEDVALUE('ipl_analytics dim_batter'[batter]), REMOVEFILTERS('ipl_analytics matchup_intelligence')) VAR SelectedBowler = CALCULATE(SELECTEDVALUE('ipl_analytics dim_bowler'[bowler]), REMOVEFILTERS('ipl_analytics matchup_intelligence')) RETURN SWITCH(TRUE(), BatterSingle && BowlerSingle, SelectedBatter & " vs " & SelectedBowler & " — Matchup SR Advantage", BatterSelected && BowlerSelected, "Selected Batter-Bowler Comparison", BatterSingle, SelectedBatter & " — Overall Matchup SR Advantage", BatterSelected, "Selected Batter Comparison", BowlerSingle, "Top Batters vs " & SelectedBowler, BowlerSelected, "Selected Bowler Comparison", "Top 10 Batters — Matchup SR Advantage")
+		formatString: 0
+		lineageTag: b8e8740f-b869-4744-916d-7fe23a210408
+
+	measure 'Bowler Chart Dynamic Title' = VAR BatterCount = CALCULATE(COUNTROWS(ALLSELECTED('ipl_analytics dim_batter'[batter])), REMOVEFILTERS('ipl_analytics matchup_intelligence')) VAR BowlerCount = CALCULATE(COUNTROWS(ALLSELECTED('ipl_analytics dim_bowler'[bowler])), REMOVEFILTERS('ipl_analytics matchup_intelligence')) VAR BatterTotal = COUNTROWS(ALL('ipl_analytics dim_batter'[batter])) VAR BowlerTotal = COUNTROWS(ALL('ipl_analytics dim_bowler'[bowler])) VAR BatterSelected = BatterCount < BatterTotal VAR BowlerSelected = BowlerCount < BowlerTotal VAR BatterSingle = BatterSelected && BatterCount = 1 VAR BowlerSingle = BowlerSelected && BowlerCount = 1 VAR SelectedBatter = CALCULATE(SELECTEDVALUE('ipl_analytics dim_batter'[batter]), REMOVEFILTERS('ipl_analytics matchup_intelligence')) VAR SelectedBowler = CALCULATE(SELECTEDVALUE('ipl_analytics dim_bowler'[bowler]), REMOVEFILTERS('ipl_analytics matchup_intelligence')) RETURN SWITCH(TRUE(), BatterSingle && BowlerSingle, SelectedBatter & " vs " & SelectedBowler & " — Matchup SR Advantage", BatterSelected && BowlerSelected, "Selected Batter-Bowler Comparison", BatterSingle, "Top Bowlers vs " & SelectedBatter, BatterSelected, "Bowler Comparison for Selected Batters", BowlerSingle, SelectedBowler & " — Overall Matchup SR Advantage", BowlerSelected, "Selected Bowler Comparison", "Top 10 Bowlers — Lowest SR Advantage")
+		formatString: 0
+		lineageTag: ffa23bf7-5fa0-4029-b766-a1b8e4bb040e
+
+	column matchup_id
+		dataType: int64
+		formatString: 0
+		lineageTag: fafa0ef9-0e31-4253-8359-feb933eb4552
+		summarizeBy: sum
+		sourceColumn: matchup_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column batter
+		dataType: string
+		lineageTag: 1db47483-555e-4c15-b4d5-1b355d7d399f
+		summarizeBy: none
+		sourceColumn: batter
+
+		annotation SummarizationSetBy = Automatic
+
+	column bowler
+		dataType: string
+		lineageTag: 23ba171e-9c42-487c-9bba-f1671248325b
+		summarizeBy: none
+		sourceColumn: bowler
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs
+		dataType: int64
+		formatString: 0
+		lineageTag: 3ddac8d7-8712-4e2d-894b-7b8c89125035
+		summarizeBy: sum
+		sourceColumn: runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column balls_faced
+		dataType: int64
+		formatString: 0
+		lineageTag: 077704f7-7399-450e-b9dc-ffee36c243c0
+		summarizeBy: sum
+		sourceColumn: balls_faced
+
+		annotation SummarizationSetBy = Automatic
+
+	column dismissals
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a0999fb-5976-41d8-b890-2614ee740784
+		summarizeBy: sum
+		sourceColumn: dismissals
+
+		annotation SummarizationSetBy = Automatic
+
+	column strike_rate
+		dataType: double
+		lineageTag: 8da2b449-a117-4189-bec3-45ddb39eb418
+		summarizeBy: sum
+		sourceColumn: strike_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dismissal_rate
+		dataType: double
+		lineageTag: 5f2e7739-9466-41e2-8281-570682d200b4
+		summarizeBy: sum
+		sourceColumn: dismissal_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column career_strike_rate
+		dataType: double
+		lineageTag: 07d34d0a-e864-4440-a16b-54819a7d3ff9
+		summarizeBy: sum
+		sourceColumn: career_strike_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column career_dismissal_rate
+		dataType: double
+		lineageTag: 00c44449-4f77-422d-9977-9fded8a9e82a
+		summarizeBy: sum
+		sourceColumn: career_dismissal_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column strike_rate_advantage
+		dataType: double
+		lineageTag: 98187b6b-7351-4a38-9f02-d877212105d4
+		summarizeBy: sum
+		sourceColumn: strike_rate_advantage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dismissal_rate_difference
+		dataType: double
+		lineageTag: 829ff2e8-bb10-425d-90b5-ebe6b876be6c
+		summarizeBy: sum
+		sourceColumn: dismissal_rate_difference
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column sample_category
+		dataType: string
+		lineageTag: 0569db56-ebee-40d9-bee8-7f7f874b8ffd
+		summarizeBy: none
+		sourceColumn: sample_category
+
+		annotation SummarizationSetBy = Automatic
+
+	column matchup_classification
+		dataType: string
+		lineageTag: 152d8db9-57ab-403b-8eb8-d38e402b8656
+		summarizeBy: none
+		sourceColumn: matchup_classification
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics matchup_intelligence' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_matchup_intelligence = Source{[Schema="ipl_analytics",Item="matchup_intelligence"]}[Data]
+				in
+				    ipl_analytics_matchup_intelligence
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,159 @@
+table 'ipl_analytics bowling_approach_stats'
+	lineageTag: b62c27a5-a9c9-48dd-ad9c-ed72eb2c7591
+
+	column season
+		dataType: string
+		lineageTag: 0e89a5cd-fbbb-44a7-9022-0a296b8d7fdf
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	column bowler
+		dataType: string
+		lineageTag: f9f8bf0e-3dc3-4d69-a21c-e3959a59290c
+		summarizeBy: none
+		sourceColumn: bowler
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: fbb12ad9-5d61-405f-86a8-68cc288b3548
+		summarizeBy: sum
+		sourceColumn: runs_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column wickets
+		dataType: int64
+		formatString: 0
+		lineageTag: 0d493a56-5a70-46d4-a4d4-5205faa17377
+		summarizeBy: sum
+		sourceColumn: wickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 972c823a-3e38-4282-a375-8736efe7300d
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column deliveries
+		dataType: int64
+		formatString: 0
+		lineageTag: 225f7d14-d3c2-4ef1-8bc3-957b532a56f9
+		summarizeBy: sum
+		sourceColumn: deliveries
+
+		annotation SummarizationSetBy = Automatic
+
+	column dot_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 4966c9f7-096d-4fb9-8ce5-2601dffbcaf2
+		summarizeBy: sum
+		sourceColumn: dot_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column fours_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: 0ba0beb6-b23d-472d-bb3d-fed3b13668b7
+		summarizeBy: sum
+		sourceColumn: fours_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column sixes_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: 6386d2d2-be7b-4033-a645-a71d11270deb
+		summarizeBy: sum
+		sourceColumn: sixes_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column matches
+		dataType: int64
+		formatString: 0
+		lineageTag: 8d249b66-66c4-4856-9e8c-22f6cdc6d281
+		summarizeBy: sum
+		sourceColumn: matches
+
+		annotation SummarizationSetBy = Automatic
+
+	column overs
+		dataType: double
+		lineageTag: 1755f86b-8b55-4a08-a6ea-b529953ffb0e
+		summarizeBy: sum
+		sourceColumn: overs
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column economy
+		dataType: double
+		lineageTag: 4d858df6-339b-4940-84c9-dcb6f65a70b0
+		summarizeBy: sum
+		sourceColumn: economy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column bowling_average
+		dataType: double
+		lineageTag: a4d46a3b-7d51-44ef-9c25-5270b65d0489
+		summarizeBy: sum
+		sourceColumn: bowling_average
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column bowling_strike_rate
+		dataType: double
+		lineageTag: 54ea251d-5579-4a7e-8cc2-2bc8c33b4c1a
+		summarizeBy: sum
+		sourceColumn: bowling_strike_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dot_ball_percentage
+		dataType: double
+		lineageTag: f91560a6-99bc-4b08-bc66-cf4568e1b3e9
+		summarizeBy: sum
+		sourceColumn: dot_ball_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column boundary_runs_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: b9a93557-e58a-48f4-a66b-88f7c0a05dca
+		summarizeBy: sum
+		sourceColumn: boundary_runs_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics bowling_approach_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_bowling_approach_stats = Source{[Schema="ipl_analytics",Item="bowling_approach_stats"]}[Data]
+				in
+				    ipl_analytics_bowling_approach_stats
+

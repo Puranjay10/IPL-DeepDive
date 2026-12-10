@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "9c7bbaa84a9f4e1a9a58",
+  "position": {
+    "x": 648,
+    "y": 150,
+    "z": 2000,
+    "height": 125,
+    "width": 288,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics bowler_season_stats"
+                    }
+                  },
+                  "Property": "Economy Rate"
+                }
+              },
+              "queryRef": "ipl_analytics bowler_season_stats.Economy Rate",
+              "nativeQueryRef": "Economy Rate",
+              "displayName": "Economy Rate"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ipl_analytics bowler_season_stats"
+                  }
+                },
+                "Property": "Economy Rate"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

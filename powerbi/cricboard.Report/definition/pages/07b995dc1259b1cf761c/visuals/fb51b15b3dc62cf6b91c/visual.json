@@ -1,0 +1,74 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "fb51b15b3dc62cf6b91c",
+  "position": {
+    "x": 976,
+    "y": 24,
+    "z": 6000,
+    "height": 125,
+    "width": 290,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics batter_innings"
+                    }
+                  },
+                  "Property": "Total Wickets"
+                }
+              },
+              "queryRef": "ipl_analytics batter_innings.Total Wickets",
+              "nativeQueryRef": "Total Wickets"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ipl_analytics batter_innings"
+                  }
+                },
+                "Property": "Total Wickets"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "ipl_analytics batter_innings.Total Wickets"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

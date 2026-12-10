@@ -1,0 +1,386 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 122.31818089682838,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 648.43995389803422,
+            "y": 332.15231004264092
+          },
+          "nodeIndex": "ipl_analytics batter_innings",
+          "nodeLineageTag": "8959b557-cc3f-4afa-9f35-f56735ce8c37",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 882.43995389803422,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics bowler_stats",
+          "nodeLineageTag": "31214d3a-8787-425a-8a2e-c4f8105e6d00",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 303.77354740066369
+          },
+          "nodeIndex": "ipl_analytics chase_progress",
+          "nodeLineageTag": "6fc27970-9d53-4a4b-851e-7279cc8b5239",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 470.58988730183864,
+            "y": 657.44689303905261
+          },
+          "nodeIndex": "ipl_analytics deliveries",
+          "nodeLineageTag": "6ffbf0cc-c887-4da8-a969-65b545bd0b6d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 232.52576259224224,
+            "y": -50
+          },
+          "nodeIndex": "ipl_analytics innings_stats",
+          "nodeLineageTag": "eb330a1e-3ae1-4043-ac7c-ed32b61e699a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 361.67170335192861,
+            "y": 303.72339574823832
+          },
+          "nodeIndex": "ipl_analytics matches",
+          "nodeLineageTag": "bcef5563-1e9d-4197-92c1-71ba51106d95",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1166.4399538980342,
+            "y": 367.72344651952631
+          },
+          "nodeIndex": "ipl_analytics matchup_stats",
+          "nodeLineageTag": "3eb0020e-0958-41f1-9cd3-c600b8be425b",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1450.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics phase_batting_stats",
+          "nodeLineageTag": "99c0aee5-4d4f-4aaa-8040-5950a5886f9c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1734.4399538980342,
+            "y": 355.72344651952631
+          },
+          "nodeIndex": "ipl_analytics phase_bowling_stats",
+          "nodeLineageTag": "f0161962-4d65-49fa-9aff-05117ba04750",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1968.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics season_phase_batting_stats",
+          "nodeLineageTag": "1444e9f8-b79f-40ff-85ac-48f1caf9b982",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2202.4399538980342,
+            "y": 451.72344651952631
+          },
+          "nodeIndex": "ipl_analytics dim_season",
+          "nodeLineageTag": "2212b09a-2e7f-4a15-9cd8-9d7f0be0c298",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2486.4399538980342,
+            "y": 451.72344651952631
+          },
+          "nodeIndex": "ipl_analytics dim_venue",
+          "nodeLineageTag": "ad50298f-e4d4-4eab-adc2-779647073bef",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2770.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics season_venue_phase_batting_stats",
+          "nodeLineageTag": "fd8935b9-3629-4e97-9a77-8940d38b6e78",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3004.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics batting_career_stats",
+          "nodeLineageTag": "7bacb6dc-66bf-42a2-9404-1018b5566b8f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3288.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics batting_phase_stats",
+          "nodeLineageTag": "4fffc8e6-a3d8-48d7-854c-6c6e8728fb12",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3572.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics batting_season_stats",
+          "nodeLineageTag": "cff4b275-c06c-4547-a2a4-cb783e4051ad",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3856.4399538980342,
+            "y": 439.72344651952631
+          },
+          "nodeIndex": "ipl_analytics dim_batter",
+          "nodeLineageTag": "c305e6eb-ab1b-45cb-926d-b073f1556851",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4090.4399538980342,
+            "y": 451.72344651952631
+          },
+          "nodeIndex": "ipl_analytics min_innings_parameter",
+          "nodeLineageTag": "68edd709-439e-4740-86b5-1bbb89f2f372",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4324.4399538980342,
+            "y": 367.72344651952631
+          },
+          "nodeIndex": "ipl_analytics bowler_match_stats",
+          "nodeLineageTag": "0790d38c-7b4f-41ab-966b-c8422e44ac0f",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4608.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics bowler_season_phase",
+          "nodeLineageTag": "b52ff456-1273-41e7-ac0c-f2dced2c7820",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4892.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics bowler_season_stats",
+          "nodeLineageTag": "d3837729-458b-41ad-90e3-a82a7a784a63",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5176.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics bowling_approach_stats",
+          "nodeLineageTag": "b62c27a5-a9c9-48dd-ad9c-ed72eb2c7591",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5410.4399538980342,
+            "y": 451.72344651952631
+          },
+          "nodeIndex": "ipl_analytics dim_bowler",
+          "nodeLineageTag": "132df72b-e7d1-4a15-bb20-0e187dba987e",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5644.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics matchup_intelligence",
+          "nodeLineageTag": "c6d8147d-8f63-4afb-96ef-ca27774274ee",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 5878.4399538980342,
+            "y": 391.72344651952631
+          },
+          "nodeIndex": "ipl_analytics team_dashboard",
+          "nodeLineageTag": "41dc5483-27f0-4c42-a6c6-1bb2245bc20a",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 6162.4399538980342,
+            "y": 353.72344651952631
+          },
+          "nodeIndex": "ipl_analytics venue_dashboard",
+          "nodeLineageTag": "0dac851d-fe36-45a6-ae6c-32660464e08c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 6396.4399538980342,
+            "y": 0
+          },
+          "nodeIndex": "Batter vs Bowling Type",
+          "nodeLineageTag": "e5e6e79e-db1a-4bf7-bd57-f3b064168963",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 6820.6740202478868,
+            "y": 0
+          },
+          "nodeIndex": "Bowler vs Batter Hand",
+          "nodeLineageTag": "3cbf9eb8-419c-4a70-9bb0-80cba60822f8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 17.985878990921492,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

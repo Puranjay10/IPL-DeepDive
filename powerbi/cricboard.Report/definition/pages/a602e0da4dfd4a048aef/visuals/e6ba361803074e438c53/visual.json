@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "e6ba361803074e438c53",
+  "position": {
+    "x": 1272,
+    "y": 150,
+    "z": 4000,
+    "height": 125,
+    "width": 288,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics bowler_season_stats"
+                    }
+                  },
+                  "Property": "Best Bowling Figures"
+                }
+              },
+              "queryRef": "ipl_analytics bowler_season_stats.Best Bowling Figures",
+              "nativeQueryRef": "Best Bowling Figures",
+              "displayName": "Best Bowling"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ipl_analytics bowler_season_stats"
+                  }
+                },
+                "Property": "Bowling Wickets"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

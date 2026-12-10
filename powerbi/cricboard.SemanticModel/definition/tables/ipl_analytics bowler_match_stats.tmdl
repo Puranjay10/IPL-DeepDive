@@ -1,0 +1,85 @@
+table 'ipl_analytics bowler_match_stats'
+	lineageTag: 0790d38c-7b4f-41ab-966b-c8422e44ac0f
+
+	column season
+		dataType: string
+		lineageTag: 464a816d-4cc2-4647-a359-f081ab784d1d
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	column match_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 0f901e4b-8f58-448c-a570-65714e149efb
+		summarizeBy: sum
+		sourceColumn: match_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column innings
+		dataType: int64
+		formatString: 0
+		lineageTag: 734bcb5d-308b-44dc-a18b-34aaf9bd0bc8
+		summarizeBy: sum
+		sourceColumn: innings
+
+		annotation SummarizationSetBy = Automatic
+
+	column bowler
+		dataType: string
+		lineageTag: ccd8ca3e-5b5f-463d-a77a-7a22b574d7e1
+		summarizeBy: none
+		sourceColumn: bowler
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: 625700dc-2343-4fa1-8bcb-83c18b685300
+		summarizeBy: sum
+		sourceColumn: runs_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column wickets
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a1f15d8-40d8-49d3-8fb9-7924dde07221
+		summarizeBy: sum
+		sourceColumn: wickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: ab9610b1-ef9b-4b89-a236-7672098b03d0
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column bowling_figures
+		dataType: string
+		lineageTag: 9cd23856-f993-4665-bd15-f78405141553
+		summarizeBy: none
+		sourceColumn: bowling_figures
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics bowler_match_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_bowler_match_stats = Source{[Schema="ipl_analytics",Item="bowler_match_stats"]}[Data]
+				in
+				    ipl_analytics_bowler_match_stats
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

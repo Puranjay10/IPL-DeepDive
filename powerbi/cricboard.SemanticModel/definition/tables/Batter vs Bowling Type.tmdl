@@ -1,0 +1,106 @@
+table 'Batter vs Bowling Type'
+	lineageTag: e5e6e79e-db1a-4bf7-bd57-f3b064168963
+
+	measure 'Batter Runs' = SUM('Batter vs Bowling Type'[runs])
+		lineageTag: 097ff5c6-cf43-4d4b-86c2-4ac216c35462
+
+	measure 'Batter Balls Faced' = SUM('Batter vs Bowling Type'[balls_faced])
+		lineageTag: 992b55a6-c74d-46d2-aca0-b081e9301abb
+
+	measure 'Batter Dismissals' = SUM('Batter vs Bowling Type'[dismissals])
+		lineageTag: 858ad2af-764c-4d25-a96c-3aab479ddc85
+
+	measure 'Batter Strike Rate' = DIVIDE([Batter Runs] * 100, [Batter Balls Faced])
+		lineageTag: 9fa40a48-5147-49e4-b394-56c00d6ba0bb
+
+	measure 'Batter Average' = DIVIDE([Batter Runs], [Batter Dismissals])
+		lineageTag: d7a7de82-173a-428a-bf42-94b741af7d49
+
+	measure 'Batter Bowlers Faced' = SUM('Batter vs Bowling Type'[bowlers_faced])
+		lineageTag: b3dddff7-de4f-4b62-86dd-864da1b5bb4c
+
+	measure 'Runs Dynamic Title' = VAR BatterName = SELECTEDVALUE('ipl_analytics dim_batter'[batter]) VAR BatterFiltered = ISFILTERED('ipl_analytics dim_batter'[batter]) VAR StyleName = SELECTEDVALUE('Batter vs Bowling Type'[bowling_type]) VAR StyleFiltered = ISFILTERED('Batter vs Bowling Type'[bowling_type]) VAR BatterLabel = IF(BatterFiltered, IF(NOT ISBLANK(BatterName), BatterName, "Selected batters"), BLANK()) VAR StyleLabel = IF(StyleFiltered, IF(NOT ISBLANK(StyleName), " vs " & StyleName, " vs selected bowling styles"), " by Bowling Style") RETURN IF(NOT ISBLANK(BatterLabel), BatterLabel & " — ", "") & "Runs" & StyleLabel
+		lineageTag: f32228bb-95b9-45e1-b23c-ee4f54cac7c4
+
+	measure 'Strike Rate Dynamic Title' = VAR BatterName = SELECTEDVALUE('ipl_analytics dim_batter'[batter]) VAR BatterFiltered = ISFILTERED('ipl_analytics dim_batter'[batter]) VAR StyleName = SELECTEDVALUE('Batter vs Bowling Type'[bowling_type]) VAR StyleFiltered = ISFILTERED('Batter vs Bowling Type'[bowling_type]) VAR BatterLabel = IF(BatterFiltered, IF(NOT ISBLANK(BatterName), BatterName, "Selected batters"), BLANK()) VAR StyleLabel = IF(StyleFiltered, IF(NOT ISBLANK(StyleName), " vs " & StyleName, " vs selected bowling styles"), " by Bowling Style") RETURN IF(NOT ISBLANK(BatterLabel), BatterLabel & " — ", "") & "Strike Rate" & StyleLabel
+		lineageTag: f4bccafb-94c7-454c-9951-f5801b801c97
+
+	measure 'Batting Average Dynamic Title' = VAR BatterName = SELECTEDVALUE('ipl_analytics dim_batter'[batter]) VAR BatterFiltered = ISFILTERED('ipl_analytics dim_batter'[batter]) VAR StyleName = SELECTEDVALUE('Batter vs Bowling Type'[bowling_type]) VAR StyleFiltered = ISFILTERED('Batter vs Bowling Type'[bowling_type]) VAR BatterLabel = IF(BatterFiltered, IF(NOT ISBLANK(BatterName), BatterName, "Selected batters"), BLANK()) VAR StyleLabel = IF(StyleFiltered, IF(NOT ISBLANK(StyleName), " vs " & StyleName, " vs selected bowling styles"), " by Bowling Style") RETURN IF(NOT ISBLANK(BatterLabel), BatterLabel & " — ", "") & "Batting Average" & StyleLabel
+		lineageTag: 48290b21-802b-4409-83c3-4db02588ff8c
+
+	column batter
+		dataType: string
+		lineageTag: aadbdbe7-9da2-44c3-9a6a-a44435c38360
+		summarizeBy: none
+		sourceColumn: batter
+
+		annotation SummarizationSetBy = Automatic
+
+	column bowling_type
+		dataType: string
+		lineageTag: 6c95da51-d463-40e4-94fe-acac3fac1597
+		summarizeBy: none
+		sourceColumn: bowling_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs
+		dataType: double
+		lineageTag: 59171430-9519-48e5-a7c2-965df3fe4437
+		summarizeBy: sum
+		sourceColumn: runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column balls_faced
+		dataType: double
+		lineageTag: a5692ed7-7cf0-4fc0-9964-ccc5e67dd8a1
+		summarizeBy: sum
+		sourceColumn: balls_faced
+
+		annotation SummarizationSetBy = Automatic
+
+	column dismissals
+		dataType: double
+		lineageTag: bac0d082-48c4-4843-affd-8cb9720c8b57
+		summarizeBy: sum
+		sourceColumn: dismissals
+
+		annotation SummarizationSetBy = Automatic
+
+	column bowlers_faced
+		dataType: int64
+		lineageTag: 19d99409-6a9f-4841-b6be-c552226f5c0b
+		summarizeBy: sum
+		sourceColumn: bowlers_faced
+
+		annotation SummarizationSetBy = Automatic
+
+	column strike_rate
+		dataType: double
+		lineageTag: a5b8a393-6296-4403-893e-30fff9af5916
+		summarizeBy: none
+		sourceColumn: strike_rate
+
+		annotation SummarizationSetBy = Automatic
+
+	column batting_average
+		dataType: double
+		lineageTag: 5db040bd-b973-4677-ba2c-2c319c6ea3bb
+		summarizeBy: none
+		sourceColumn: batting_average
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Batter vs Bowling Type' = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents("C:\Users\HP\Desktop\cricket\data\processed\batter_vs_bowling_type.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					ChangedType = Table.TransformColumnTypes(PromotedHeaders, {{"batter", type text}, {"bowling_type", type text}, {"runs", type number}, {"balls_faced", type number}, {"dismissals", type number}, {"bowlers_faced", Int64.Type}, {"strike_rate", type number}, {"batting_average", type number}}, "en-US")
+				in
+					ChangedType
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,20 @@
+table 'ipl_analytics dim_season'
+	lineageTag: 2212b09a-2e7f-4a15-9cd8-9d7f0be0c298
+
+	column season
+		dataType: string
+		lineageTag: 9a22dfb6-2f43-41df-b3cc-7d2148d4b6f9
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics dim_season' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_dim_season = Source{[Schema="ipl_analytics",Item="dim_season"]}[Data]
+				in
+				    ipl_analytics_dim_season
+

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "f2dd46009964446f88e8",
+  "position": {
+    "x": 1288,
+    "y": 150,
+    "z": 200,
+    "width": 608,
+    "height": 125,
+    "tabOrder": 200
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Bowler vs Batter Hand"
+                    }
+                  },
+                  "Property": "Bowling Average by Hand"
+                }
+              },
+              "queryRef": "Bowler vs Batter Hand.Bowling Average by Hand",
+              "nativeQueryRef": "Bowling Average by Hand",
+              "displayName": "Bowling Average"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Bowler vs Batter Hand.Bowling Average by Hand"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "cricboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "676ea7c4-4301-4d91-9116-df40fee37388"
+  }
+}

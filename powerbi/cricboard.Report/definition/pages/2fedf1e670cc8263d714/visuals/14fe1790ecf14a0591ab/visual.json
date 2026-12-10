@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "14fe1790ecf14a0591ab",
+  "position": {
+    "x": 346,
+    "y": 145,
+    "z": 4,
+    "height": 112,
+    "width": 288
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics matchup_intelligence"
+                    }
+                  },
+                  "Property": "Reliable Matchups"
+                }
+              },
+              "queryRef": "ipl_analytics matchup_intelligence.Reliable Matchups",
+              "nativeQueryRef": "Reliable Matchups",
+              "displayName": "Reliable Matchups"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

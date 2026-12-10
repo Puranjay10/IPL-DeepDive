@@ -1,0 +1,23 @@
+table 'ipl_analytics min_innings_parameter'
+	lineageTag: 68edd709-439e-4740-86b5-1bbb89f2f372
+
+	column minimum_innings
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f8462d3-2a8d-453c-8ce5-b853ba4925f0
+		summarizeBy: none
+		sourceColumn: minimum_innings
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics min_innings_parameter' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ParameterTable = Source{[Schema="ipl_analytics",Item="min_innings_parameter"]}[Data]
+				in
+				    ParameterTable
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,117 @@
+relationship 6face9ee-2068-4c95-ada5-59d97691dfc3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'ipl_analytics matches'.match_date
+	toColumn: LocalDateTable_2c340591-d2d4-4ae7-b787-1e481aad63bb.Date
+
+relationship 1c5b8cb3-1936-4b94-92d9-884f94480e7e
+	fromColumn: 'ipl_analytics batter_innings'.match_id
+	toColumn: 'ipl_analytics matches'.match_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship fa733061-ba44-45c3-b724-caee90a15bd6
+	fromColumn: 'ipl_analytics chase_progress'.match_id
+	toColumn: 'ipl_analytics matches'.match_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship 3d7be537-2a06-40f3-ad7e-6be98068733d
+	fromColumn: 'ipl_analytics deliveries'.match_id
+	toColumn: 'ipl_analytics matches'.match_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship 7de55324-6a49-41d0-9fa0-3835b01a3e0d
+	fromColumn: 'ipl_analytics innings_stats'.match_id
+	toColumn: 'ipl_analytics matches'.match_id
+
+	annotation PBI_IsFromSource = FS
+
+relationship 0d6eae08-7602-44e0-88ab-c6ed6b17ebcf
+	fromColumn: 'ipl_analytics matches'.season
+	toColumn: 'ipl_analytics dim_season'.season
+
+relationship fd4f7f38-76e2-499a-a624-f168ce0bd1c5
+	fromColumn: 'ipl_analytics season_venue_phase_batting_stats'.season
+	toColumn: 'ipl_analytics dim_season'.season
+
+relationship bed52b92-de6b-488b-a1f0-2efd0634b467
+	fromColumn: 'ipl_analytics matches'.venue_standardized
+	toColumn: 'ipl_analytics dim_venue'.venue_standardized
+
+relationship ac05d9ba-2473-4b75-b3b2-3b15e546f2ab
+	fromColumn: 'ipl_analytics season_venue_phase_batting_stats'.venue_standardized
+	toColumn: 'ipl_analytics dim_venue'.venue_standardized
+
+relationship 0791bcea-558b-48fa-b98a-39e95d6e642a
+	fromColumn: 'ipl_analytics batting_career_stats'.batter
+	toColumn: 'ipl_analytics dim_batter'.batter
+
+relationship 9189ec39-0f8f-4b21-acca-5d82591e9908
+	fromColumn: 'ipl_analytics batting_season_stats'.batter
+	toColumn: 'ipl_analytics dim_batter'.batter
+
+relationship 74bbba94-02fc-4dc1-809f-c10ca398891e
+	fromColumn: 'ipl_analytics batting_phase_stats'.batter
+	toColumn: 'ipl_analytics dim_batter'.batter
+
+relationship 8bd815d3-e972-440c-80e6-cc9e84c87e7f
+	fromColumn: 'ipl_analytics batting_season_stats'.season
+	toColumn: 'ipl_analytics dim_season'.season
+
+relationship 684d88cd-1c30-4ace-8c0b-cbf097c22423
+	fromColumn: 'ipl_analytics batting_phase_stats'.season
+	toColumn: 'ipl_analytics dim_season'.season
+
+relationship d731637c-efa9-4f46-b6cf-6e72f4fc5493
+	fromColumn: 'ipl_analytics bowler_season_stats'.season
+	toColumn: 'ipl_analytics dim_season'.season
+
+relationship be450975-db5e-49d8-8d80-7cad1a61b36d
+	fromColumn: 'ipl_analytics bowler_season_phase'.season
+	toColumn: 'ipl_analytics dim_season'.season
+
+relationship e63af6ec-28c6-4410-b285-e472d124be50
+	fromColumn: 'ipl_analytics bowling_approach_stats'.season
+	toColumn: 'ipl_analytics dim_season'.season
+
+relationship dd459085-c4a1-4578-a809-b09884ef7e54
+	fromColumn: 'ipl_analytics bowler_match_stats'.season
+	toColumn: 'ipl_analytics dim_season'.season
+
+relationship f077e54e-6d5a-4c23-b460-50cce848e209
+	fromColumn: 'ipl_analytics bowler_season_stats'.bowler
+	toColumn: 'ipl_analytics dim_bowler'.bowler
+
+relationship 28517aa2-44cb-4702-a243-d508b24a4d23
+	fromColumn: 'ipl_analytics bowler_season_phase'.bowler
+	toColumn: 'ipl_analytics dim_bowler'.bowler
+
+relationship 0938816c-bdab-40d2-abb1-82a7665c854c
+	fromColumn: 'ipl_analytics bowling_approach_stats'.bowler
+	toColumn: 'ipl_analytics dim_bowler'.bowler
+
+relationship 68ac5efc-6d5a-4752-8ab2-ad521c0062dd
+	fromColumn: 'ipl_analytics bowler_match_stats'.bowler
+	toColumn: 'ipl_analytics dim_bowler'.bowler
+
+relationship 80394c56-6552-474e-a202-519d8507eb92
+	fromColumn: 'ipl_analytics bowler_stats'.bowler
+	toColumn: 'ipl_analytics dim_bowler'.bowler
+
+relationship b0004d0f-ceed-4cf4-ad28-539fab3c9c69
+	fromColumn: 'ipl_analytics matchup_intelligence'.batter
+	toColumn: 'ipl_analytics dim_batter'.batter
+
+relationship 98835ed0-d593-4fa0-b97a-c53f150b9d0d
+	fromColumn: 'ipl_analytics matchup_intelligence'.bowler
+	toColumn: 'ipl_analytics dim_bowler'.bowler
+
+relationship 3ee9fba7-8f17-4492-872b-11e2c80ea099
+	fromColumn: 'Batter vs Bowling Type'.batter
+	toColumn: 'ipl_analytics dim_batter'.batter
+
+relationship c636d68f-8b02-4cd6-b727-6e5a49f10393
+	fromColumn: 'Bowler vs Batter Hand'.bowler
+	toColumn: 'ipl_analytics dim_bowler'.bowler
+

@@ -1,0 +1,183 @@
+table 'ipl_analytics chase_progress'
+	lineageTag: 6fc27970-9d53-4a4b-851e-7279cc8b5239
+
+	column match_id
+		dataType: string
+		lineageTag: 128793f3-42d6-41ee-819d-73115f82a58a
+		summarizeBy: none
+		sourceColumn: match_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column over
+		dataType: int64
+		formatString: 0
+		lineageTag: 838feb18-1116-4360-a2bf-c14df79cb8ee
+		summarizeBy: sum
+		sourceColumn: over
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_scored
+		dataType: int64
+		formatString: 0
+		lineageTag: df02dbf0-4fad-4adf-97b8-2d84e91f7817
+		summarizeBy: sum
+		sourceColumn: runs_scored
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 1049a71a-9e0f-4631-b61d-6a037f874bb1
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column cumulative_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: 27f2db26-5f4d-414c-888f-e98dea02d544
+		summarizeBy: sum
+		sourceColumn: cumulative_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column cumulative_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 3465baff-8245-4253-8bbe-672bc5446446
+		summarizeBy: sum
+		sourceColumn: cumulative_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column method
+		dataType: string
+		lineageTag: 50d0cde2-9ae6-46bc-a294-91496c9b3f55
+		summarizeBy: none
+		sourceColumn: method
+
+		annotation SummarizationSetBy = Automatic
+
+	column target
+		dataType: int64
+		formatString: 0
+		lineageTag: 57858a5f-52c6-4649-bd65-ae2ce707f62f
+		summarizeBy: sum
+		sourceColumn: target
+
+		annotation SummarizationSetBy = Automatic
+
+	column available_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 237b9763-7bb1-4c84-a465-60fdff1e4207
+		summarizeBy: sum
+		sourceColumn: available_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_remaining
+		dataType: int64
+		formatString: 0
+		lineageTag: 61892e11-ce20-4f51-9f7e-0367d10dfdd4
+		summarizeBy: sum
+		sourceColumn: runs_remaining
+
+		annotation SummarizationSetBy = Automatic
+
+	column balls_remaining
+		dataType: int64
+		formatString: 0
+		lineageTag: 584a9a89-893b-4073-b0dc-2b1a22580604
+		summarizeBy: sum
+		sourceColumn: balls_remaining
+
+		annotation SummarizationSetBy = Automatic
+
+	column required_run_rate
+		dataType: double
+		lineageTag: 8f3a46b3-ee0d-4e60-b124-002e911440c6
+		summarizeBy: sum
+		sourceColumn: required_run_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column wickets_lost
+		dataType: int64
+		formatString: 0
+		lineageTag: b09a5570-58dc-4f92-aa42-5038c97e751a
+		summarizeBy: sum
+		sourceColumn: wickets_lost
+
+		annotation SummarizationSetBy = Automatic
+
+	column cumulative_wickets
+		dataType: int64
+		formatString: 0
+		lineageTag: 22f389c0-fd4c-4044-af48-bacb6762d7f2
+		summarizeBy: sum
+		sourceColumn: cumulative_wickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column wickets_remaining
+		dataType: int64
+		formatString: 0
+		lineageTag: 66c86b6f-3c03-4349-b168-673aee3460eb
+		summarizeBy: sum
+		sourceColumn: wickets_remaining
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_per_wicket_required
+		dataType: double
+		lineageTag: f9362dd1-0986-48ac-8cb0-aa04ef53ad40
+		summarizeBy: sum
+		sourceColumn: runs_per_wicket_required
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pressure_level
+		dataType: string
+		lineageTag: ec808004-f571-41be-ad27-4263efb6eea2
+		summarizeBy: none
+		sourceColumn: pressure_level
+
+		annotation SummarizationSetBy = Automatic
+
+	column phase
+		dataType: string
+		lineageTag: c4bdd95a-f9ac-4d42-89d2-cad79deac474
+		summarizeBy: none
+		sourceColumn: phase
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_remaining_raw
+		dataType: int64
+		formatString: 0
+		lineageTag: c73bb614-9eb4-41bd-8cd3-38f8643fd59e
+		summarizeBy: sum
+		sourceColumn: runs_remaining_raw
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics chase_progress' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_chase_progress = Source{[Schema="ipl_analytics",Item="chase_progress"]}[Data]
+				in
+				    ipl_analytics_chase_progress
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,20 @@
+table 'ipl_analytics dim_venue'
+	lineageTag: ad50298f-e4d4-4eab-adc2-779647073bef
+
+	column venue_standardized
+		dataType: string
+		lineageTag: f5482a82-adb1-4e72-9983-4d832be689de
+		summarizeBy: none
+		sourceColumn: venue_standardized
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics dim_venue' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_dim_venue = Source{[Schema="ipl_analytics",Item="dim_venue"]}[Data]
+				in
+				    ipl_analytics_dim_venue
+

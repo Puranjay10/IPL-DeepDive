@@ -1,0 +1,86 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "0bdff1b2b61d49808d27",
+  "position": {
+    "x": 336,
+    "y": 150,
+    "z": 100,
+    "height": 125,
+    "width": 288,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics team_dashboard"
+                    }
+                  },
+                  "Property": "Team Wins"
+                }
+              },
+              "queryRef": "ipl_analytics team_dashboard.Team Wins",
+              "nativeQueryRef": "Team Wins",
+              "displayName": "Wins"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ipl_analytics team_dashboard"
+                  }
+                },
+                "Property": "Team Wins"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        },
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "ipl_analytics team_dashboard.Team Wins"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

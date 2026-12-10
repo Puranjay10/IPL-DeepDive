@@ -1,0 +1,3089 @@
+batter,bowling_type,runs,balls_faced,dismissals,bowlers_faced,strike_rate,batting_average
+A Ashish Reddy,Left-arm orthodox,13.0,13.0,0.0,2,100.0,
+A Ashish Reddy,Left-arm pace,20.0,18.0,2.0,5,111.11111111111111,10.0
+A Ashish Reddy,Leg-spin,20.0,15.0,0.0,4,133.33333333333334,
+A Ashish Reddy,Off-spin,34.0,25.0,1.0,6,136.0,34.0
+A Ashish Reddy,Right-arm pace,193.0,122.0,12.0,27,158.19672131147541,16.083333333333332
+A Badoni,Left-arm orthodox,88.0,61.0,4.0,9,144.2622950819672,22.0
+A Badoni,Left-arm pace,193.0,131.0,11.0,17,147.32824427480915,17.545454545454547
+A Badoni,Left-arm wrist-spin,25.0,24.0,1.0,3,104.16666666666667,25.0
+A Badoni,Leg-spin,156.0,125.0,7.0,11,124.8,22.285714285714285
+A Badoni,Off-spin,113.0,100.0,4.0,8,113.0,28.25
+A Badoni,Right-arm pace,603.0,395.0,18.0,54,152.65822784810126,33.5
+A Chandila,Left-arm pace,2.0,2.0,0.0,1,100.0,
+A Chandila,Right-arm pace,2.0,5.0,0.0,3,40.0,
+A Chopra,Left-arm orthodox,7.0,13.0,1.0,2,53.84615384615385,7.0
+A Chopra,Left-arm pace,17.0,17.0,1.0,4,100.0,17.0
+A Chopra,Leg-spin,1.0,1.0,0.0,1,100.0,
+A Chopra,Off-spin,3.0,6.0,1.0,1,50.0,3.0
+A Chopra,Right-arm pace,25.0,34.0,2.0,8,73.52941176470588,12.5
+A Choudhary,Left-arm orthodox,2.0,2.0,0.0,1,100.0,
+A Choudhary,Left-arm pace,5.0,5.0,0.0,1,100.0,
+A Choudhary,Right-arm pace,18.0,13.0,1.0,4,138.46153846153845,18.0
+A Dananjaya,Left-arm pace,2.0,2.0,0.0,1,100.0,
+A Dananjaya,Right-arm pace,2.0,3.0,0.0,1,66.66666666666667,
+A Flintoff,Left-arm orthodox,11.0,10.0,0.0,2,110.0,
+A Flintoff,Left-arm pace,10.0,12.0,1.0,4,83.33333333333333,10.0
+A Flintoff,Leg-spin,3.0,3.0,0.0,1,100.0,
+A Flintoff,Off-spin,8.0,9.0,1.0,2,88.88888888888889,8.0
+A Flintoff,Right-arm pace,30.0,19.0,0.0,5,157.89473684210526,
+A Kamboj,Left-arm pace,5.0,4.0,0.0,1,125.0,
+A Kamboj,Leg-spin,8.0,9.0,2.0,4,88.88888888888889,4.0
+A Kamboj,Right-arm pace,61.0,39.0,1.0,15,156.4102564102564,61.0
+A Kumble,Left-arm orthodox,3.0,5.0,0.0,2,60.0,
+A Kumble,Left-arm pace,9.0,11.0,2.0,4,81.81818181818181,4.5
+A Kumble,Leg-spin,7.0,8.0,0.0,3,87.5,
+A Kumble,Off-spin,1.0,5.0,0.0,2,20.0,
+A Kumble,Right-arm pace,15.0,18.0,0.0,9,83.33333333333333,
+A Manohar,Left-arm orthodox,19.0,26.0,0.0,3,73.07692307692308,
+A Manohar,Left-arm pace,59.0,43.0,3.0,7,137.2093023255814,19.666666666666668
+A Manohar,Left-arm wrist-spin,14.0,22.0,2.0,2,63.63636363636363,7.0
+A Manohar,Leg-spin,53.0,36.0,4.0,8,147.22222222222223,13.25
+A Manohar,Off-spin,15.0,19.0,2.0,4,78.94736842105263,7.5
+A Manohar,Right-arm pace,132.0,89.0,8.0,22,148.31460674157304,16.5
+A Mhatre,Left-arm orthodox,36.0,29.0,0.0,4,124.13793103448276,
+A Mhatre,Left-arm pace,86.0,50.0,2.0,8,172.0,43.0
+A Mhatre,Left-arm wrist-spin,14.0,6.0,0.0,1,233.33333333333334,
+A Mhatre,Leg-spin,20.0,17.0,0.0,2,117.6470588235294,
+A Mhatre,Off-spin,28.0,6.0,0.0,1,466.6666666666667,
+A Mhatre,Right-arm pace,257.0,132.0,10.0,21,194.6969696969697,25.7
+A Mishra,Left-arm orthodox,30.0,28.0,2.0,8,107.14285714285714,15.0
+A Mishra,Left-arm pace,40.0,42.0,8.0,14,95.23809523809524,5.0
+A Mishra,Left-arm wrist-spin,1.0,6.0,1.0,1,16.666666666666668,1.0
+A Mishra,Leg-spin,17.0,36.0,1.0,6,47.22222222222222,17.0
+A Mishra,Off-spin,31.0,32.0,2.0,5,96.875,15.5
+A Mishra,Right-arm pace,262.0,275.0,14.0,49,95.27272727272727,18.714285714285715
+A Mithun,Left-arm orthodox,5.0,3.0,0.0,1,166.66666666666666,
+A Mithun,Leg-spin,1.0,2.0,1.0,2,50.0,1.0
+A Mithun,Off-spin,13.0,8.0,1.0,3,162.5,13.0
+A Mithun,Right-arm pace,15.0,13.0,3.0,4,115.38461538461539,5.0
+A Mukund,Left-arm pace,3.0,7.0,1.0,2,42.857142857142854,3.0
+A Mukund,Off-spin,5.0,4.0,0.0,1,125.0,
+A Mukund,Right-arm pace,11.0,11.0,1.0,3,100.0,11.0
+A Nehra,Left-arm orthodox,7.0,6.0,0.0,1,116.66666666666667,
+A Nehra,Left-arm pace,5.0,16.0,1.0,4,31.25,5.0
+A Nehra,Left-arm wrist-spin,0.0,1.0,0.0,1,0.0,
+A Nehra,Leg-spin,7.0,3.0,0.0,1,233.33333333333334,
+A Nehra,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+A Nehra,Right-arm pace,22.0,35.0,4.0,15,62.857142857142854,5.5
+A Nortje,Left-arm pace,15.0,15.0,2.0,3,100.0,7.5
+A Nortje,Leg-spin,1.0,3.0,0.0,1,33.333333333333336,
+A Nortje,Off-spin,1.0,5.0,0.0,2,20.0,
+A Nortje,Right-arm pace,32.0,27.0,4.0,13,118.51851851851852,8.0
+A Raghuvanshi,Left-arm orthodox,137.0,115.0,7.0,10,119.1304347826087,19.571428571428573
+A Raghuvanshi,Left-arm pace,111.0,77.0,3.0,12,144.15584415584416,37.0
+A Raghuvanshi,Left-arm wrist-spin,12.0,12.0,1.0,2,100.0,12.0
+A Raghuvanshi,Leg-spin,156.0,102.0,1.0,11,152.94117647058823,156.0
+A Raghuvanshi,Off-spin,39.0,26.0,0.0,5,150.0,
+A Raghuvanshi,Right-arm pace,430.0,276.0,12.0,37,155.79710144927537,35.833333333333336
+A Singh,Left-arm orthodox,0.0,2.0,1.0,1,0.0,0.0
+A Singh,Left-arm pace,1.0,1.0,0.0,1,100.0,
+A Singh,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+A Singh,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+A Singh,Right-arm pace,1.0,5.0,1.0,2,20.0,1.0
+A Symonds,Left-arm orthodox,112.0,102.0,4.0,10,109.80392156862744,28.0
+A Symonds,Left-arm pace,80.0,58.0,0.0,9,137.93103448275863,
+A Symonds,Leg-spin,190.0,126.0,5.0,7,150.79365079365078,38.0
+A Symonds,Off-spin,124.0,105.0,3.0,14,118.0952380952381,41.333333333333336
+A Symonds,Right-arm pace,468.0,359.0,12.0,47,130.36211699164346,39.0
+A Tomar,Left-arm pace,0.0,2.0,1.0,1,0.0,0.0
+A Tomar,Right-arm pace,4.0,6.0,0.0,1,66.66666666666667,
+A Uniyal,Left-arm pace,3.0,3.0,0.0,1,100.0,
+A Uniyal,Leg-spin,1.0,3.0,0.0,1,33.333333333333336,
+A Uniyal,Right-arm pace,0.0,1.0,1.0,1,0.0,0.0
+A Zampa,Left-arm pace,0.0,2.0,1.0,2,0.0,0.0
+A Zampa,Left-arm wrist-spin,1.0,2.0,0.0,1,50.0,
+A Zampa,Leg-spin,7.0,10.0,2.0,3,70.0,3.5
+A Zampa,Off-spin,2.0,5.0,0.0,2,40.0,
+A Zampa,Right-arm pace,5.0,5.0,2.0,3,100.0,2.5
+AA Bilakhia,Left-arm orthodox,1.0,5.0,1.0,1,20.0,1.0
+AA Bilakhia,Left-arm pace,20.0,24.0,0.0,3,83.33333333333333,
+AA Bilakhia,Leg-spin,14.0,17.0,2.0,3,82.3529411764706,7.0
+AA Bilakhia,Off-spin,6.0,15.0,0.0,4,40.0,
+AA Bilakhia,Right-arm pace,28.0,24.0,2.0,7,116.66666666666667,14.0
+AA Chavan,Off-spin,1.0,3.0,0.0,1,33.333333333333336,
+AA Chavan,Right-arm pace,11.0,8.0,1.0,4,137.5,11.0
+AA Jhunjhunwala,Left-arm orthodox,42.0,32.0,1.0,5,131.25,42.0
+AA Jhunjhunwala,Left-arm pace,33.0,32.0,3.0,6,103.125,11.0
+AA Jhunjhunwala,Leg-spin,34.0,36.0,0.0,4,94.44444444444444,
+AA Jhunjhunwala,Off-spin,26.0,18.0,1.0,5,144.44444444444446,26.0
+AA Jhunjhunwala,Right-arm pace,82.0,92.0,7.0,24,89.1304347826087,11.714285714285714
+AA Kulkarni,Left-arm orthodox,2.0,7.0,1.0,1,28.571428571428573,2.0
+AA Kulkarni,Left-arm pace,4.0,4.0,1.0,1,100.0,4.0
+AA Kulkarni,Leg-spin,8.0,7.0,0.0,1,114.28571428571429,
+AA Kulkarni,Right-arm pace,12.0,15.0,2.0,5,80.0,6.0
+AA Noffke,Right-arm pace,9.0,10.0,1.0,2,90.0,9.0
+AB Agarkar,Left-arm orthodox,8.0,15.0,1.0,3,53.333333333333336,8.0
+AB Agarkar,Left-arm pace,53.0,32.0,2.0,8,165.625,26.5
+AB Agarkar,Leg-spin,5.0,13.0,0.0,2,38.46153846153846,
+AB Agarkar,Off-spin,13.0,17.0,1.0,5,76.47058823529412,13.0
+AB Agarkar,Right-arm pace,100.0,77.0,4.0,22,129.87012987012986,25.0
+AB Barath,Left-arm orthodox,2.0,9.0,1.0,2,22.22222222222222,2.0
+AB Barath,Left-arm pace,4.0,3.0,0.0,1,133.33333333333334,
+AB Barath,Off-spin,19.0,13.0,1.0,4,146.15384615384616,19.0
+AB Barath,Right-arm pace,17.0,17.0,0.0,4,100.0,
+AB Dinda,Left-arm pace,11.0,14.0,1.0,4,78.57142857142857,11.0
+AB Dinda,Leg-spin,2.0,6.0,2.0,2,33.333333333333336,1.0
+AB Dinda,Off-spin,7.0,9.0,0.0,3,77.77777777777777,
+AB Dinda,Right-arm pace,6.0,19.0,6.0,9,31.57894736842105,1.0
+AB McDonald,Left-arm orthodox,7.0,10.0,1.0,3,70.0,7.0
+AB McDonald,Left-arm pace,21.0,9.0,1.0,2,233.33333333333334,21.0
+AB McDonald,Leg-spin,4.0,5.0,1.0,2,80.0,4.0
+AB McDonald,Off-spin,8.0,12.0,0.0,2,66.66666666666667,
+AB McDonald,Right-arm pace,83.0,64.0,2.0,14,129.6875,41.5
+AB de Villiers,Left-arm orthodox,631.0,497.0,16.0,21,126.96177062374245,39.4375
+AB de Villiers,Left-arm pace,560.0,338.0,13.0,28,165.68047337278105,43.07692307692308
+AB de Villiers,Left-arm wrist-spin,45.0,25.0,0.0,3,180.0,
+AB de Villiers,Leg-spin,668.0,529.0,22.0,27,126.27599243856332,30.363636363636363
+AB de Villiers,Off-spin,492.0,348.0,12.0,24,141.3793103448276,41.0
+AB de Villiers,Right-arm pace,2785.0,1674.0,59.0,108,166.36798088410993,47.20338983050848
+AC Blizzard,Left-arm orthodox,25.0,20.0,1.0,5,125.0,25.0
+AC Blizzard,Left-arm pace,11.0,15.0,2.0,4,73.33333333333333,5.5
+AC Blizzard,Off-spin,2.0,13.0,1.0,3,15.384615384615385,2.0
+AC Blizzard,Right-arm pace,82.0,42.0,3.0,7,195.23809523809524,27.333333333333332
+AC Gilchrist,Left-arm orthodox,56.0,41.0,3.0,7,136.58536585365854,18.666666666666668
+AC Gilchrist,Left-arm pace,364.0,224.0,14.0,14,162.5,26.0
+AC Gilchrist,Leg-spin,115.0,105.0,8.0,7,109.52380952380952,14.375
+AC Gilchrist,Off-spin,332.0,290.0,14.0,24,114.48275862068965,23.714285714285715
+AC Gilchrist,Right-arm pace,1202.0,835.0,36.0,64,143.95209580838323,33.388888888888886
+AC Thomas,Left-arm pace,7.0,6.0,0.0,2,116.66666666666667,
+AC Thomas,Off-spin,1.0,1.0,0.0,1,100.0,
+AC Thomas,Right-arm pace,12.0,12.0,2.0,5,100.0,6.0
+AC Voges,Left-arm orthodox,32.0,22.0,0.0,4,145.45454545454547,
+AC Voges,Left-arm pace,32.0,18.0,1.0,4,177.77777777777777,32.0
+AC Voges,Leg-spin,18.0,15.0,1.0,4,120.0,18.0
+AC Voges,Off-spin,17.0,16.0,0.0,3,106.25,
+AC Voges,Right-arm pace,82.0,72.0,2.0,15,113.88888888888889,41.0
+AD Hales,Left-arm orthodox,6.0,4.0,0.0,1,150.0,
+AD Hales,Left-arm pace,16.0,16.0,0.0,3,100.0,
+AD Hales,Leg-spin,15.0,19.0,1.0,3,78.94736842105263,15.0
+AD Hales,Off-spin,9.0,18.0,2.0,3,50.0,4.5
+AD Hales,Right-arm pace,102.0,61.0,3.0,12,167.21311475409837,34.0
+AD Mascarenhas,Left-arm pace,9.0,6.0,2.0,3,150.0,4.5
+AD Mascarenhas,Leg-spin,8.0,7.0,0.0,2,114.28571428571429,
+AD Mascarenhas,Off-spin,17.0,22.0,2.0,4,77.27272727272727,8.5
+AD Mascarenhas,Right-arm pace,45.0,43.0,5.0,11,104.65116279069767,9.0
+AD Mathews,Left-arm orthodox,73.0,73.0,3.0,11,100.0,24.333333333333332
+AD Mathews,Left-arm pace,117.0,78.0,3.0,10,150.0,39.0
+AD Mathews,Left-arm wrist-spin,10.0,5.0,0.0,2,200.0,
+AD Mathews,Leg-spin,55.0,41.0,2.0,5,134.14634146341464,27.5
+AD Mathews,Off-spin,141.0,105.0,4.0,9,134.28571428571428,35.25
+AD Mathews,Right-arm pace,328.0,273.0,16.0,44,120.14652014652015,20.5
+AD Nath,Left-arm orthodox,21.0,14.0,1.0,3,150.0,21.0
+AD Nath,Left-arm pace,8.0,16.0,1.0,5,50.0,8.0
+AD Nath,Left-arm wrist-spin,1.0,2.0,0.0,1,50.0,
+AD Nath,Leg-spin,16.0,22.0,3.0,5,72.72727272727273,5.333333333333333
+AD Nath,Off-spin,3.0,6.0,0.0,3,50.0,
+AD Nath,Right-arm pace,41.0,38.0,5.0,13,107.89473684210526,8.2
+AD Russell,Left-arm orthodox,227.0,142.0,3.0,14,159.85915492957747,75.66666666666667
+AD Russell,Left-arm pace,383.0,216.0,18.0,26,177.3148148148148,21.27777777777778
+AD Russell,Left-arm wrist-spin,37.0,25.0,2.0,3,148.0,18.5
+AD Russell,Leg-spin,362.0,253.0,14.0,19,143.08300395256916,25.857142857142858
+AD Russell,Off-spin,96.0,59.0,4.0,11,162.71186440677965,24.0
+AD Russell,Right-arm pace,1550.0,830.0,49.0,83,186.74698795180723,31.632653061224488
+AF Milne,Left-arm pace,3.0,4.0,0.0,2,75.0,
+AF Milne,Leg-spin,3.0,6.0,1.0,1,50.0,3.0
+AF Milne,Off-spin,1.0,1.0,0.0,1,100.0,
+AF Milne,Right-arm pace,18.0,20.0,3.0,8,90.0,6.0
+AG Murtaza,Left-arm pace,1.0,1.0,0.0,1,100.0,
+AG Murtaza,Off-spin,6.0,6.0,1.0,2,100.0,6.0
+AG Murtaza,Right-arm pace,3.0,7.0,0.0,3,42.857142857142854,
+AG Paunikar,Left-arm orthodox,18.0,11.0,2.0,3,163.63636363636363,9.0
+AG Paunikar,Right-arm pace,31.0,47.0,3.0,8,65.95744680851064,10.333333333333334
+AJ Finch,Left-arm orthodox,245.0,190.0,12.0,15,128.94736842105263,20.416666666666668
+AJ Finch,Left-arm pace,403.0,316.0,11.0,26,127.53164556962025,36.63636363636363
+AJ Finch,Left-arm wrist-spin,18.0,10.0,1.0,1,180.0,18.0
+AJ Finch,Leg-spin,261.0,179.0,11.0,15,145.81005586592178,23.727272727272727
+AJ Finch,Off-spin,179.0,136.0,5.0,15,131.61764705882354,35.8
+AJ Finch,Right-arm pace,986.0,804.0,42.0,84,122.636815920398,23.476190476190474
+AJ Hosein,Right-arm pace,21.0,13.0,0.0,4,161.53846153846155,
+AJ Turner,Leg-spin,13.0,5.0,2.0,2,260.0,6.5
+AJ Turner,Off-spin,3.0,4.0,0.0,2,75.0,
+AJ Turner,Right-arm pace,8.0,19.0,3.0,7,42.10526315789474,2.6666666666666665
+AJ Tye,Left-arm orthodox,13.0,6.0,1.0,2,216.66666666666666,13.0
+AJ Tye,Left-arm pace,17.0,9.0,1.0,3,188.88888888888889,17.0
+AJ Tye,Leg-spin,2.0,3.0,0.0,1,66.66666666666667,
+AJ Tye,Off-spin,6.0,6.0,0.0,3,100.0,
+AJ Tye,Right-arm pace,53.0,52.0,6.0,14,101.92307692307692,8.833333333333334
+AK Markram,Left-arm orthodox,180.0,147.0,11.0,15,122.44897959183673,16.363636363636363
+AK Markram,Left-arm pace,228.0,170.0,8.0,19,134.11764705882354,28.5
+AK Markram,Left-arm wrist-spin,61.0,45.0,1.0,3,135.55555555555554,61.0
+AK Markram,Leg-spin,318.0,220.0,8.0,18,144.54545454545453,39.75
+AK Markram,Off-spin,162.0,138.0,4.0,12,117.3913043478261,40.5
+AK Markram,Right-arm pace,722.0,514.0,23.0,57,140.4669260700389,31.391304347826086
+AL Menaria,Left-arm orthodox,79.0,63.0,3.0,10,125.39682539682539,26.333333333333332
+AL Menaria,Left-arm pace,37.0,32.0,3.0,6,115.625,12.333333333333334
+AL Menaria,Leg-spin,46.0,38.0,4.0,3,121.05263157894737,11.5
+AL Menaria,Off-spin,64.0,72.0,6.0,9,88.88888888888889,10.666666666666666
+AL Menaria,Right-arm pace,175.0,151.0,5.0,29,115.89403973509934,35.0
+AM Ghazanfar,Right-arm pace,2.0,3.0,0.0,2,66.66666666666667,
+AM Nayar,Left-arm orthodox,48.0,48.0,3.0,8,100.0,16.0
+AM Nayar,Left-arm pace,76.0,71.0,8.0,13,107.04225352112677,9.5
+AM Nayar,Leg-spin,83.0,74.0,2.0,7,112.16216216216216,41.5
+AM Nayar,Off-spin,111.0,109.0,9.0,19,101.8348623853211,12.333333333333334
+AM Nayar,Right-arm pace,354.0,275.0,14.0,49,128.72727272727272,25.285714285714285
+AM Rahane,Left-arm orthodox,697.0,587.0,22.0,30,118.73935264054515,31.681818181818183
+AM Rahane,Left-arm pace,885.0,656.0,27.0,42,134.90853658536585,32.77777777777778
+AM Rahane,Left-arm wrist-spin,74.0,81.0,6.0,6,91.35802469135803,12.333333333333334
+AM Rahane,Leg-spin,707.0,571.0,29.0,27,123.81786339754817,24.379310344827587
+AM Rahane,Off-spin,379.0,310.0,16.0,21,122.25806451612904,23.6875
+AM Rahane,Right-arm pace,2620.0,2066.0,72.0,133,126.81510164569215,36.388888888888886
+AM Rahane,Unknown,5.0,2.0,0.0,1,250.0,
+AN Ahmed,Left-arm orthodox,3.0,2.0,0.0,1,150.0,
+AN Ahmed,Left-arm pace,8.0,8.0,0.0,3,100.0,
+AN Ahmed,Off-spin,7.0,7.0,0.0,2,100.0,
+AN Ahmed,Right-arm pace,18.0,9.0,1.0,4,200.0,18.0
+AN Ghosh,Right-arm pace,7.0,8.0,2.0,3,87.5,3.5
+AP Dole,Left-arm orthodox,0.0,2.0,0.0,1,0.0,
+AP Dole,Left-arm pace,7.0,5.0,0.0,1,140.0,
+AP Dole,Off-spin,5.0,4.0,1.0,1,125.0,5.0
+AP Dole,Right-arm pace,22.0,11.0,1.0,3,200.0,22.0
+AP Majumdar,Left-arm orthodox,41.0,25.0,1.0,4,164.0,41.0
+AP Majumdar,Off-spin,13.0,18.0,2.0,5,72.22222222222223,6.5
+AP Majumdar,Right-arm pace,33.0,33.0,1.0,5,100.0,33.0
+AP Tare,Left-arm orthodox,23.0,26.0,2.0,4,88.46153846153847,11.5
+AP Tare,Left-arm pace,74.0,41.0,5.0,10,180.4878048780488,14.8
+AP Tare,Leg-spin,19.0,15.0,1.0,4,126.66666666666667,19.0
+AP Tare,Off-spin,14.0,12.0,0.0,3,116.66666666666667,
+AP Tare,Right-arm pace,209.0,179.0,16.0,29,116.75977653631286,13.0625
+AR Bawne,Off-spin,2.0,4.0,0.0,1,50.0,
+AR Bawne,Right-arm pace,10.0,8.0,0.0,2,125.0,
+AR Patel,Left-arm orthodox,162.0,101.0,1.0,11,160.3960396039604,162.0
+AR Patel,Left-arm pace,291.0,198.0,15.0,31,146.96969696969697,19.4
+AR Patel,Left-arm wrist-spin,49.0,30.0,3.0,2,163.33333333333334,16.333333333333332
+AR Patel,Leg-spin,418.0,314.0,15.0,20,133.12101910828025,27.866666666666667
+AR Patel,Off-spin,191.0,177.0,12.0,19,107.909604519774,15.916666666666666
+AR Patel,Right-arm pace,978.0,742.0,48.0,88,131.80592991913747,20.375
+AS Joseph,Left-arm pace,5.0,7.0,0.0,3,71.42857142857143,
+AS Joseph,Left-arm wrist-spin,1.0,1.0,0.0,1,100.0,
+AS Joseph,Right-arm pace,21.0,24.0,1.0,7,87.5,21.0
+AS Rajpoot,Left-arm pace,1.0,2.0,0.0,1,50.0,
+AS Rajpoot,Left-arm wrist-spin,7.0,5.0,0.0,1,140.0,
+AS Rajpoot,Leg-spin,2.0,3.0,0.0,1,66.66666666666667,
+AS Rajpoot,Right-arm pace,16.0,31.0,4.0,10,51.61290322580645,4.0
+AS Raut,Left-arm orthodox,15.0,23.0,3.0,5,65.21739130434783,5.0
+AS Raut,Left-arm pace,22.0,20.0,1.0,5,110.0,22.0
+AS Raut,Leg-spin,11.0,15.0,2.0,3,73.33333333333333,5.5
+AS Raut,Off-spin,24.0,21.0,2.0,6,114.28571428571429,12.0
+AS Raut,Right-arm pace,122.0,88.0,1.0,22,138.63636363636363,122.0
+AS Roy,Left-arm orthodox,2.0,2.0,0.0,1,100.0,
+AS Roy,Left-arm pace,9.0,14.0,4.0,5,64.28571428571429,2.25
+AS Roy,Left-arm wrist-spin,0.0,1.0,1.0,1,0.0,0.0
+AS Roy,Leg-spin,22.0,15.0,0.0,5,146.66666666666666,
+AS Roy,Off-spin,3.0,3.0,0.0,1,100.0,
+AS Roy,Right-arm pace,42.0,29.0,3.0,12,144.82758620689654,14.0
+AS Yadav,Left-arm pace,1.0,2.0,0.0,1,50.0,
+AS Yadav,Leg-spin,2.0,2.0,0.0,1,100.0,
+AS Yadav,Off-spin,10.0,10.0,1.0,2,100.0,10.0
+AS Yadav,Right-arm pace,36.0,25.0,4.0,8,144.0,9.0
+AT Carey,Left-arm pace,4.0,7.0,2.0,3,57.142857142857146,2.0
+AT Carey,Leg-spin,2.0,1.0,0.0,1,200.0,
+AT Carey,Right-arm pace,26.0,21.0,0.0,4,123.80952380952381,
+AT Rayudu,Left-arm orthodox,493.0,391.0,15.0,22,126.08695652173913,32.86666666666667
+AT Rayudu,Left-arm pace,547.0,401.0,25.0,36,136.40897755610973,21.88
+AT Rayudu,Left-arm wrist-spin,47.0,47.0,2.0,4,100.0,23.5
+AT Rayudu,Leg-spin,673.0,584.0,22.0,26,115.23972602739725,30.59090909090909
+AT Rayudu,Off-spin,457.0,372.0,15.0,30,122.84946236559139,30.466666666666665
+AT Rayudu,Right-arm pace,2131.0,1614.0,69.0,116,132.03221809169764,30.884057971014492
+AU Rashid,Leg-spin,9.0,8.0,2.0,2,112.5,4.5
+AU Rashid,Off-spin,6.0,3.0,0.0,1,200.0,
+AU Rashid,Right-arm pace,7.0,5.0,0.0,1,140.0,
+AUK Pathan,Leg-spin,4.0,4.0,1.0,1,100.0,4.0
+AUK Pathan,Right-arm pace,35.0,19.0,4.0,7,184.21052631578948,8.75
+Abdul Basith,Right-arm pace,1.0,1.0,0.0,1,100.0,
+Abdul Samad,Left-arm orthodox,35.0,51.0,4.0,10,68.62745098039215,8.75
+Abdul Samad,Left-arm pace,171.0,94.0,8.0,14,181.91489361702128,21.375
+Abdul Samad,Left-arm wrist-spin,18.0,14.0,0.0,2,128.57142857142858,
+Abdul Samad,Leg-spin,109.0,91.0,7.0,12,119.78021978021978,15.571428571428571
+Abdul Samad,Off-spin,44.0,36.0,0.0,4,122.22222222222223,
+Abdul Samad,Right-arm pace,482.0,292.0,25.0,47,165.06849315068493,19.28
+Abdur Razzak,Left-arm pace,0.0,2.0,0.0,1,0.0,
+Abhishek Sharma,Left-arm orthodox,95.0,69.0,6.0,7,137.68115942028984,15.833333333333334
+Abhishek Sharma,Left-arm pace,511.0,288.0,14.0,22,177.43055555555554,36.5
+Abhishek Sharma,Left-arm wrist-spin,64.0,32.0,2.0,2,200.0,32.0
+Abhishek Sharma,Leg-spin,341.0,158.0,9.0,13,215.8227848101266,37.888888888888886
+Abhishek Sharma,Off-spin,333.0,176.0,8.0,15,189.20454545454547,41.625
+Abhishek Sharma,Right-arm pace,1035.0,666.0,41.0,68,155.40540540540542,25.24390243902439
+Abishek Porel,Left-arm orthodox,67.0,40.0,3.0,8,167.5,22.333333333333332
+Abishek Porel,Left-arm pace,94.0,70.0,3.0,14,134.28571428571428,31.333333333333332
+Abishek Porel,Leg-spin,110.0,95.0,6.0,13,115.78947368421052,18.333333333333332
+Abishek Porel,Off-spin,67.0,56.0,5.0,8,119.64285714285714,13.4
+Abishek Porel,Right-arm pace,431.0,268.0,13.0,37,160.82089552238807,33.15384615384615
+Akash Deep,Left-arm orthodox,0.0,2.0,1.0,1,0.0,0.0
+Akash Deep,Leg-spin,13.0,7.0,1.0,2,185.71428571428572,13.0
+Akash Deep,Off-spin,4.0,1.0,0.0,1,400.0,
+Akash Deep,Right-arm pace,8.0,4.0,1.0,4,200.0,8.0
+Akash Madhwal,Left-arm pace,1.0,2.0,0.0,1,50.0,
+Akash Madhwal,Leg-spin,3.0,7.0,0.0,1,42.857142857142854,
+Akash Madhwal,Right-arm pace,4.0,5.0,0.0,3,80.0,
+Akshat Raghuwanshi,Left-arm orthodox,7.0,8.0,0.0,1,87.5,
+Akshat Raghuwanshi,Left-arm pace,8.0,4.0,0.0,1,200.0,
+Akshat Raghuwanshi,Left-arm wrist-spin,2.0,3.0,0.0,1,66.66666666666667,
+Akshat Raghuwanshi,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+Akshat Raghuwanshi,Off-spin,11.0,6.0,0.0,2,183.33333333333334,
+Akshat Raghuwanshi,Right-arm pace,1.0,3.0,1.0,1,33.333333333333336,1.0
+Aman Hakim Khan,Left-arm orthodox,1.0,5.0,1.0,3,20.0,1.0
+Aman Hakim Khan,Left-arm pace,26.0,17.0,0.0,4,152.94117647058823,
+Aman Hakim Khan,Left-arm wrist-spin,9.0,14.0,0.0,1,64.28571428571429,
+Aman Hakim Khan,Leg-spin,22.0,27.0,2.0,3,81.48148148148148,11.0
+Aman Hakim Khan,Off-spin,6.0,5.0,2.0,3,120.0,3.0
+Aman Hakim Khan,Right-arm pace,51.0,36.0,4.0,10,141.66666666666666,12.75
+Aniket Verma,Left-arm orthodox,55.0,35.0,2.0,7,157.14285714285714,27.5
+Aniket Verma,Left-arm pace,16.0,12.0,0.0,6,133.33333333333334,
+Aniket Verma,Left-arm wrist-spin,13.0,14.0,2.0,2,92.85714285714286,6.5
+Aniket Verma,Leg-spin,87.0,34.0,4.0,6,255.88235294117646,21.75
+Aniket Verma,Off-spin,5.0,3.0,0.0,1,166.66666666666666,
+Aniket Verma,Right-arm pace,139.0,98.0,6.0,24,141.83673469387756,23.166666666666668
+Anirudh Singh,Left-arm orthodox,11.0,9.0,1.0,2,122.22222222222223,11.0
+Anirudh Singh,Leg-spin,9.0,13.0,1.0,2,69.23076923076923,9.0
+Anirudh Singh,Off-spin,5.0,3.0,0.0,1,166.66666666666666,
+Anirudh Singh,Right-arm pace,38.0,41.0,2.0,8,92.6829268292683,19.0
+Ankit Sharma,Left-arm orthodox,12.0,9.0,0.0,1,133.33333333333334,
+Ankit Sharma,Left-arm pace,0.0,2.0,1.0,2,0.0,0.0
+Ankit Sharma,Leg-spin,23.0,21.0,1.0,4,109.52380952380952,23.0
+Ankit Sharma,Off-spin,18.0,8.0,1.0,1,225.0,18.0
+Ankit Sharma,Right-arm pace,34.0,27.0,4.0,12,125.92592592592592,8.5
+Ankit Soni,Left-arm pace,7.0,3.0,1.0,2,233.33333333333334,7.0
+Ankit Soni,Right-arm pace,0.0,6.0,1.0,2,0.0,0.0
+Anmolpreet Singh,Left-arm orthodox,15.0,11.0,1.0,2,136.36363636363637,15.0
+Anmolpreet Singh,Left-arm pace,18.0,13.0,0.0,3,138.46153846153845,
+Anmolpreet Singh,Left-arm wrist-spin,4.0,6.0,1.0,1,66.66666666666667,4.0
+Anmolpreet Singh,Leg-spin,15.0,15.0,2.0,3,100.0,7.5
+Anmolpreet Singh,Off-spin,6.0,4.0,0.0,1,150.0,
+Anmolpreet Singh,Right-arm pace,81.0,66.0,5.0,11,122.72727272727273,16.2
+Anuj Rawat,Left-arm orthodox,9.0,11.0,0.0,2,81.81818181818181,
+Anuj Rawat,Left-arm pace,65.0,51.0,3.0,11,127.45098039215686,21.666666666666668
+Anuj Rawat,Left-arm wrist-spin,2.0,8.0,0.0,1,25.0,
+Anuj Rawat,Leg-spin,33.0,28.0,2.0,7,117.85714285714286,16.5
+Anuj Rawat,Off-spin,18.0,31.0,2.0,5,58.064516129032256,9.0
+Anuj Rawat,Right-arm pace,191.0,138.0,7.0,27,138.40579710144928,27.285714285714285
+Anureet Singh,Left-arm orthodox,1.0,1.0,0.0,1,100.0,
+Anureet Singh,Left-arm pace,3.0,12.0,2.0,3,25.0,1.5
+Anureet Singh,Leg-spin,8.0,3.0,0.0,1,266.6666666666667,
+Anureet Singh,Off-spin,2.0,2.0,0.0,1,100.0,
+Anureet Singh,Right-arm pace,22.0,29.0,2.0,9,75.86206896551724,11.0
+Arjun Tendulkar,Left-arm pace,4.0,4.0,0.0,2,100.0,
+Arjun Tendulkar,Right-arm pace,14.0,10.0,1.0,2,140.0,14.0
+Arshad Khan,Left-arm orthodox,12.0,12.0,2.0,5,100.0,6.0
+Arshad Khan,Left-arm pace,24.0,11.0,0.0,2,218.1818181818182,
+Arshad Khan,Left-arm wrist-spin,19.0,16.0,1.0,2,118.75,19.0
+Arshad Khan,Off-spin,7.0,3.0,0.0,1,233.33333333333334,
+Arshad Khan,Right-arm pace,80.0,53.0,3.0,12,150.9433962264151,26.666666666666668
+Arshad Khan (2),Left-arm pace,5.0,4.0,1.0,1,125.0,5.0
+Arshdeep Singh,Left-arm orthodox,0.0,3.0,0.0,1,0.0,
+Arshdeep Singh,Left-arm pace,9.0,16.0,2.0,3,56.25,4.5
+Arshdeep Singh,Leg-spin,1.0,1.0,0.0,1,100.0,
+Arshdeep Singh,Off-spin,0.0,3.0,0.0,2,0.0,
+Arshdeep Singh,Right-arm pace,22.0,24.0,4.0,15,91.66666666666667,5.5
+Ashok Sharma,Right-arm pace,1.0,4.0,0.0,2,25.0,
+Ashutosh Sharma,Left-arm orthodox,30.0,37.0,4.0,7,81.08108108108108,7.5
+Ashutosh Sharma,Left-arm pace,47.0,34.0,2.0,8,138.23529411764707,23.5
+Ashutosh Sharma,Left-arm wrist-spin,12.0,7.0,1.0,1,171.42857142857142,12.0
+Ashutosh Sharma,Leg-spin,85.0,45.0,1.0,7,188.88888888888889,85.0
+Ashutosh Sharma,Off-spin,13.0,13.0,0.0,2,100.0,
+Ashutosh Sharma,Right-arm pace,377.0,198.0,11.0,34,190.40404040404042,34.27272727272727
+Ashwani Kumar,Left-arm pace,1.0,2.0,0.0,1,50.0,
+Ashwani Kumar,Right-arm pace,0.0,4.0,0.0,1,0.0,
+Atharva Taide,Left-arm orthodox,35.0,22.0,1.0,3,159.0909090909091,35.0
+Atharva Taide,Left-arm pace,32.0,26.0,1.0,6,123.07692307692308,32.0
+Atharva Taide,Left-arm wrist-spin,7.0,8.0,0.0,1,87.5,
+Atharva Taide,Leg-spin,33.0,24.0,2.0,4,137.5,16.5
+Atharva Taide,Off-spin,3.0,4.0,0.0,2,75.0,
+Atharva Taide,Right-arm pace,150.0,93.0,5.0,19,161.29032258064515,30.0
+Auqib Nabi,Left-arm wrist-spin,4.0,1.0,0.0,1,400.0,
+Auqib Nabi,Right-arm pace,10.0,3.0,1.0,2,333.3333333333333,10.0
+Avesh Khan,Left-arm pace,6.0,4.0,0.0,2,150.0,
+Avesh Khan,Leg-spin,28.0,9.0,1.0,2,311.1111111111111,28.0
+Avesh Khan,Right-arm pace,34.0,30.0,2.0,15,113.33333333333333,17.0
+Azhar Mahmood,Left-arm orthodox,34.0,21.0,2.0,5,161.9047619047619,17.0
+Azhar Mahmood,Left-arm pace,44.0,44.0,3.0,5,100.0,14.666666666666666
+Azhar Mahmood,Leg-spin,6.0,5.0,2.0,1,120.0,3.0
+Azhar Mahmood,Off-spin,68.0,53.0,4.0,8,128.30188679245282,17.0
+Azhar Mahmood,Right-arm pace,236.0,180.0,8.0,33,131.11111111111111,29.5
+Azmatullah Omarzai,Left-arm orthodox,13.0,20.0,2.0,6,65.0,6.5
+Azmatullah Omarzai,Left-arm pace,19.0,10.0,1.0,4,190.0,19.0
+Azmatullah Omarzai,Left-arm wrist-spin,2.0,4.0,1.0,1,50.0,2.0
+Azmatullah Omarzai,Leg-spin,29.0,14.0,0.0,4,207.14285714285714,
+Azmatullah Omarzai,Off-spin,5.0,2.0,0.0,1,250.0,
+Azmatullah Omarzai,Right-arm pace,83.0,51.0,6.0,14,162.7450980392157,13.833333333333334
+B Akhil,Left-arm pace,22.0,11.0,0.0,3,200.0,
+B Akhil,Leg-spin,20.0,8.0,1.0,2,250.0,20.0
+B Akhil,Off-spin,10.0,7.0,0.0,2,142.85714285714286,
+B Akhil,Right-arm pace,24.0,29.0,4.0,11,82.75862068965517,6.0
+B Chipli,Left-arm orthodox,33.0,42.0,2.0,7,78.57142857142857,16.5
+B Chipli,Left-arm pace,71.0,48.0,2.0,8,147.91666666666666,35.5
+B Chipli,Leg-spin,11.0,8.0,0.0,3,137.5,
+B Chipli,Off-spin,51.0,34.0,0.0,5,150.0,
+B Chipli,Right-arm pace,114.0,119.0,11.0,28,95.7983193277311,10.363636363636363
+B Indrajith,Left-arm orthodox,3.0,3.0,0.0,1,100.0,
+B Indrajith,Left-arm pace,9.0,18.0,1.0,3,50.0,9.0
+B Indrajith,Left-arm wrist-spin,0.0,1.0,1.0,1,0.0,0.0
+B Indrajith,Right-arm pace,9.0,8.0,1.0,1,112.5,9.0
+B Kumar,Left-arm orthodox,18.0,16.0,2.0,4,112.5,9.0
+B Kumar,Left-arm pace,39.0,49.0,8.0,16,79.59183673469387,4.875
+B Kumar,Left-arm wrist-spin,14.0,11.0,0.0,2,127.27272727272727,
+B Kumar,Leg-spin,19.0,34.0,4.0,9,55.88235294117647,4.75
+B Kumar,Off-spin,13.0,21.0,1.0,5,61.904761904761905,13.0
+B Kumar,Right-arm pace,251.0,246.0,20.0,56,102.03252032520325,12.55
+B Laughlin,Left-arm orthodox,1.0,1.0,0.0,1,100.0,
+B Laughlin,Left-arm pace,1.0,1.0,0.0,1,100.0,
+B Laughlin,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+B Laughlin,Right-arm pace,3.0,10.0,1.0,3,30.0,3.0
+B Lee,Left-arm orthodox,11.0,11.0,1.0,4,100.0,11.0
+B Lee,Left-arm pace,22.0,14.0,2.0,3,157.14285714285714,11.0
+B Lee,Off-spin,17.0,17.0,2.0,6,100.0,8.5
+B Lee,Right-arm pace,74.0,55.0,4.0,17,134.54545454545453,18.5
+B Sai Sudharsan,Left-arm orthodox,314.0,182.0,3.0,14,172.52747252747253,104.66666666666667
+B Sai Sudharsan,Left-arm pace,451.0,328.0,8.0,19,137.5,56.375
+B Sai Sudharsan,Left-arm wrist-spin,73.0,60.0,1.0,3,121.66666666666667,73.0
+B Sai Sudharsan,Leg-spin,306.0,198.0,7.0,16,154.54545454545453,43.714285714285715
+B Sai Sudharsan,Off-spin,171.0,114.0,3.0,11,150.0,57.0
+B Sai Sudharsan,Right-arm pace,1200.0,804.0,29.0,64,149.2537313432836,41.37931034482759
+B Stanlake,Right-arm pace,5.0,2.0,0.0,1,250.0,
+B Sumanth,Left-arm orthodox,9.0,8.0,0.0,2,112.5,
+B Sumanth,Left-arm pace,6.0,11.0,1.0,4,54.54545454545455,6.0
+B Sumanth,Leg-spin,0.0,2.0,0.0,1,0.0,
+B Sumanth,Off-spin,7.0,7.0,0.0,2,100.0,
+B Sumanth,Right-arm pace,13.0,9.0,0.0,5,144.44444444444446,
+BA Bhatt,Leg-spin,0.0,5.0,0.0,1,0.0,
+BA Bhatt,Off-spin,6.0,2.0,0.0,1,300.0,
+BA Stokes,Left-arm orthodox,135.0,81.0,1.0,7,166.66666666666666,135.0
+BA Stokes,Left-arm pace,160.0,104.0,4.0,15,153.84615384615384,40.0
+BA Stokes,Left-arm wrist-spin,21.0,20.0,1.0,1,105.0,21.0
+BA Stokes,Leg-spin,127.0,103.0,8.0,10,123.30097087378641,15.875
+BA Stokes,Off-spin,84.0,68.0,5.0,9,123.52941176470588,16.8
+BA Stokes,Right-arm pace,408.0,322.0,19.0,38,126.7080745341615,21.473684210526315
+BAW Mendis,Left-arm pace,2.0,3.0,0.0,1,66.66666666666667,
+BAW Mendis,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+BAW Mendis,Right-arm pace,1.0,2.0,1.0,2,50.0,1.0
+BB McCullum,Left-arm orthodox,407.0,383.0,19.0,25,106.26631853785901,21.42105263157895
+BB McCullum,Left-arm pace,534.0,411.0,15.0,25,129.92700729927006,35.6
+BB McCullum,Left-arm wrist-spin,33.0,23.0,3.0,3,143.47826086956522,11.0
+BB McCullum,Leg-spin,268.0,218.0,13.0,14,122.93577981651376,20.615384615384617
+BB McCullum,Off-spin,245.0,208.0,10.0,16,117.78846153846153,24.5
+BB McCullum,Right-arm pace,1395.0,947.0,42.0,77,147.30728616684266,33.214285714285715
+BB Samantray,Left-arm orthodox,1.0,1.0,0.0,1,100.0,
+BB Samantray,Left-arm pace,11.0,15.0,2.0,3,73.33333333333333,5.5
+BB Samantray,Leg-spin,28.0,25.0,1.0,3,112.0,28.0
+BB Samantray,Right-arm pace,85.0,72.0,2.0,12,118.05555555555556,42.5
+BB Sran,Left-arm pace,0.0,1.0,0.0,1,0.0,
+BB Sran,Leg-spin,2.0,2.0,0.0,2,100.0,
+BB Sran,Right-arm pace,8.0,11.0,1.0,6,72.72727272727273,8.0
+BCJ Cutting,Left-arm orthodox,6.0,9.0,1.0,2,66.66666666666667,6.0
+BCJ Cutting,Left-arm pace,26.0,14.0,1.0,4,185.71428571428572,26.0
+BCJ Cutting,Left-arm wrist-spin,1.0,3.0,2.0,2,33.333333333333336,0.5
+BCJ Cutting,Leg-spin,31.0,18.0,2.0,6,172.22222222222223,15.5
+BCJ Cutting,Off-spin,4.0,8.0,1.0,2,50.0,4.0
+BCJ Cutting,Right-arm pace,170.0,89.0,3.0,21,191.01123595505618,56.666666666666664
+BE Hendricks,Left-arm pace,1.0,2.0,0.0,1,50.0,
+BE Hendricks,Right-arm pace,0.0,1.0,1.0,1,0.0,0.0
+BJ Haddin,Left-arm orthodox,0.0,4.0,1.0,1,0.0,0.0
+BJ Haddin,Left-arm pace,13.0,5.0,0.0,1,260.0,
+BJ Haddin,Off-spin,5.0,2.0,0.0,1,250.0,
+BJ Hodge,Left-arm orthodox,239.0,204.0,4.0,21,117.15686274509804,59.75
+BJ Hodge,Left-arm pace,184.0,128.0,10.0,17,143.75,18.4
+BJ Hodge,Leg-spin,121.0,126.0,5.0,9,96.03174603174604,24.2
+BJ Hodge,Off-spin,171.0,155.0,4.0,14,110.3225806451613,42.75
+BJ Hodge,Right-arm pace,685.0,505.0,18.0,56,135.64356435643563,38.05555555555556
+BJ Rohrer,Left-arm orthodox,27.0,19.0,0.0,3,142.10526315789474,
+BJ Rohrer,Left-arm pace,21.0,15.0,1.0,3,140.0,21.0
+BJ Rohrer,Leg-spin,25.0,22.0,1.0,3,113.63636363636364,25.0
+BJ Rohrer,Off-spin,19.0,10.0,0.0,3,190.0,
+BJ Rohrer,Right-arm pace,101.0,75.0,5.0,15,134.66666666666666,20.2
+BKG Mendis,Left-arm orthodox,0.0,1.0,1.0,1,0.0,0.0
+BKG Mendis,Left-arm pace,14.0,4.0,0.0,1,350.0,
+BKG Mendis,Right-arm pace,6.0,5.0,0.0,3,120.0,
+BMAJ Mendis,Left-arm orthodox,5.0,5.0,1.0,1,100.0,5.0
+BMAJ Mendis,Leg-spin,6.0,5.0,0.0,2,120.0,
+BMAJ Mendis,Off-spin,2.0,2.0,0.0,1,100.0,
+BMAJ Mendis,Right-arm pace,10.0,15.0,2.0,6,66.66666666666667,5.0
+BR Dunk,Left-arm pace,4.0,8.0,0.0,1,50.0,
+BR Dunk,Leg-spin,10.0,5.0,0.0,1,200.0,
+BR Dunk,Right-arm pace,26.0,22.0,3.0,6,118.18181818181819,8.666666666666666
+BR Sharath,Left-arm orthodox,1.0,2.0,1.0,1,50.0,1.0
+BR Sharath,Leg-spin,1.0,3.0,0.0,1,33.333333333333336,
+Basil Thampi,Left-arm pace,8.0,14.0,0.0,5,57.142857142857146,
+Basil Thampi,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+Basil Thampi,Right-arm pace,24.0,20.0,0.0,8,120.0,
+Bipul Sharma,Left-arm orthodox,11.0,6.0,1.0,2,183.33333333333334,11.0
+Bipul Sharma,Left-arm pace,27.0,21.0,1.0,3,128.57142857142858,27.0
+Bipul Sharma,Leg-spin,16.0,10.0,1.0,2,160.0,16.0
+Bipul Sharma,Off-spin,16.0,10.0,1.0,3,160.0,16.0
+Bipul Sharma,Right-arm pace,117.0,76.0,2.0,19,153.94736842105263,58.5
+Brijesh Sharma,Right-arm pace,2.0,4.0,0.0,3,50.0,
+C Bosch,Left-arm pace,5.0,3.0,0.0,2,166.66666666666666,
+C Bosch,Leg-spin,18.0,13.0,1.0,4,138.46153846153845,18.0
+C Bosch,Off-spin,0.0,4.0,0.0,1,0.0,
+C Bosch,Right-arm pace,74.0,43.0,2.0,9,172.09302325581396,37.0
+C Connolly,Left-arm orthodox,71.0,35.0,1.0,5,202.85714285714286,71.0
+C Connolly,Left-arm pace,24.0,21.0,0.0,4,114.28571428571429,
+C Connolly,Left-arm wrist-spin,23.0,15.0,1.0,2,153.33333333333334,23.0
+C Connolly,Leg-spin,64.0,34.0,1.0,5,188.23529411764707,64.0
+C Connolly,Off-spin,53.0,29.0,1.0,5,182.75862068965517,53.0
+C Connolly,Right-arm pace,256.0,167.0,7.0,26,153.29341317365268,36.57142857142857
+C Green,Left-arm orthodox,144.0,97.0,1.0,12,148.4536082474227,144.0
+C Green,Left-arm pace,177.0,98.0,5.0,13,180.6122448979592,35.4
+C Green,Left-arm wrist-spin,65.0,37.0,3.0,2,175.67567567567568,21.666666666666668
+C Green,Leg-spin,175.0,121.0,2.0,9,144.62809917355372,87.5
+C Green,Off-spin,77.0,62.0,3.0,6,124.19354838709677,25.666666666666668
+C Green,Right-arm pace,391.0,266.0,12.0,43,146.99248120300751,32.583333333333336
+C Madan,Left-arm pace,15.0,15.0,0.0,2,100.0,
+C Madan,Leg-spin,0.0,3.0,0.0,1,0.0,
+C Madan,Right-arm pace,0.0,1.0,1.0,1,0.0,0.0
+C Munro,Left-arm orthodox,11.0,11.0,3.0,3,100.0,3.6666666666666665
+C Munro,Left-arm pace,31.0,20.0,0.0,4,155.0,
+C Munro,Left-arm wrist-spin,8.0,4.0,0.0,1,200.0,
+C Munro,Leg-spin,11.0,13.0,1.0,3,84.61538461538461,11.0
+C Munro,Off-spin,47.0,38.0,2.0,8,123.6842105263158,23.5
+C Munro,Right-arm pace,69.0,55.0,3.0,13,125.45454545454545,23.0
+C Nanda,Right-arm pace,0.0,1.0,1.0,1,0.0,0.0
+C Sakariya,Left-arm pace,5.0,3.0,1.0,1,166.66666666666666,5.0
+C Sakariya,Leg-spin,0.0,1.0,0.0,1,0.0,
+C Sakariya,Off-spin,1.0,6.0,0.0,2,16.666666666666668,
+C Sakariya,Right-arm pace,14.0,21.0,4.0,5,66.66666666666667,3.5
+C de Grandhomme,Left-arm orthodox,30.0,25.0,2.0,4,120.0,15.0
+C de Grandhomme,Left-arm pace,36.0,26.0,3.0,9,138.46153846153845,12.0
+C de Grandhomme,Leg-spin,75.0,52.0,3.0,7,144.23076923076923,25.0
+C de Grandhomme,Off-spin,15.0,10.0,0.0,2,150.0,
+C de Grandhomme,Right-arm pace,147.0,112.0,6.0,17,131.25,24.5
+CA Ingram,Left-arm orthodox,39.0,24.0,1.0,4,162.5,39.0
+CA Ingram,Left-arm pace,8.0,8.0,1.0,4,100.0,8.0
+CA Ingram,Left-arm wrist-spin,4.0,4.0,1.0,1,100.0,4.0
+CA Ingram,Leg-spin,38.0,31.0,1.0,8,122.58064516129032,38.0
+CA Ingram,Off-spin,35.0,48.0,2.0,8,72.91666666666667,17.5
+CA Ingram,Right-arm pace,81.0,65.0,6.0,15,124.61538461538461,13.5
+CA Lynn,Left-arm orthodox,183.0,146.0,6.0,11,125.34246575342466,30.5
+CA Lynn,Left-arm pace,181.0,112.0,2.0,10,161.60714285714286,90.5
+CA Lynn,Left-arm wrist-spin,17.0,11.0,0.0,1,154.54545454545453,
+CA Lynn,Leg-spin,198.0,164.0,6.0,13,120.73170731707317,33.0
+CA Lynn,Off-spin,73.0,62.0,3.0,8,117.74193548387096,24.333333333333332
+CA Lynn,Right-arm pace,677.0,450.0,21.0,45,150.44444444444446,32.23809523809524
+CA Pujara,Left-arm orthodox,19.0,15.0,0.0,3,126.66666666666667,
+CA Pujara,Left-arm pace,72.0,76.0,3.0,10,94.73684210526316,24.0
+CA Pujara,Leg-spin,58.0,61.0,0.0,6,95.08196721311475,
+CA Pujara,Off-spin,24.0,26.0,5.0,6,92.3076923076923,4.8
+CA Pujara,Right-arm pace,217.0,213.0,10.0,33,101.87793427230046,21.7
+CH Gayle,Left-arm orthodox,357.0,150.0,6.0,16,238.0,59.5
+CH Gayle,Left-arm pace,664.0,407.0,14.0,30,163.14496314496316,47.42857142857143
+CH Gayle,Left-arm wrist-spin,37.0,19.0,2.0,3,194.73684210526315,18.5
+CH Gayle,Leg-spin,577.0,330.0,13.0,21,174.84848484848484,44.38461538461539
+CH Gayle,Off-spin,628.0,551.0,18.0,31,113.97459165154265,34.888888888888886
+CH Gayle,Right-arm pace,2734.0,1889.0,72.0,108,144.73266278454207,37.97222222222222
+CH Morris,Left-arm orthodox,18.0,20.0,3.0,5,90.0,6.0
+CH Morris,Left-arm pace,69.0,47.0,2.0,12,146.80851063829786,34.5
+CH Morris,Left-arm wrist-spin,11.0,8.0,0.0,2,137.5,
+CH Morris,Leg-spin,57.0,40.0,3.0,7,142.5,19.0
+CH Morris,Off-spin,32.0,35.0,3.0,6,91.42857142857143,10.666666666666666
+CH Morris,Right-arm pace,431.0,248.0,17.0,43,173.79032258064515,25.352941176470587
+CJ Anderson,Left-arm orthodox,89.0,46.0,2.0,5,193.47826086956522,44.5
+CJ Anderson,Left-arm pace,51.0,51.0,5.0,8,100.0,10.2
+CJ Anderson,Left-arm wrist-spin,2.0,3.0,0.0,1,66.66666666666667,
+CJ Anderson,Leg-spin,77.0,58.0,2.0,8,132.75862068965517,38.5
+CJ Anderson,Off-spin,71.0,75.0,5.0,9,94.66666666666667,14.2
+CJ Anderson,Right-arm pace,248.0,190.0,8.0,30,130.52631578947367,31.0
+CJ Ferguson,Left-arm orthodox,16.0,31.0,2.0,5,51.61290322580645,8.0
+CJ Ferguson,Left-arm pace,1.0,2.0,0.0,1,50.0,
+CJ Ferguson,Leg-spin,4.0,6.0,0.0,1,66.66666666666667,
+CJ Ferguson,Off-spin,21.0,22.0,2.0,5,95.45454545454545,10.5
+CJ Ferguson,Right-arm pace,56.0,56.0,2.0,15,100.0,28.0
+CJ Jordan,Left-arm pace,15.0,17.0,2.0,5,88.23529411764706,7.5
+CJ Jordan,Leg-spin,11.0,18.0,1.0,4,61.111111111111114,11.0
+CJ Jordan,Off-spin,2.0,3.0,0.0,1,66.66666666666667,
+CJ Jordan,Right-arm pace,53.0,39.0,6.0,14,135.89743589743588,8.833333333333334
+CJ McKay,Left-arm orthodox,1.0,2.0,0.0,1,50.0,
+CJ McKay,Left-arm pace,4.0,7.0,1.0,1,57.142857142857146,4.0
+CJ McKay,Right-arm pace,3.0,6.0,0.0,2,50.0,
+CK Kapugedera,Left-arm pace,3.0,4.0,1.0,1,75.0,3.0
+CK Kapugedera,Right-arm pace,13.0,19.0,2.0,5,68.42105263157895,6.5
+CK Langeveldt,Left-arm pace,1.0,2.0,1.0,1,50.0,1.0
+CK Langeveldt,Leg-spin,1.0,4.0,0.0,1,25.0,
+CK Langeveldt,Right-arm pace,6.0,3.0,1.0,2,200.0,6.0
+CL White,Left-arm orthodox,143.0,104.0,2.0,10,137.5,71.5
+CL White,Left-arm pace,104.0,82.0,4.0,13,126.82926829268293,26.0
+CL White,Leg-spin,76.0,61.0,2.0,5,124.59016393442623,38.0
+CL White,Off-spin,87.0,89.0,5.0,12,97.75280898876404,17.4
+CL White,Right-arm pace,561.0,424.0,21.0,50,132.31132075471697,26.714285714285715
+CM Gautam,Left-arm orthodox,20.0,16.0,0.0,4,125.0,
+CM Gautam,Left-arm pace,30.0,27.0,1.0,7,111.11111111111111,30.0
+CM Gautam,Leg-spin,14.0,16.0,2.0,3,87.5,7.0
+CM Gautam,Off-spin,4.0,3.0,0.0,1,133.33333333333334,
+CM Gautam,Right-arm pace,101.0,88.0,6.0,17,114.77272727272727,16.833333333333332
+CR Brathwaite,Left-arm orthodox,10.0,11.0,0.0,1,90.9090909090909,
+CR Brathwaite,Left-arm pace,5.0,5.0,2.0,3,100.0,2.5
+CR Brathwaite,Left-arm wrist-spin,9.0,3.0,0.0,1,300.0,
+CR Brathwaite,Leg-spin,19.0,10.0,2.0,3,190.0,9.5
+CR Brathwaite,Off-spin,2.0,3.0,1.0,2,66.66666666666667,2.0
+CR Brathwaite,Right-arm pace,136.0,79.0,8.0,18,172.15189873417722,17.0
+CR Woakes,Left-arm orthodox,10.0,11.0,0.0,1,90.9090909090909,
+CR Woakes,Left-arm pace,32.0,22.0,1.0,7,145.45454545454547,32.0
+CR Woakes,Leg-spin,5.0,12.0,1.0,4,41.666666666666664,5.0
+CR Woakes,Right-arm pace,31.0,32.0,3.0,13,96.875,10.333333333333334
+CRD Fernando,Left-arm pace,2.0,2.0,0.0,1,100.0,
+CRD Fernando,Right-arm pace,2.0,1.0,0.0,1,200.0,
+CV Varun,Left-arm pace,5.0,7.0,1.0,4,71.42857142857143,5.0
+CV Varun,Left-arm wrist-spin,1.0,3.0,0.0,1,33.333333333333336,
+CV Varun,Leg-spin,0.0,3.0,0.0,1,0.0,
+CV Varun,Off-spin,0.0,3.0,0.0,1,0.0,
+CV Varun,Right-arm pace,25.0,37.0,3.0,11,67.56756756756756,8.333333333333334
+D Brevis,Left-arm orthodox,93.0,69.0,2.0,10,134.7826086956522,46.5
+D Brevis,Left-arm pace,43.0,29.0,4.0,9,148.27586206896552,10.75
+D Brevis,Left-arm wrist-spin,22.0,16.0,0.0,1,137.5,
+D Brevis,Leg-spin,123.0,83.0,5.0,10,148.19277108433735,24.6
+D Brevis,Off-spin,52.0,36.0,0.0,4,144.44444444444446,
+D Brevis,Right-arm pace,273.0,182.0,13.0,32,150.0,21.0
+D Ferreira,Left-arm orthodox,46.0,21.0,0.0,3,219.04761904761904,
+D Ferreira,Left-arm pace,64.0,29.0,1.0,6,220.68965517241378,64.0
+D Ferreira,Left-arm wrist-spin,19.0,6.0,1.0,1,316.6666666666667,19.0
+D Ferreira,Leg-spin,49.0,26.0,1.0,6,188.46153846153845,49.0
+D Ferreira,Off-spin,6.0,7.0,1.0,2,85.71428571428571,6.0
+D Ferreira,Right-arm pace,142.0,102.0,8.0,18,139.2156862745098,17.75
+D Kalyankrishna,Left-arm pace,0.0,1.0,1.0,1,0.0,0.0
+D Kalyankrishna,Right-arm pace,3.0,7.0,0.0,3,42.857142857142854,
+D Padikkal,Left-arm orthodox,230.0,154.0,7.0,11,149.35064935064935,32.857142857142854
+D Padikkal,Left-arm pace,379.0,261.0,13.0,22,145.21072796934865,29.153846153846153
+D Padikkal,Left-arm wrist-spin,34.0,38.0,2.0,4,89.47368421052632,17.0
+D Padikkal,Leg-spin,356.0,275.0,8.0,15,129.45454545454547,44.5
+D Padikkal,Off-spin,139.0,133.0,8.0,17,104.51127819548873,17.375
+D Padikkal,Right-arm pace,1132.0,844.0,46.0,63,134.12322274881515,24.608695652173914
+D Pretorius,Left-arm pace,8.0,4.0,1.0,1,200.0,8.0
+D Pretorius,Leg-spin,8.0,4.0,1.0,1,200.0,8.0
+D Pretorius,Right-arm pace,28.0,20.0,2.0,6,140.0,14.0
+D Salunkhe,Left-arm orthodox,12.0,8.0,0.0,1,150.0,
+D Salunkhe,Left-arm pace,1.0,1.0,0.0,1,100.0,
+D Salunkhe,Right-arm pace,20.0,15.0,1.0,5,133.33333333333334,20.0
+D Wiese,Left-arm orthodox,4.0,4.0,0.0,2,100.0,
+D Wiese,Left-arm pace,28.0,19.0,0.0,3,147.3684210526316,
+D Wiese,Left-arm wrist-spin,0.0,3.0,0.0,1,0.0,
+D Wiese,Leg-spin,1.0,1.0,0.0,1,100.0,
+D Wiese,Off-spin,5.0,5.0,0.0,1,100.0,
+D Wiese,Right-arm pace,110.0,69.0,5.0,16,159.42028985507247,22.0
+D du Preez,Left-arm orthodox,3.0,4.0,0.0,1,75.0,
+D du Preez,Leg-spin,5.0,6.0,0.0,2,83.33333333333333,
+D du Preez,Right-arm pace,2.0,3.0,1.0,1,66.66666666666667,2.0
+DA Miller,Left-arm orthodox,234.0,170.0,4.0,16,137.64705882352942,58.5
+DA Miller,Left-arm pace,401.0,300.0,9.0,28,133.66666666666666,44.55555555555556
+DA Miller,Left-arm wrist-spin,91.0,73.0,1.0,6,124.65753424657534,91.0
+DA Miller,Leg-spin,500.0,370.0,15.0,24,135.13513513513513,33.333333333333336
+DA Miller,Off-spin,371.0,309.0,10.0,22,120.06472491909385,37.1
+DA Miller,Right-arm pace,1691.0,1136.0,51.0,105,148.8556338028169,33.15686274509804
+DA Payne,Right-arm pace,6.0,5.0,0.0,2,120.0,
+DA Warner,Left-arm orthodox,463.0,288.0,7.0,20,160.76388888888889,66.14285714285714
+DA Warner,Left-arm pace,787.0,566.0,24.0,37,139.04593639575972,32.791666666666664
+DA Warner,Left-arm wrist-spin,106.0,78.0,3.0,3,135.89743589743588,35.333333333333336
+DA Warner,Leg-spin,766.0,522.0,16.0,25,146.74329501915707,47.875
+DA Warner,Off-spin,1081.0,840.0,19.0,34,128.6904761904762,56.89473684210526
+DA Warner,Right-arm pace,3364.0,2408.0,89.0,127,139.70099667774087,37.79775280898876
+DAJ Bracewell,Left-arm pace,2.0,2.0,0.0,1,100.0,
+DAJ Bracewell,Right-arm pace,10.0,7.0,0.0,1,142.85714285714286,
+DB Das,Left-arm orthodox,55.0,44.0,0.0,6,125.0,
+DB Das,Left-arm pace,21.0,26.0,3.0,4,80.76923076923077,7.0
+DB Das,Leg-spin,19.0,12.0,0.0,3,158.33333333333334,
+DB Das,Off-spin,67.0,40.0,2.0,5,167.5,33.5
+DB Das,Right-arm pace,142.0,139.0,7.0,30,102.15827338129496,20.285714285714285
+DB Ravi Teja,Left-arm orthodox,31.0,31.0,1.0,6,100.0,31.0
+DB Ravi Teja,Left-arm pace,51.0,55.0,2.0,9,92.72727272727273,25.5
+DB Ravi Teja,Leg-spin,34.0,21.0,2.0,5,161.9047619047619,17.0
+DB Ravi Teja,Off-spin,38.0,34.0,1.0,6,111.76470588235294,38.0
+DB Ravi Teja,Right-arm pace,221.0,176.0,13.0,33,125.56818181818181,17.0
+DE Bollinger,Left-arm pace,7.0,5.0,0.0,2,140.0,
+DE Bollinger,Leg-spin,1.0,5.0,0.0,1,20.0,
+DE Bollinger,Off-spin,10.0,7.0,0.0,2,142.85714285714286,
+DE Bollinger,Right-arm pace,3.0,6.0,1.0,2,50.0,3.0
+DG Nalkande,Left-arm orthodox,10.0,9.0,1.0,2,111.11111111111111,10.0
+DG Nalkande,Leg-spin,2.0,2.0,0.0,1,100.0,
+DG Nalkande,Right-arm pace,0.0,1.0,1.0,1,0.0,0.0
+DH Yagnik,Left-arm orthodox,25.0,20.0,0.0,5,125.0,
+DH Yagnik,Left-arm pace,5.0,11.0,2.0,3,45.45454545454545,2.5
+DH Yagnik,Leg-spin,3.0,6.0,1.0,2,50.0,3.0
+DH Yagnik,Off-spin,40.0,36.0,4.0,5,111.11111111111111,10.0
+DH Yagnik,Right-arm pace,97.0,64.0,2.0,14,151.5625,48.5
+DJ Bravo,Left-arm orthodox,150.0,141.0,7.0,16,106.38297872340425,21.428571428571427
+DJ Bravo,Left-arm pace,259.0,199.0,14.0,23,130.15075376884423,18.5
+DJ Bravo,Left-arm wrist-spin,16.0,13.0,1.0,2,123.07692307692308,16.0
+DJ Bravo,Leg-spin,164.0,140.0,7.0,16,117.14285714285714,23.428571428571427
+DJ Bravo,Off-spin,127.0,114.0,3.0,20,111.40350877192982,42.333333333333336
+DJ Bravo,Right-arm pace,844.0,597.0,36.0,81,141.37353433835847,23.444444444444443
+DJ Harris,Left-arm orthodox,10.0,5.0,0.0,1,200.0,
+DJ Harris,Left-arm pace,19.0,17.0,1.0,3,111.76470588235294,19.0
+DJ Harris,Leg-spin,9.0,7.0,0.0,1,128.57142857142858,
+DJ Harris,Off-spin,40.0,34.0,1.0,5,117.6470588235294,40.0
+DJ Harris,Right-arm pace,33.0,38.0,1.0,8,86.84210526315789,33.0
+DJ Hooda,Left-arm orthodox,162.0,139.0,5.0,13,116.54676258992805,32.4
+DJ Hooda,Left-arm pace,262.0,194.0,7.0,23,135.05154639175257,37.42857142857143
+DJ Hooda,Left-arm wrist-spin,53.0,46.0,3.0,4,115.21739130434783,17.666666666666668
+DJ Hooda,Leg-spin,294.0,211.0,17.0,21,139.33649289099526,17.294117647058822
+DJ Hooda,Off-spin,88.0,84.0,8.0,10,104.76190476190476,11.0
+DJ Hooda,Right-arm pace,638.0,499.0,39.0,68,127.85571142284569,16.358974358974358
+DJ Hussey,Left-arm orthodox,189.0,163.0,4.0,15,115.95092024539878,47.25
+DJ Hussey,Left-arm pace,152.0,109.0,2.0,15,139.44954128440367,76.0
+DJ Hussey,Leg-spin,143.0,101.0,4.0,10,141.58415841584159,35.75
+DJ Hussey,Off-spin,134.0,126.0,8.0,15,106.34920634920636,16.75
+DJ Hussey,Right-arm pace,704.0,576.0,28.0,67,122.22222222222223,25.142857142857142
+DJ Jacobs,Left-arm orthodox,13.0,20.0,2.0,6,65.0,6.5
+DJ Jacobs,Left-arm pace,22.0,29.0,1.0,4,75.86206896551724,22.0
+DJ Jacobs,Leg-spin,5.0,4.0,0.0,1,125.0,
+DJ Jacobs,Right-arm pace,52.0,45.0,4.0,11,115.55555555555556,13.0
+DJ Malan,Left-arm orthodox,4.0,8.0,1.0,1,50.0,4.0
+DJ Malan,Off-spin,8.0,8.0,0.0,1,100.0,
+DJ Malan,Right-arm pace,14.0,10.0,0.0,3,140.0,
+DJ Mitchell,Left-arm orthodox,39.0,29.0,1.0,4,134.48275862068965,39.0
+DJ Mitchell,Left-arm pace,64.0,56.0,4.0,10,114.28571428571429,16.0
+DJ Mitchell,Left-arm wrist-spin,16.0,16.0,0.0,2,100.0,
+DJ Mitchell,Leg-spin,51.0,31.0,1.0,7,164.51612903225808,51.0
+DJ Mitchell,Off-spin,32.0,20.0,1.0,3,160.0,32.0
+DJ Mitchell,Right-arm pace,149.0,115.0,6.0,25,129.56521739130434,24.833333333333332
+DJ Muthuswami,Right-arm pace,1.0,3.0,1.0,2,33.333333333333336,1.0
+DJ Thornely,Left-arm orthodox,2.0,2.0,0.0,1,100.0,
+DJ Thornely,Left-arm pace,16.0,24.0,1.0,4,66.66666666666667,16.0
+DJ Thornely,Leg-spin,3.0,7.0,1.0,1,42.857142857142854,3.0
+DJ Thornely,Off-spin,0.0,1.0,0.0,1,0.0,
+DJ Thornely,Right-arm pace,18.0,19.0,1.0,5,94.73684210526316,18.0
+DJ Willey,Leg-spin,19.0,23.0,1.0,3,82.6086956521739,19.0
+DJ Willey,Off-spin,7.0,14.0,1.0,1,50.0,7.0
+DJ Willey,Right-arm pace,27.0,25.0,0.0,5,108.0,
+DJG Sammy,Left-arm orthodox,56.0,38.0,3.0,6,147.3684210526316,18.666666666666668
+DJG Sammy,Left-arm pace,24.0,15.0,3.0,3,160.0,8.0
+DJG Sammy,Leg-spin,24.0,34.0,1.0,5,70.58823529411765,24.0
+DJG Sammy,Off-spin,15.0,33.0,0.0,6,45.45454545454545,
+DJG Sammy,Right-arm pace,176.0,121.0,8.0,20,145.45454545454547,22.0
+DJM Short,Left-arm orthodox,7.0,4.0,1.0,1,175.0,7.0
+DJM Short,Left-arm pace,12.0,7.0,0.0,1,171.42857142857142,
+DJM Short,Left-arm wrist-spin,2.0,7.0,0.0,1,28.571428571428573,
+DJM Short,Leg-spin,12.0,21.0,1.0,3,57.142857142857146,12.0
+DJM Short,Off-spin,34.0,23.0,3.0,5,147.82608695652175,11.333333333333334
+DJM Short,Right-arm pace,48.0,37.0,2.0,8,129.72972972972974,24.0
+DL Chahar,Left-arm orthodox,13.0,10.0,1.0,3,130.0,13.0
+DL Chahar,Left-arm pace,36.0,22.0,1.0,6,163.63636363636363,36.0
+DL Chahar,Left-arm wrist-spin,1.0,4.0,0.0,1,25.0,
+DL Chahar,Leg-spin,2.0,8.0,2.0,4,25.0,1.0
+DL Chahar,Off-spin,25.0,11.0,1.0,2,227.27272727272728,25.0
+DL Chahar,Right-arm pace,65.0,48.0,5.0,16,135.41666666666666,13.0
+DL Vettori,Left-arm orthodox,12.0,11.0,0.0,6,109.0909090909091,
+DL Vettori,Left-arm pace,19.0,12.0,1.0,3,158.33333333333334,19.0
+DL Vettori,Leg-spin,7.0,9.0,1.0,3,77.77777777777777,7.0
+DL Vettori,Off-spin,6.0,13.0,2.0,5,46.15384615384615,3.0
+DL Vettori,Right-arm pace,77.0,68.0,3.0,20,113.23529411764706,25.666666666666668
+DM Bravo,Right-arm pace,6.0,5.0,0.0,2,120.0,
+DNT Zoysa,Left-arm pace,1.0,3.0,0.0,1,33.333333333333336,
+DNT Zoysa,Leg-spin,1.0,1.0,0.0,1,100.0,
+DNT Zoysa,Right-arm pace,9.0,5.0,1.0,2,180.0,9.0
+DP Conway,Left-arm orthodox,65.0,42.0,1.0,5,154.76190476190476,65.0
+DP Conway,Left-arm pace,219.0,130.0,3.0,14,168.46153846153845,73.0
+DP Conway,Left-arm wrist-spin,79.0,49.0,1.0,3,161.22448979591837,79.0
+DP Conway,Leg-spin,179.0,121.0,6.0,12,147.93388429752065,29.833333333333332
+DP Conway,Off-spin,134.0,101.0,3.0,11,132.67326732673268,44.666666666666664
+DP Conway,Right-arm pace,404.0,330.0,10.0,36,122.42424242424242,40.4
+DP Nannes,Left-arm orthodox,2.0,6.0,0.0,1,33.333333333333336,
+DP Nannes,Left-arm pace,1.0,2.0,0.0,1,50.0,
+DP Nannes,Off-spin,0.0,3.0,1.0,1,0.0,0.0
+DP Nannes,Right-arm pace,1.0,2.0,0.0,1,50.0,
+DP Vijaykumar,Leg-spin,1.0,1.0,0.0,1,100.0,
+DPMD Jayawardene,Left-arm orthodox,229.0,206.0,11.0,18,111.16504854368932,20.818181818181817
+DPMD Jayawardene,Left-arm pace,191.0,145.0,5.0,14,131.72413793103448,38.2
+DPMD Jayawardene,Leg-spin,133.0,97.0,1.0,10,137.11340206185568,133.0
+DPMD Jayawardene,Off-spin,252.0,189.0,11.0,18,133.33333333333334,22.90909090909091
+DPMD Jayawardene,Right-arm pace,1003.0,827.0,31.0,75,121.28174123337364,32.354838709677416
+DR Martyn,Leg-spin,4.0,8.0,0.0,1,50.0,
+DR Martyn,Right-arm pace,15.0,16.0,1.0,4,93.75,15.0
+DR Sams,Left-arm orthodox,0.0,2.0,1.0,1,0.0,0.0
+DR Sams,Left-arm pace,1.0,6.0,1.0,2,16.666666666666668,1.0
+DR Sams,Leg-spin,3.0,4.0,2.0,2,75.0,1.5
+DR Sams,Off-spin,18.0,8.0,0.0,2,225.0,
+DR Sams,Right-arm pace,22.0,24.0,5.0,13,91.66666666666667,4.4
+DR Shorey,Left-arm orthodox,3.0,5.0,1.0,2,60.0,3.0
+DR Shorey,Leg-spin,2.0,3.0,0.0,1,66.66666666666667,
+DR Shorey,Right-arm pace,8.0,9.0,1.0,3,88.88888888888889,8.0
+DR Smith,Left-arm orthodox,408.0,281.0,16.0,15,145.19572953736656,25.5
+DR Smith,Left-arm pace,302.0,245.0,8.0,19,123.26530612244898,37.75
+DR Smith,Left-arm wrist-spin,18.0,15.0,0.0,2,120.0,
+DR Smith,Leg-spin,280.0,189.0,11.0,14,148.14814814814815,25.454545454545453
+DR Smith,Off-spin,258.0,157.0,10.0,13,164.3312101910828,25.8
+DR Smith,Right-arm pace,1119.0,877.0,35.0,69,127.59407069555301,31.97142857142857
+DS Kulkarni,Left-arm orthodox,11.0,12.0,1.0,2,91.66666666666667,11.0
+DS Kulkarni,Left-arm pace,8.0,15.0,2.0,6,53.333333333333336,4.0
+DS Kulkarni,Leg-spin,3.0,5.0,1.0,2,60.0,3.0
+DS Kulkarni,Off-spin,22.0,14.0,0.0,3,157.14285714285714,
+DS Kulkarni,Right-arm pace,60.0,62.0,4.0,20,96.7741935483871,15.0
+DS Lehmann,Left-arm pace,3.0,6.0,1.0,1,50.0,3.0
+DS Lehmann,Leg-spin,5.0,2.0,0.0,1,250.0,
+DS Lehmann,Right-arm pace,10.0,10.0,1.0,3,100.0,10.0
+DS Rathi,Left-arm pace,1.0,2.0,1.0,1,50.0,1.0
+DS Rathi,Right-arm pace,2.0,6.0,0.0,4,33.333333333333336,
+DT Christian,Left-arm orthodox,63.0,65.0,3.0,9,96.92307692307692,21.0
+DT Christian,Left-arm pace,46.0,41.0,4.0,13,112.1951219512195,11.5
+DT Christian,Left-arm wrist-spin,14.0,10.0,0.0,2,140.0,
+DT Christian,Leg-spin,8.0,11.0,0.0,5,72.72727272727273,
+DT Christian,Off-spin,50.0,50.0,1.0,6,100.0,50.0
+DT Christian,Right-arm pace,279.0,221.0,19.0,41,126.24434389140272,14.68421052631579
+DT Patil,Leg-spin,10.0,8.0,1.0,2,125.0,10.0
+DT Patil,Right-arm pace,3.0,5.0,0.0,1,60.0,
+DV Malewar,Left-arm orthodox,0.0,1.0,1.0,1,0.0,0.0
+DV Malewar,Right-arm pace,2.0,4.0,1.0,2,50.0,2.0
+DW Steyn,Left-arm orthodox,8.0,15.0,2.0,4,53.333333333333336,4.0
+DW Steyn,Left-arm pace,51.0,39.0,4.0,7,130.76923076923077,12.75
+DW Steyn,Leg-spin,3.0,4.0,0.0,3,75.0,
+DW Steyn,Off-spin,6.0,5.0,2.0,2,120.0,3.0
+DW Steyn,Right-arm pace,99.0,97.0,12.0,27,102.0618556701031,8.25
+Dhruv Jurel,Left-arm orthodox,146.0,113.0,1.0,8,129.20353982300884,146.0
+Dhruv Jurel,Left-arm pace,136.0,101.0,5.0,15,134.65346534653466,27.2
+Dhruv Jurel,Left-arm wrist-spin,36.0,27.0,2.0,2,133.33333333333334,18.0
+Dhruv Jurel,Leg-spin,137.0,114.0,7.0,11,120.17543859649123,19.571428571428573
+Dhruv Jurel,Off-spin,70.0,46.0,3.0,11,152.17391304347825,23.333333333333332
+Dhruv Jurel,Right-arm pace,670.0,374.0,18.0,45,179.14438502673798,37.22222222222222
+E Lewis,Left-arm orthodox,10.0,8.0,1.0,2,125.0,10.0
+E Lewis,Left-arm pace,62.0,46.0,3.0,8,134.7826086956522,20.666666666666668
+E Lewis,Left-arm wrist-spin,6.0,10.0,0.0,1,60.0,
+E Lewis,Leg-spin,104.0,60.0,3.0,8,173.33333333333334,34.666666666666664
+E Lewis,Off-spin,112.0,101.0,4.0,12,110.89108910891089,28.0
+E Lewis,Right-arm pace,360.0,252.0,13.0,33,142.85714285714286,27.692307692307693
+E Malinga,Left-arm orthodox,1.0,1.0,0.0,1,100.0,
+E Malinga,Left-arm pace,1.0,2.0,1.0,1,50.0,1.0
+E Malinga,Leg-spin,2.0,5.0,0.0,2,40.0,
+E Malinga,Right-arm pace,3.0,9.0,0.0,4,33.333333333333336,
+EJG Morgan,Left-arm orthodox,58.0,58.0,3.0,11,100.0,19.333333333333332
+EJG Morgan,Left-arm pace,166.0,138.0,8.0,21,120.28985507246377,20.75
+EJG Morgan,Left-arm wrist-spin,0.0,1.0,0.0,1,0.0,
+EJG Morgan,Leg-spin,207.0,189.0,6.0,11,109.52380952380952,34.5
+EJG Morgan,Off-spin,225.0,176.0,10.0,19,127.8409090909091,22.5
+EJG Morgan,Right-arm pace,750.0,586.0,32.0,68,127.9863481228669,23.4375
+ER Dwivedi,Leg-spin,5.0,2.0,0.0,1,250.0,
+ER Dwivedi,Right-arm pace,19.0,12.0,2.0,3,158.33333333333334,9.5
+F Behardien,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+F Behardien,Right-arm pace,14.0,12.0,1.0,3,116.66666666666667,14.0
+F du Plessis,Left-arm orthodox,701.0,523.0,10.0,24,134.03441682600382,70.1
+F du Plessis,Left-arm pace,851.0,576.0,22.0,33,147.74305555555554,38.68181818181818
+F du Plessis,Left-arm wrist-spin,52.0,52.0,2.0,4,100.0,26.0
+F du Plessis,Leg-spin,672.0,561.0,17.0,23,119.78609625668449,39.529411764705884
+F du Plessis,Off-spin,278.0,289.0,16.0,20,96.19377162629758,17.375
+F du Plessis,Right-arm pace,2219.0,1514.0,61.0,113,146.5653896961691,36.377049180327866
+FA Allen,Left-arm orthodox,1.0,1.0,0.0,1,100.0,
+FA Allen,Left-arm pace,1.0,2.0,1.0,1,50.0,1.0
+FA Allen,Leg-spin,7.0,6.0,0.0,2,116.66666666666667,
+FA Allen,Right-arm pace,5.0,10.0,1.0,4,50.0,5.0
+FH Allen,Left-arm orthodox,23.0,16.0,2.0,4,143.75,11.5
+FH Allen,Left-arm pace,63.0,25.0,0.0,4,252.0,
+FH Allen,Left-arm wrist-spin,32.0,14.0,0.0,1,228.57142857142858,
+FH Allen,Leg-spin,48.0,12.0,0.0,2,400.0,
+FH Allen,Off-spin,38.0,11.0,0.0,2,345.45454545454544,
+FH Allen,Right-arm pace,145.0,85.0,8.0,17,170.58823529411765,18.125
+FH Edwards,Off-spin,1.0,1.0,0.0,1,100.0,
+FH Edwards,Right-arm pace,3.0,4.0,1.0,2,75.0,3.0
+FY Fazal,Left-arm orthodox,29.0,22.0,2.0,6,131.8181818181818,14.5
+FY Fazal,Left-arm pace,40.0,35.0,2.0,7,114.28571428571429,20.0
+FY Fazal,Leg-spin,12.0,9.0,0.0,1,133.33333333333334,
+FY Fazal,Off-spin,23.0,28.0,2.0,4,82.14285714285714,11.5
+FY Fazal,Right-arm pace,79.0,79.0,3.0,13,100.0,26.333333333333332
+Fazalhaq Farooqi,Left-arm pace,2.0,2.0,0.0,1,100.0,
+Fazalhaq Farooqi,Leg-spin,1.0,5.0,0.0,2,20.0,
+Fazalhaq Farooqi,Right-arm pace,2.0,8.0,0.0,3,25.0,
+G Coetzee,Left-arm pace,8.0,12.0,2.0,4,66.66666666666667,4.0
+G Coetzee,Left-arm wrist-spin,1.0,1.0,0.0,1,100.0,
+G Coetzee,Leg-spin,1.0,5.0,1.0,1,20.0,1.0
+G Coetzee,Off-spin,2.0,2.0,0.0,1,100.0,
+G Coetzee,Right-arm pace,19.0,13.0,3.0,5,146.15384615384616,6.333333333333333
+G Gambhir,Left-arm orthodox,515.0,364.0,10.0,26,141.4835164835165,51.5
+G Gambhir,Left-arm pace,630.0,499.0,25.0,24,126.25250501002004,25.2
+G Gambhir,Left-arm wrist-spin,35.0,17.0,0.0,2,205.88235294117646,
+G Gambhir,Leg-spin,337.0,276.0,11.0,18,122.10144927536231,30.636363636363637
+G Gambhir,Off-spin,476.0,405.0,12.0,25,117.53086419753086,39.666666666666664
+G Gambhir,Right-arm pace,2224.0,1843.0,70.0,115,120.67281606077049,31.771428571428572
+GB Hogg,Left-arm pace,6.0,5.0,0.0,3,120.0,
+GB Hogg,Right-arm pace,16.0,17.0,2.0,6,94.11764705882354,8.0
+GC Smith,Left-arm orthodox,69.0,48.0,2.0,9,143.75,34.5
+GC Smith,Left-arm pace,167.0,142.0,5.0,8,117.6056338028169,33.4
+GC Smith,Leg-spin,71.0,59.0,2.0,4,120.33898305084746,35.5
+GC Smith,Off-spin,85.0,93.0,5.0,10,91.39784946236558,17.0
+GC Smith,Right-arm pace,347.0,326.0,12.0,35,106.44171779141104,28.916666666666668
+GC Viljoen,Right-arm pace,3.0,7.0,2.0,3,42.857142857142854,1.5
+GD McGrath,Right-arm pace,4.0,5.0,1.0,2,80.0,4.0
+GD Phillips,Left-arm orthodox,3.0,7.0,2.0,3,42.857142857142854,1.5
+GD Phillips,Left-arm pace,41.0,16.0,1.0,5,256.25,41.0
+GD Phillips,Leg-spin,19.0,13.0,1.0,3,146.15384615384616,19.0
+GD Phillips,Off-spin,9.0,7.0,1.0,4,128.57142857142858,9.0
+GD Phillips,Right-arm pace,60.0,66.0,6.0,20,90.9090909090909,10.0
+GF Linde,Leg-spin,8.0,3.0,0.0,1,266.6666666666667,
+GF Linde,Right-arm pace,23.0,18.0,3.0,6,127.77777777777777,7.666666666666667
+GH Vihari,Left-arm orthodox,43.0,50.0,1.0,5,86.0,43.0
+GH Vihari,Left-arm pace,29.0,38.0,0.0,6,76.3157894736842,
+GH Vihari,Left-arm wrist-spin,3.0,6.0,1.0,2,50.0,3.0
+GH Vihari,Leg-spin,26.0,27.0,2.0,3,96.29629629629629,13.0
+GH Vihari,Off-spin,33.0,37.0,1.0,10,89.1891891891892,33.0
+GH Vihari,Right-arm pace,150.0,163.0,14.0,29,92.02453987730061,10.714285714285714
+GHS Garton,Right-arm pace,2.0,4.0,1.0,3,50.0,2.0
+GJ Bailey,Left-arm orthodox,69.0,55.0,2.0,8,125.45454545454545,34.5
+GJ Bailey,Left-arm pace,104.0,80.0,4.0,14,130.0,26.0
+GJ Bailey,Leg-spin,86.0,106.0,6.0,9,81.13207547169812,14.333333333333334
+GJ Bailey,Off-spin,49.0,49.0,4.0,7,100.0,12.25
+GJ Bailey,Right-arm pace,355.0,254.0,10.0,33,139.76377952755905,35.5
+GJ Maxwell,Left-arm orthodox,327.0,226.0,16.0,14,144.69026548672565,20.4375
+GJ Maxwell,Left-arm pace,326.0,207.0,12.0,30,157.48792270531402,27.166666666666668
+GJ Maxwell,Left-arm wrist-spin,123.0,49.0,5.0,5,251.0204081632653,24.6
+GJ Maxwell,Leg-spin,624.0,379.0,25.0,20,164.6437994722955,24.96
+GJ Maxwell,Off-spin,330.0,215.0,12.0,12,153.48837209302326,27.5
+GJ Maxwell,Right-arm pace,1090.0,742.0,44.0,82,146.90026954177898,24.772727272727273
+GR Napier,Left-arm orthodox,2.0,5.0,0.0,1,40.0,
+GR Napier,Off-spin,11.0,9.0,1.0,2,122.22222222222223,11.0
+GR Napier,Right-arm pace,2.0,2.0,0.0,1,100.0,
+Gulbadin Naib,Left-arm pace,1.0,2.0,1.0,1,50.0,1.0
+Gulbadin Naib,Leg-spin,13.0,5.0,0.0,1,260.0,
+Gulbadin Naib,Off-spin,3.0,4.0,0.0,1,75.0,
+Gulbadin Naib,Right-arm pace,2.0,4.0,0.0,1,50.0,
+Gurkeerat Singh,Left-arm orthodox,41.0,35.0,3.0,8,117.14285714285714,13.666666666666666
+Gurkeerat Singh,Left-arm pace,81.0,62.0,2.0,11,130.6451612903226,40.5
+Gurkeerat Singh,Left-arm wrist-spin,2.0,4.0,0.0,1,50.0,
+Gurkeerat Singh,Leg-spin,86.0,69.0,2.0,11,124.6376811594203,43.0
+Gurkeerat Singh,Off-spin,72.0,59.0,5.0,8,122.03389830508475,14.4
+Gurkeerat Singh,Right-arm pace,229.0,193.0,12.0,35,118.65284974093264,19.083333333333332
+H Das,Right-arm pace,2.0,5.0,1.0,2,40.0,2.0
+H Klaasen,Left-arm orthodox,241.0,156.0,6.0,14,154.48717948717947,40.166666666666664
+H Klaasen,Left-arm pace,238.0,148.0,1.0,17,160.8108108108108,238.0
+H Klaasen,Left-arm wrist-spin,137.0,66.0,1.0,4,207.57575757575756,137.0
+H Klaasen,Leg-spin,409.0,221.0,8.0,14,185.06787330316743,51.125
+H Klaasen,Off-spin,173.0,106.0,0.0,9,163.20754716981133,
+H Klaasen,Right-arm pace,906.0,565.0,33.0,51,160.35398230088495,27.454545454545453
+HC Brook,Left-arm orthodox,7.0,8.0,1.0,4,87.5,7.0
+HC Brook,Left-arm pace,34.0,36.0,3.0,7,94.44444444444444,11.333333333333334
+HC Brook,Leg-spin,44.0,32.0,2.0,5,137.5,22.0
+HC Brook,Off-spin,12.0,12.0,0.0,2,100.0,
+HC Brook,Right-arm pace,93.0,66.0,3.0,14,140.9090909090909,31.0
+HE van der Dussen,Left-arm pace,3.0,4.0,1.0,2,75.0,3.0
+HE van der Dussen,Leg-spin,1.0,3.0,0.0,2,33.333333333333336,
+HE van der Dussen,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+HE van der Dussen,Right-arm pace,18.0,16.0,0.0,5,112.5,
+HF Gurney,Left-arm orthodox,0.0,3.0,0.0,1,0.0,
+HF Gurney,Right-arm pace,1.0,2.0,0.0,1,50.0,
+HH Gibbs,Left-arm orthodox,95.0,107.0,5.0,9,88.78504672897196,19.0
+HH Gibbs,Left-arm pace,66.0,57.0,5.0,6,115.78947368421052,13.2
+HH Gibbs,Leg-spin,55.0,71.0,5.0,5,77.46478873239437,11.0
+HH Gibbs,Off-spin,170.0,145.0,2.0,13,117.24137931034483,85.0
+HH Gibbs,Right-arm pace,500.0,427.0,14.0,41,117.096018735363,35.714285714285715
+HH Pandya,Left-arm orthodox,167.0,135.0,7.0,12,123.70370370370371,23.857142857142858
+HH Pandya,Left-arm pace,415.0,274.0,17.0,31,151.45985401459853,24.41176470588235
+HH Pandya,Left-arm wrist-spin,55.0,49.0,1.0,4,112.24489795918367,55.0
+HH Pandya,Leg-spin,477.0,342.0,15.0,21,139.47368421052633,31.8
+HH Pandya,Off-spin,248.0,169.0,2.0,13,146.74556213017752,124.0
+HH Pandya,Right-arm pace,1602.0,1056.0,62.0,94,151.70454545454547,25.838709677419356
+HM Amla,Left-arm orthodox,69.0,50.0,1.0,6,138.0,69.0
+HM Amla,Left-arm pace,133.0,81.0,2.0,11,164.19753086419752,66.5
+HM Amla,Leg-spin,79.0,63.0,2.0,8,125.39682539682539,39.5
+HM Amla,Off-spin,16.0,18.0,1.0,4,88.88888888888889,16.0
+HM Amla,Right-arm pace,280.0,195.0,7.0,27,143.5897435897436,40.0
+HR Shokeen,Left-arm orthodox,23.0,20.0,0.0,2,115.0,
+HR Shokeen,Left-arm pace,0.0,5.0,0.0,2,0.0,
+HR Shokeen,Leg-spin,5.0,2.0,0.0,1,250.0,
+HR Shokeen,Off-spin,6.0,7.0,1.0,2,85.71428571428571,6.0
+HR Shokeen,Right-arm pace,32.0,31.0,2.0,6,103.2258064516129,16.0
+HV Patel,Left-arm orthodox,20.0,24.0,2.0,4,83.33333333333333,10.0
+HV Patel,Left-arm pace,15.0,21.0,8.0,10,71.42857142857143,1.875
+HV Patel,Left-arm wrist-spin,1.0,1.0,0.0,1,100.0,
+HV Patel,Leg-spin,33.0,37.0,2.0,9,89.1891891891892,16.5
+HV Patel,Off-spin,12.0,5.0,0.0,2,240.0,
+HV Patel,Right-arm pace,199.0,150.0,16.0,38,132.66666666666666,12.4375
+Harbhajan Singh,Left-arm orthodox,56.0,65.0,2.0,9,86.15384615384616,28.0
+Harbhajan Singh,Left-arm pace,172.0,114.0,9.0,19,150.87719298245614,19.11111111111111
+Harbhajan Singh,Leg-spin,18.0,27.0,1.0,6,66.66666666666667,18.0
+Harbhajan Singh,Off-spin,90.0,62.0,8.0,12,145.16129032258064,11.25
+Harbhajan Singh,Right-arm pace,497.0,336.0,31.0,61,147.91666666666666,16.032258064516128
+Harmeet Singh,Off-spin,4.0,4.0,2.0,2,100.0,2.0
+Harmeet Singh,Right-arm pace,14.0,8.0,0.0,3,175.0,
+Harpreet Brar,Left-arm orthodox,27.0,15.0,1.0,4,180.0,27.0
+Harpreet Brar,Left-arm pace,27.0,17.0,1.0,7,158.8235294117647,27.0
+Harpreet Brar,Left-arm wrist-spin,0.0,2.0,2.0,1,0.0,0.0
+Harpreet Brar,Leg-spin,20.0,35.0,0.0,10,57.142857142857146,
+Harpreet Brar,Off-spin,12.0,11.0,0.0,2,109.0909090909091,
+Harpreet Brar,Right-arm pace,163.0,126.0,8.0,29,129.36507936507937,20.375
+Harpreet Singh,Left-arm orthodox,18.0,13.0,1.0,3,138.46153846153845,18.0
+Harpreet Singh,Left-arm pace,26.0,10.0,0.0,3,260.0,
+Harpreet Singh,Leg-spin,5.0,10.0,1.0,4,50.0,5.0
+Harpreet Singh,Off-spin,19.0,22.0,1.0,4,86.36363636363636,19.0
+Harpreet Singh,Right-arm pace,55.0,64.0,3.0,16,85.9375,18.333333333333332
+Harsh Dubey,Right-arm pace,13.0,9.0,2.0,4,144.44444444444446,6.5
+Harshit Rana,Left-arm orthodox,23.0,11.0,0.0,3,209.0909090909091,
+Harshit Rana,Left-arm pace,5.0,15.0,2.0,7,33.333333333333336,2.5
+Harshit Rana,Left-arm wrist-spin,0.0,1.0,1.0,1,0.0,0.0
+Harshit Rana,Leg-spin,6.0,7.0,0.0,3,85.71428571428571,
+Harshit Rana,Right-arm pace,25.0,22.0,3.0,6,113.63636363636364,8.333333333333334
+Himmat Singh,Left-arm orthodox,10.0,8.0,0.0,2,125.0,
+Himmat Singh,Left-arm pace,2.0,2.0,0.0,2,100.0,
+Himmat Singh,Left-arm wrist-spin,4.0,4.0,0.0,1,100.0,
+Himmat Singh,Leg-spin,14.0,16.0,1.0,3,87.5,14.0
+Himmat Singh,Off-spin,11.0,3.0,0.0,1,366.6666666666667,
+Himmat Singh,Right-arm pace,51.0,36.0,2.0,7,141.66666666666666,25.5
+I Malhotra,Right-arm pace,7.0,4.0,0.0,2,175.0,
+I Sharma,Left-arm orthodox,19.0,7.0,0.0,2,271.42857142857144,
+I Sharma,Left-arm pace,16.0,14.0,2.0,7,114.28571428571429,8.0
+I Sharma,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+I Sharma,Off-spin,7.0,18.0,1.0,5,38.888888888888886,7.0
+I Sharma,Right-arm pace,15.0,29.0,2.0,14,51.724137931034484,7.5
+I Udana,Right-arm pace,15.0,11.0,3.0,5,136.36363636363637,5.0
+IC Pandey,Off-spin,0.0,2.0,1.0,1,0.0,0.0
+IK Pathan,Left-arm orthodox,54.0,73.0,9.0,17,73.97260273972603,6.0
+IK Pathan,Left-arm pace,201.0,123.0,7.0,14,163.41463414634146,28.714285714285715
+IK Pathan,Leg-spin,102.0,91.0,3.0,8,112.08791208791209,34.0
+IK Pathan,Off-spin,193.0,171.0,4.0,19,112.86549707602339,48.25
+IK Pathan,Right-arm pace,600.0,492.0,26.0,65,121.95121951219512,23.076923076923077
+IR Jaggi,Left-arm orthodox,8.0,14.0,1.0,3,57.142857142857146,8.0
+IR Jaggi,Left-arm pace,12.0,7.0,0.0,3,171.42857142857142,
+IR Jaggi,Leg-spin,10.0,20.0,2.0,3,50.0,5.0
+IR Jaggi,Off-spin,11.0,11.0,2.0,4,100.0,5.5
+IR Jaggi,Right-arm pace,35.0,45.0,0.0,12,77.77777777777777,
+IS Sodhi,Left-arm orthodox,1.0,4.0,0.0,1,25.0,
+IS Sodhi,Left-arm pace,0.0,1.0,1.0,1,0.0,0.0
+IS Sodhi,Left-arm wrist-spin,0.0,1.0,0.0,1,0.0,
+IS Sodhi,Leg-spin,1.0,2.0,0.0,1,50.0,
+IS Sodhi,Off-spin,1.0,2.0,0.0,1,50.0,
+IS Sodhi,Right-arm pace,4.0,7.0,1.0,3,57.142857142857146,4.0
+Imran Tahir,Left-arm orthodox,11.0,8.0,1.0,2,137.5,11.0
+Imran Tahir,Left-arm pace,9.0,11.0,1.0,4,81.81818181818181,9.0
+Imran Tahir,Leg-spin,0.0,2.0,0.0,1,0.0,
+Imran Tahir,Right-arm pace,13.0,16.0,2.0,8,81.25,6.5
+Iqbal Abdulla,Left-arm orthodox,13.0,11.0,0.0,3,118.18181818181819,
+Iqbal Abdulla,Left-arm pace,7.0,6.0,0.0,3,116.66666666666667,
+Iqbal Abdulla,Off-spin,3.0,6.0,0.0,2,50.0,
+Iqbal Abdulla,Right-arm pace,65.0,61.0,1.0,14,106.55737704918033,65.0
+Ishan Kishan,Left-arm orthodox,265.0,177.0,3.0,12,149.71751412429379,88.33333333333333
+Ishan Kishan,Left-arm pace,571.0,377.0,20.0,28,151.45888594164455,28.55
+Ishan Kishan,Left-arm wrist-spin,88.0,46.0,3.0,2,191.30434782608697,29.333333333333332
+Ishan Kishan,Leg-spin,542.0,376.0,23.0,23,144.14893617021278,23.565217391304348
+Ishan Kishan,Off-spin,432.0,387.0,12.0,23,111.62790697674419,36.0
+Ishan Kishan,Right-arm pace,1702.0,1145.0,54.0,85,148.64628820960698,31.51851851851852
+J Arunkumar,Left-arm pace,0.0,4.0,1.0,2,0.0,0.0
+J Arunkumar,Right-arm pace,23.0,19.0,2.0,4,121.05263157894737,11.5
+J Botha,Left-arm orthodox,98.0,76.0,3.0,13,128.94736842105263,32.666666666666664
+J Botha,Left-arm pace,21.0,18.0,4.0,6,116.66666666666667,5.25
+J Botha,Leg-spin,30.0,32.0,1.0,2,93.75,30.0
+J Botha,Off-spin,33.0,36.0,1.0,7,91.66666666666667,33.0
+J Botha,Right-arm pace,227.0,197.0,11.0,37,115.22842639593908,20.636363636363637
+J Fraser-McGurk,Left-arm orthodox,34.0,15.0,0.0,3,226.66666666666666,
+J Fraser-McGurk,Left-arm pace,69.0,37.0,3.0,6,186.48648648648648,23.0
+J Fraser-McGurk,Leg-spin,55.0,25.0,3.0,4,220.0,18.333333333333332
+J Fraser-McGurk,Off-spin,40.0,14.0,2.0,3,285.7142857142857,20.0
+J Fraser-McGurk,Right-arm pace,187.0,102.0,6.0,19,183.33333333333334,31.166666666666668
+J Overton,Left-arm orthodox,10.0,7.0,0.0,1,142.85714285714286,
+J Overton,Left-arm pace,19.0,16.0,1.0,3,118.75,19.0
+J Overton,Leg-spin,11.0,10.0,1.0,2,110.0,11.0
+J Overton,Off-spin,18.0,5.0,1.0,1,360.0,18.0
+J Overton,Right-arm pace,93.0,55.0,2.0,14,169.0909090909091,46.5
+J Suchith,Left-arm orthodox,18.0,9.0,0.0,2,200.0,
+J Suchith,Left-arm pace,15.0,8.0,0.0,3,187.5,
+J Suchith,Leg-spin,6.0,11.0,2.0,3,54.54545454545455,3.0
+J Suchith,Off-spin,1.0,4.0,0.0,1,25.0,
+J Suchith,Right-arm pace,30.0,29.0,2.0,9,103.44827586206897,15.0
+J Syed Mohammad,Left-arm pace,1.0,1.0,0.0,1,100.0,
+J Syed Mohammad,Off-spin,3.0,6.0,0.0,2,50.0,
+J Syed Mohammad,Right-arm pace,25.0,19.0,2.0,6,131.57894736842104,12.5
+J Theron,Off-spin,1.0,2.0,0.0,1,50.0,
+J Theron,Right-arm pace,9.0,10.0,2.0,6,90.0,4.5
+J Yadav,Left-arm orthodox,3.0,3.0,0.0,1,100.0,
+J Yadav,Leg-spin,4.0,4.0,0.0,1,100.0,
+J Yadav,Off-spin,17.0,12.0,1.0,2,141.66666666666666,17.0
+J Yadav,Right-arm pace,16.0,17.0,1.0,4,94.11764705882354,16.0
+JA Morkel,Left-arm orthodox,59.0,48.0,3.0,7,122.91666666666667,19.666666666666668
+JA Morkel,Left-arm pace,133.0,92.0,4.0,12,144.56521739130434,33.25
+JA Morkel,Leg-spin,115.0,68.0,1.0,8,169.11764705882354,115.0
+JA Morkel,Off-spin,208.0,139.0,8.0,17,149.64028776978418,26.0
+JA Morkel,Right-arm pace,460.0,340.0,22.0,53,135.2941176470588,20.90909090909091
+JA Richardson,Left-arm orthodox,7.0,11.0,0.0,1,63.63636363636363,
+JA Richardson,Left-arm pace,0.0,2.0,1.0,1,0.0,0.0
+JA Richardson,Off-spin,2.0,4.0,1.0,1,50.0,2.0
+JA Richardson,Right-arm pace,8.0,9.0,1.0,3,88.88888888888889,8.0
+JC Archer,Left-arm orthodox,4.0,6.0,0.0,3,66.66666666666667,
+JC Archer,Left-arm pace,42.0,26.0,3.0,9,161.53846153846155,14.0
+JC Archer,Leg-spin,27.0,22.0,1.0,7,122.72727272727273,27.0
+JC Archer,Off-spin,9.0,8.0,1.0,2,112.5,9.0
+JC Archer,Right-arm pace,244.0,163.0,19.0,32,149.69325153374234,12.842105263157896
+JC Buttler,Left-arm orthodox,454.0,313.0,8.0,20,145.04792332268372,56.75
+JC Buttler,Left-arm pace,716.0,493.0,19.0,38,145.23326572008114,37.68421052631579
+JC Buttler,Left-arm wrist-spin,140.0,98.0,3.0,4,142.85714285714286,46.666666666666664
+JC Buttler,Leg-spin,596.0,419.0,17.0,25,142.2434367541766,35.05882352941177
+JC Buttler,Off-spin,430.0,278.0,8.0,13,154.67625899280574,53.75
+JC Buttler,Right-arm pace,2311.0,1504.0,60.0,95,153.65691489361703,38.516666666666666
+JD Ryder,Left-arm orthodox,79.0,64.0,5.0,11,123.4375,15.8
+JD Ryder,Left-arm pace,102.0,74.0,4.0,7,137.83783783783784,25.5
+JD Ryder,Leg-spin,4.0,1.0,0.0,1,400.0,
+JD Ryder,Off-spin,114.0,102.0,7.0,17,111.76470588235294,16.285714285714285
+JD Ryder,Right-arm pace,305.0,217.0,11.0,29,140.55299539170508,27.727272727272727
+JD Unadkat,Left-arm orthodox,5.0,6.0,0.0,3,83.33333333333333,
+JD Unadkat,Left-arm pace,24.0,15.0,2.0,6,160.0,12.0
+JD Unadkat,Left-arm wrist-spin,6.0,10.0,1.0,1,60.0,6.0
+JD Unadkat,Leg-spin,18.0,15.0,1.0,3,120.0,18.0
+JD Unadkat,Off-spin,15.0,18.0,1.0,3,83.33333333333333,15.0
+JD Unadkat,Right-arm pace,133.0,105.0,8.0,25,126.66666666666667,16.625
+JDP Oram,Left-arm orthodox,13.0,15.0,1.0,4,86.66666666666667,13.0
+JDP Oram,Left-arm pace,13.0,14.0,3.0,4,92.85714285714286,4.333333333333333
+JDP Oram,Leg-spin,8.0,11.0,0.0,3,72.72727272727273,
+JDP Oram,Off-spin,9.0,12.0,1.0,4,75.0,9.0
+JDP Oram,Right-arm pace,63.0,56.0,3.0,14,112.5,21.0
+JDS Neesham,Left-arm orthodox,25.0,24.0,2.0,4,104.16666666666667,12.5
+JDS Neesham,Left-arm pace,14.0,9.0,1.0,4,155.55555555555554,14.0
+JDS Neesham,Leg-spin,29.0,31.0,2.0,5,93.54838709677419,14.5
+JDS Neesham,Off-spin,3.0,7.0,0.0,2,42.857142857142854,
+JDS Neesham,Right-arm pace,21.0,22.0,3.0,9,95.45454545454545,7.0
+JE Root,Left-arm pace,4.0,8.0,1.0,1,50.0,4.0
+JE Root,Off-spin,1.0,1.0,0.0,1,100.0,
+JE Root,Right-arm pace,5.0,6.0,0.0,1,83.33333333333333,
+JE Taylor,Left-arm pace,1.0,2.0,0.0,1,50.0,
+JE Taylor,Right-arm pace,2.0,1.0,0.0,1,200.0,
+JEC Franklin,Left-arm orthodox,71.0,54.0,0.0,7,131.4814814814815,
+JEC Franklin,Left-arm pace,37.0,30.0,2.0,5,123.33333333333333,18.5
+JEC Franklin,Leg-spin,32.0,33.0,0.0,4,96.96969696969697,
+JEC Franklin,Off-spin,27.0,34.0,0.0,6,79.41176470588235,
+JEC Franklin,Right-arm pace,160.0,150.0,9.0,19,106.66666666666667,17.77777777777778
+JG Bethell,Left-arm orthodox,12.0,10.0,2.0,3,120.0,6.0
+JG Bethell,Left-arm pace,53.0,27.0,0.0,5,196.2962962962963,
+JG Bethell,Left-arm wrist-spin,14.0,6.0,0.0,1,233.33333333333334,
+JG Bethell,Off-spin,9.0,10.0,0.0,2,90.0,
+JG Bethell,Right-arm pace,75.0,63.0,7.0,14,119.04761904761905,10.714285714285714
+JH Kallis,Left-arm orthodox,461.0,415.0,15.0,22,111.08433734939759,30.733333333333334
+JH Kallis,Left-arm pace,410.0,360.0,13.0,22,113.88888888888889,31.53846153846154
+JH Kallis,Left-arm wrist-spin,23.0,20.0,0.0,1,115.0,
+JH Kallis,Leg-spin,114.0,138.0,5.0,10,82.6086956521739,22.8
+JH Kallis,Off-spin,224.0,225.0,7.0,19,99.55555555555556,32.0
+JH Kallis,Right-arm pace,1195.0,1064.0,43.0,75,112.31203007518798,27.790697674418606
+JJ Bumrah,Left-arm orthodox,0.0,3.0,0.0,1,0.0,
+JJ Bumrah,Left-arm pace,10.0,22.0,3.0,7,45.45454545454545,3.3333333333333335
+JJ Bumrah,Leg-spin,1.0,6.0,1.0,1,16.666666666666668,1.0
+JJ Bumrah,Off-spin,1.0,1.0,0.0,1,100.0,
+JJ Bumrah,Right-arm pace,63.0,54.0,3.0,20,116.66666666666667,21.0
+JJ Roy,Left-arm orthodox,101.0,69.0,3.0,8,146.3768115942029,33.666666666666664
+JJ Roy,Left-arm pace,92.0,71.0,3.0,12,129.57746478873239,30.666666666666668
+JJ Roy,Left-arm wrist-spin,8.0,7.0,1.0,1,114.28571428571429,8.0
+JJ Roy,Leg-spin,96.0,70.0,4.0,8,137.14285714285714,24.0
+JJ Roy,Off-spin,49.0,18.0,1.0,4,272.22222222222223,49.0
+JJ Roy,Right-arm pace,268.0,208.0,7.0,27,128.84615384615384,38.285714285714285
+JJ van der Wath,Leg-spin,1.0,2.0,1.0,1,50.0,1.0
+JJ van der Wath,Off-spin,0.0,1.0,0.0,1,0.0,
+JJ van der Wath,Right-arm pace,17.0,13.0,1.0,4,130.76923076923077,17.0
+JL Denly,Right-arm pace,0.0,1.0,1.0,1,0.0,0.0
+JL Pattinson,Left-arm pace,6.0,3.0,0.0,2,200.0,
+JL Pattinson,Right-arm pace,9.0,10.0,1.0,2,90.0,9.0
+JM Bairstow,Left-arm orthodox,168.0,137.0,7.0,12,122.62773722627738,24.0
+JM Bairstow,Left-arm pace,244.0,152.0,5.0,16,160.52631578947367,48.8
+JM Bairstow,Left-arm wrist-spin,4.0,5.0,1.0,2,80.0,4.0
+JM Bairstow,Leg-spin,342.0,230.0,12.0,16,148.69565217391303,28.5
+JM Bairstow,Off-spin,159.0,114.0,2.0,11,139.47368421052633,79.5
+JM Bairstow,Right-arm pace,757.0,508.0,20.0,47,149.01574803149606,37.85
+JM Kemp,Left-arm orthodox,14.0,12.0,1.0,1,116.66666666666667,14.0
+JM Kemp,Left-arm pace,1.0,4.0,1.0,1,25.0,1.0
+JM Kemp,Leg-spin,2.0,2.0,0.0,1,100.0,
+JM Kemp,Off-spin,2.0,3.0,0.0,2,66.66666666666667,
+JM Kemp,Right-arm pace,7.0,3.0,0.0,1,233.33333333333334,
+JM Sharma,Left-arm orthodox,102.0,68.0,6.0,10,150.0,17.0
+JM Sharma,Left-arm pace,175.0,104.0,6.0,18,168.26923076923077,29.166666666666668
+JM Sharma,Left-arm wrist-spin,53.0,43.0,3.0,3,123.25581395348837,17.666666666666668
+JM Sharma,Leg-spin,193.0,124.0,8.0,13,155.6451612903226,24.125
+JM Sharma,Off-spin,64.0,44.0,0.0,6,145.45454545454547,
+JM Sharma,Right-arm pace,520.0,343.0,25.0,51,151.60349854227405,20.8
+JO Holder,Left-arm orthodox,24.0,21.0,2.0,5,114.28571428571429,12.0
+JO Holder,Left-arm pace,38.0,38.0,3.0,7,100.0,12.666666666666666
+JO Holder,Leg-spin,40.0,35.0,4.0,9,114.28571428571429,10.0
+JO Holder,Off-spin,6.0,18.0,0.0,4,33.333333333333336,
+JO Holder,Right-arm pace,216.0,151.0,17.0,33,143.04635761589404,12.705882352941176
+JP Behrendorff,Left-arm pace,3.0,6.0,0.0,1,50.0,
+JP Behrendorff,Right-arm pace,3.0,3.0,0.0,1,100.0,
+JP Duminy,Left-arm orthodox,178.0,149.0,4.0,17,119.46308724832215,44.5
+JP Duminy,Left-arm pace,228.0,203.0,11.0,20,112.3152709359606,20.727272727272727
+JP Duminy,Left-arm wrist-spin,14.0,8.0,0.0,2,175.0,
+JP Duminy,Leg-spin,212.0,170.0,6.0,13,124.70588235294117,35.333333333333336
+JP Duminy,Off-spin,393.0,373.0,4.0,29,105.36193029490616,98.25
+JP Duminy,Right-arm pace,1004.0,733.0,23.0,74,136.9713506139154,43.65217391304348
+JP Faulkner,Left-arm orthodox,31.0,44.0,2.0,7,70.45454545454545,15.5
+JP Faulkner,Left-arm pace,117.0,73.0,6.0,14,160.27397260273972,19.5
+JP Faulkner,Left-arm wrist-spin,3.0,1.0,0.0,1,300.0,
+JP Faulkner,Leg-spin,53.0,48.0,2.0,10,110.41666666666667,26.5
+JP Faulkner,Off-spin,18.0,19.0,0.0,4,94.73684210526316,
+JP Faulkner,Right-arm pace,305.0,205.0,16.0,38,148.78048780487805,19.0625
+JP Inglis,Left-arm orthodox,91.0,48.0,2.0,4,189.58333333333334,45.5
+JP Inglis,Left-arm pace,158.0,90.0,2.0,12,175.55555555555554,79.0
+JP Inglis,Left-arm wrist-spin,13.0,15.0,0.0,1,86.66666666666667,
+JP Inglis,Leg-spin,41.0,28.0,4.0,5,146.42857142857142,10.25
+JP Inglis,Off-spin,24.0,16.0,2.0,3,150.0,12.0
+JP Inglis,Right-arm pace,217.0,117.0,4.0,20,185.47008547008548,54.25
+JPR Scantlebury-Searles,Left-arm pace,6.0,1.0,0.0,1,600.0,
+JPR Scantlebury-Searles,Right-arm pace,2.0,5.0,1.0,2,40.0,2.0
+JR Hazlewood,Left-arm orthodox,0.0,1.0,0.0,1,0.0,
+JR Hazlewood,Left-arm pace,10.0,11.0,0.0,4,90.9090909090909,
+JR Hazlewood,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+JR Hazlewood,Right-arm pace,9.0,17.0,0.0,6,52.94117647058823,
+JR Hopes,Left-arm orthodox,38.0,30.0,1.0,5,126.66666666666667,38.0
+JR Hopes,Left-arm pace,41.0,35.0,1.0,5,117.14285714285714,41.0
+JR Hopes,Leg-spin,27.0,23.0,3.0,4,117.3913043478261,9.0
+JR Hopes,Off-spin,65.0,46.0,2.0,9,141.30434782608697,32.5
+JR Hopes,Right-arm pace,246.0,172.0,9.0,30,143.02325581395348,27.333333333333332
+JR Philippe,Left-arm orthodox,22.0,14.0,0.0,2,157.14285714285714,
+JR Philippe,Left-arm pace,19.0,22.0,0.0,4,86.36363636363636,
+JR Philippe,Leg-spin,7.0,9.0,2.0,2,77.77777777777777,3.5
+JR Philippe,Off-spin,2.0,3.0,0.0,1,66.66666666666667,
+JR Philippe,Right-arm pace,28.0,29.0,2.0,8,96.55172413793103,14.0
+Jaskaran Singh,Off-spin,1.0,4.0,1.0,1,25.0,1.0
+Jaskaran Singh,Right-arm pace,7.0,7.0,0.0,3,100.0,
+Joginder Sharma,Left-arm orthodox,2.0,3.0,0.0,1,66.66666666666667,
+Joginder Sharma,Left-arm pace,11.0,11.0,2.0,3,100.0,5.5
+Joginder Sharma,Leg-spin,6.0,3.0,0.0,1,200.0,
+Joginder Sharma,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+Joginder Sharma,Right-arm pace,17.0,12.0,1.0,4,141.66666666666666,17.0
+K Goel,Left-arm orthodox,3.0,8.0,2.0,3,37.5,1.5
+K Goel,Left-arm pace,19.0,22.0,0.0,4,86.36363636363636,
+K Goel,Leg-spin,1.0,6.0,0.0,1,16.666666666666668,
+K Goel,Off-spin,32.0,33.0,2.0,5,96.96969696969697,16.0
+K Goel,Right-arm pace,163.0,162.0,9.0,24,100.61728395061728,18.11111111111111
+K Gowtham,Left-arm orthodox,11.0,12.0,0.0,2,91.66666666666667,
+K Gowtham,Left-arm pace,55.0,23.0,3.0,6,239.1304347826087,18.333333333333332
+K Gowtham,Left-arm wrist-spin,2.0,3.0,0.0,1,66.66666666666667,
+K Gowtham,Leg-spin,35.0,25.0,2.0,5,140.0,17.5
+K Gowtham,Off-spin,10.0,4.0,0.0,2,250.0,
+K Gowtham,Right-arm pace,134.0,81.0,13.0,26,165.4320987654321,10.307692307692308
+K Kartikeya,Left-arm pace,6.0,4.0,0.0,2,150.0,
+K Kartikeya,Leg-spin,2.0,4.0,1.0,1,50.0,2.0
+K Kartikeya,Right-arm pace,4.0,9.0,2.0,3,44.44444444444444,2.0
+K Rabada,Left-arm orthodox,14.0,18.0,1.0,2,77.77777777777777,14.0
+K Rabada,Left-arm pace,43.0,32.0,3.0,9,134.375,14.333333333333334
+K Rabada,Left-arm wrist-spin,1.0,2.0,1.0,1,50.0,1.0
+K Rabada,Leg-spin,14.0,20.0,1.0,4,70.0,14.0
+K Rabada,Off-spin,21.0,25.0,2.0,4,84.0,10.5
+K Rabada,Right-arm pace,169.0,142.0,10.0,33,119.01408450704226,16.9
+K Upadhyay,Left-arm pace,4.0,4.0,0.0,1,100.0,
+K Upadhyay,Right-arm pace,8.0,5.0,0.0,2,160.0,
+K Yadav,Right-arm pace,0.0,4.0,0.0,2,0.0,
+KA Jamieson,Left-arm orthodox,2.0,4.0,1.0,2,50.0,2.0
+KA Jamieson,Left-arm pace,7.0,9.0,0.0,3,77.77777777777777,
+KA Jamieson,Leg-spin,8.0,14.0,0.0,3,57.142857142857146,
+KA Jamieson,Off-spin,14.0,13.0,0.0,2,107.6923076923077,
+KA Jamieson,Right-arm pace,46.0,33.0,3.0,9,139.3939393939394,15.333333333333334
+KA Maharaj,Left-arm pace,1.0,2.0,1.0,1,50.0,1.0
+KA Pollard,Left-arm orthodox,370.0,239.0,11.0,21,154.81171548117155,33.63636363636363
+KA Pollard,Left-arm pace,546.0,328.0,14.0,27,166.46341463414635,39.0
+KA Pollard,Left-arm wrist-spin,18.0,18.0,1.0,2,100.0,18.0
+KA Pollard,Leg-spin,532.0,387.0,18.0,23,137.46770025839794,29.555555555555557
+KA Pollard,Off-spin,223.0,154.0,9.0,19,144.80519480519482,24.77777777777778
+KA Pollard,Right-arm pace,1748.0,1203.0,67.0,104,145.3034081463009,26.08955223880597
+KAJ Roach,Left-arm pace,1.0,4.0,1.0,1,25.0,1.0
+KAJ Roach,Off-spin,5.0,2.0,0.0,1,250.0,
+KAJ Roach,Right-arm pace,4.0,3.0,0.0,1,133.33333333333334,
+KB Arun Karthik,Left-arm orthodox,1.0,2.0,1.0,2,50.0,1.0
+KB Arun Karthik,Left-arm pace,9.0,9.0,0.0,3,100.0,
+KB Arun Karthik,Leg-spin,4.0,4.0,1.0,1,100.0,4.0
+KB Arun Karthik,Off-spin,5.0,5.0,1.0,1,100.0,5.0
+KB Arun Karthik,Right-arm pace,32.0,31.0,2.0,10,103.2258064516129,16.0
+KC Cariappa,Leg-spin,9.0,4.0,0.0,2,225.0,
+KC Cariappa,Off-spin,12.0,7.0,0.0,2,171.42857142857142,
+KC Cariappa,Right-arm pace,3.0,10.0,3.0,6,30.0,1.0
+KC Sangakkara,Left-arm orthodox,141.0,127.0,3.0,11,111.02362204724409,47.0
+KC Sangakkara,Left-arm pace,173.0,150.0,7.0,15,115.33333333333333,24.714285714285715
+KC Sangakkara,Left-arm wrist-spin,5.0,4.0,0.0,1,125.0,
+KC Sangakkara,Leg-spin,52.0,61.0,9.0,7,85.24590163934427,5.777777777777778
+KC Sangakkara,Off-spin,463.0,384.0,16.0,24,120.57291666666667,28.9375
+KC Sangakkara,Right-arm pace,853.0,666.0,30.0,68,128.07807807807808,28.433333333333334
+KD Karthik,Left-arm orthodox,575.0,455.0,21.0,25,126.37362637362638,27.38095238095238
+KD Karthik,Left-arm pace,785.0,493.0,25.0,36,159.2292089249493,31.4
+KD Karthik,Left-arm wrist-spin,60.0,49.0,2.0,5,122.44897959183673,30.0
+KD Karthik,Leg-spin,606.0,513.0,25.0,27,118.12865497076024,24.24
+KD Karthik,Off-spin,500.0,358.0,11.0,32,139.66480446927375,45.45454545454545
+KD Karthik,Right-arm pace,2317.0,1712.0,91.0,126,135.33878504672896,25.46153846153846
+KH Pandya,Left-arm orthodox,155.0,116.0,4.0,12,133.6206896551724,38.75
+KH Pandya,Left-arm pace,309.0,218.0,10.0,26,141.74311926605503,30.9
+KH Pandya,Left-arm wrist-spin,40.0,42.0,2.0,2,95.23809523809524,20.0
+KH Pandya,Leg-spin,358.0,259.0,15.0,19,138.22393822393823,23.866666666666667
+KH Pandya,Off-spin,162.0,176.0,13.0,19,92.04545454545455,12.461538461538462
+KH Pandya,Right-arm pace,958.0,670.0,39.0,74,142.98507462686567,24.564102564102566
+KJ Abbott,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+KJ Abbott,Right-arm pace,13.0,7.0,0.0,3,185.71428571428572,
+KK Ahmed,Left-arm pace,1.0,4.0,2.0,2,25.0,0.5
+KK Ahmed,Right-arm pace,1.0,5.0,3.0,4,20.0,0.3333333333333333
+KK Cooper,Left-arm orthodox,25.0,17.0,1.0,5,147.05882352941177,25.0
+KK Cooper,Left-arm pace,21.0,9.0,2.0,3,233.33333333333334,10.5
+KK Cooper,Leg-spin,12.0,10.0,0.0,2,120.0,
+KK Cooper,Off-spin,16.0,12.0,3.0,3,133.33333333333334,5.333333333333333
+KK Cooper,Right-arm pace,42.0,20.0,3.0,6,210.0,14.0
+KK Nair,Left-arm orthodox,174.0,133.0,10.0,14,130.82706766917292,17.4
+KK Nair,Left-arm pace,260.0,187.0,7.0,21,139.0374331550802,37.142857142857146
+KK Nair,Left-arm wrist-spin,22.0,16.0,1.0,3,137.5,22.0
+KK Nair,Leg-spin,270.0,197.0,7.0,15,137.05583756345177,38.57142857142857
+KK Nair,Off-spin,124.0,111.0,7.0,12,111.71171171171171,17.714285714285715
+KK Nair,Right-arm pace,862.0,660.0,38.0,71,130.6060606060606,22.68421052631579
+KL Nagarkoti,Leg-spin,7.0,15.0,1.0,3,46.666666666666664,7.0
+KL Nagarkoti,Right-arm pace,15.0,18.0,3.0,9,83.33333333333333,5.0
+KL Rahul,Left-arm orthodox,431.0,370.0,8.0,20,116.48648648648648,53.875
+KL Rahul,Left-arm pace,981.0,688.0,19.0,35,142.5872093023256,51.63157894736842
+KL Rahul,Left-arm wrist-spin,76.0,48.0,2.0,2,158.33333333333334,38.0
+KL Rahul,Leg-spin,758.0,605.0,16.0,29,125.2892561983471,47.375
+KL Rahul,Off-spin,580.0,409.0,9.0,21,141.80929095354523,64.44444444444444
+KL Rahul,Right-arm pace,3002.0,2068.0,71.0,102,145.16441005802707,42.28169014084507
+KM Asif,Leg-spin,0.0,2.0,1.0,1,0.0,0.0
+KM Jadhav,Left-arm orthodox,118.0,116.0,6.0,14,101.72413793103448,19.666666666666668
+KM Jadhav,Left-arm pace,158.0,112.0,4.0,17,141.07142857142858,39.5
+KM Jadhav,Left-arm wrist-spin,14.0,8.0,0.0,2,175.0,
+KM Jadhav,Leg-spin,173.0,148.0,8.0,17,116.89189189189189,21.625
+KM Jadhav,Off-spin,81.0,68.0,2.0,9,119.11764705882354,40.5
+KM Jadhav,Right-arm pace,664.0,529.0,31.0,74,125.51984877126654,21.419354838709676
+KMA Paul,Left-arm orthodox,0.0,2.0,1.0,1,0.0,0.0
+KMA Paul,Left-arm pace,8.0,6.0,1.0,2,133.33333333333334,8.0
+KMA Paul,Leg-spin,2.0,2.0,0.0,1,100.0,
+KMA Paul,Off-spin,0.0,1.0,0.0,1,0.0,
+KMA Paul,Right-arm pace,8.0,13.0,2.0,4,61.53846153846154,4.0
+KMDN Kulasekara,Right-arm pace,5.0,3.0,0.0,2,166.66666666666666,
+KP Appanna,Left-arm pace,0.0,1.0,0.0,1,0.0,
+KP Appanna,Leg-spin,1.0,2.0,0.0,1,50.0,
+KP Appanna,Right-arm pace,1.0,1.0,1.0,1,100.0,1.0
+KP Pietersen,Left-arm orthodox,215.0,169.0,5.0,14,127.2189349112426,43.0
+KP Pietersen,Left-arm pace,186.0,113.0,3.0,15,164.60176991150442,62.0
+KP Pietersen,Left-arm wrist-spin,16.0,9.0,0.0,1,177.77777777777777,
+KP Pietersen,Leg-spin,142.0,104.0,4.0,10,136.53846153846155,35.5
+KP Pietersen,Off-spin,120.0,75.0,5.0,9,160.0,24.0
+KP Pietersen,Right-arm pace,322.0,273.0,10.0,41,117.94871794871794,32.2
+KR Mayers,Left-arm orthodox,26.0,15.0,2.0,2,173.33333333333334,13.0
+KR Mayers,Left-arm pace,61.0,55.0,1.0,7,110.9090909090909,61.0
+KR Mayers,Left-arm wrist-spin,27.0,15.0,0.0,2,180.0,
+KR Mayers,Leg-spin,40.0,20.0,1.0,2,200.0,40.0
+KR Mayers,Off-spin,53.0,40.0,4.0,8,132.5,13.25
+KR Mayers,Right-arm pace,172.0,118.0,5.0,14,145.76271186440678,34.4
+KR Sen,Left-arm pace,0.0,3.0,0.0,1,0.0,
+KS Bharat,Left-arm orthodox,41.0,28.0,0.0,4,146.42857142857142,
+KS Bharat,Left-arm pace,13.0,15.0,2.0,3,86.66666666666667,6.5
+KS Bharat,Leg-spin,32.0,24.0,1.0,3,133.33333333333334,32.0
+KS Bharat,Off-spin,8.0,6.0,1.0,2,133.33333333333334,8.0
+KS Bharat,Right-arm pace,105.0,90.0,3.0,15,116.66666666666667,35.0
+KS Rathore,Off-spin,0.0,3.0,1.0,1,0.0,0.0
+KS Rathore,Right-arm pace,0.0,2.0,0.0,1,0.0,
+KS Sharma,Left-arm orthodox,3.0,4.0,0.0,1,75.0,
+KS Sharma,Left-arm pace,4.0,3.0,1.0,1,133.33333333333334,4.0
+KS Sharma,Off-spin,5.0,9.0,1.0,2,55.55555555555556,5.0
+KS Sharma,Right-arm pace,4.0,9.0,1.0,4,44.44444444444444,4.0
+KS Williamson,Left-arm orthodox,197.0,173.0,4.0,10,113.8728323699422,49.25
+KS Williamson,Left-arm pace,211.0,180.0,6.0,20,117.22222222222223,35.166666666666664
+KS Williamson,Left-arm wrist-spin,49.0,41.0,2.0,3,119.51219512195122,24.5
+KS Williamson,Leg-spin,303.0,274.0,9.0,18,110.58394160583941,33.666666666666664
+KS Williamson,Off-spin,227.0,193.0,1.0,14,117.61658031088083,227.0
+KS Williamson,Right-arm pace,1145.0,836.0,36.0,62,136.96172248803828,31.805555555555557
+KT Maphaka,Left-arm pace,8.0,2.0,0.0,1,400.0,
+KV Sharma,Left-arm orthodox,32.0,22.0,0.0,6,145.45454545454547,
+KV Sharma,Left-arm pace,39.0,34.0,4.0,8,114.70588235294117,9.75
+KV Sharma,Left-arm wrist-spin,4.0,6.0,0.0,2,66.66666666666667,
+KV Sharma,Leg-spin,43.0,31.0,2.0,6,138.70967741935485,21.5
+KV Sharma,Off-spin,47.0,32.0,1.0,5,146.875,47.0
+KV Sharma,Right-arm pace,187.0,170.0,17.0,40,110.0,11.0
+KW Richardson,Left-arm orthodox,4.0,7.0,0.0,1,57.142857142857146,
+KW Richardson,Left-arm pace,1.0,7.0,1.0,1,14.285714285714286,1.0
+KW Richardson,Off-spin,18.0,10.0,0.0,3,180.0,
+KW Richardson,Right-arm pace,13.0,15.0,2.0,6,86.66666666666667,6.5
+Kamran Akmal,Left-arm pace,20.0,15.0,1.0,3,133.33333333333334,20.0
+Kamran Akmal,Leg-spin,1.0,2.0,1.0,1,50.0,1.0
+Kamran Akmal,Off-spin,17.0,12.0,0.0,2,141.66666666666666,
+Kamran Akmal,Right-arm pace,90.0,49.0,2.0,8,183.6734693877551,45.0
+Kamran Khan,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+Kamran Khan,Right-arm pace,3.0,4.0,0.0,1,75.0,
+Karanveer Singh,Left-arm pace,3.0,5.0,1.0,1,60.0,3.0
+Karanveer Singh,Right-arm pace,9.0,12.0,0.0,5,75.0,
+Kartik Sharma,Left-arm orthodox,69.0,45.0,2.0,6,153.33333333333334,34.5
+Kartik Sharma,Left-arm pace,30.0,23.0,1.0,6,130.43478260869566,30.0
+Kartik Sharma,Left-arm wrist-spin,9.0,9.0,0.0,1,100.0,
+Kartik Sharma,Leg-spin,25.0,25.0,0.0,3,100.0,
+Kartik Sharma,Off-spin,35.0,25.0,1.0,2,140.0,35.0
+Kartik Sharma,Right-arm pace,127.0,89.0,5.0,18,142.69662921348313,25.4
+Kartik Tyagi,Left-arm pace,2.0,7.0,3.0,3,28.571428571428573,0.6666666666666666
+Kartik Tyagi,Left-arm wrist-spin,0.0,1.0,1.0,1,0.0,0.0
+Kartik Tyagi,Right-arm pace,22.0,18.0,3.0,10,122.22222222222223,7.333333333333333
+Krish Bhagat,Left-arm orthodox,2.0,4.0,0.0,1,50.0,
+Krish Bhagat,Left-arm pace,3.0,3.0,0.0,1,100.0,
+Krish Bhagat,Left-arm wrist-spin,2.0,4.0,0.0,1,50.0,
+Krish Bhagat,Right-arm pace,3.0,10.0,1.0,2,30.0,3.0
+Kuldeep Yadav,Left-arm orthodox,11.0,13.0,1.0,4,84.61538461538461,11.0
+Kuldeep Yadav,Left-arm pace,31.0,47.0,4.0,14,65.95744680851064,7.75
+Kuldeep Yadav,Leg-spin,24.0,36.0,2.0,10,66.66666666666667,12.0
+Kuldeep Yadav,Off-spin,19.0,29.0,2.0,7,65.51724137931035,9.5
+Kuldeep Yadav,Right-arm pace,125.0,128.0,5.0,33,97.65625,25.0
+Kumar Kushagra,Left-arm orthodox,1.0,1.0,0.0,1,100.0,
+Kumar Kushagra,Left-arm pace,1.0,3.0,0.0,1,33.333333333333336,
+Kumar Kushagra,Leg-spin,1.0,4.0,2.0,2,25.0,0.5
+Kumar Kushagra,Right-arm pace,18.0,13.0,2.0,4,138.46153846153845,9.0
+L Ablish,Left-arm pace,0.0,2.0,0.0,1,0.0,
+L Balaji,Left-arm pace,9.0,14.0,2.0,5,64.28571428571429,4.5
+L Balaji,Leg-spin,1.0,5.0,1.0,1,20.0,1.0
+L Balaji,Off-spin,12.0,11.0,1.0,4,109.0909090909091,12.0
+L Balaji,Right-arm pace,14.0,19.0,3.0,8,73.6842105263158,4.666666666666667
+L Ngidi,Left-arm orthodox,0.0,1.0,1.0,1,0.0,0.0
+L Ngidi,Right-arm pace,4.0,8.0,1.0,4,50.0,4.0
+L Ronchi,Left-arm pace,23.0,22.0,3.0,5,104.54545454545455,7.666666666666667
+L Ronchi,Right-arm pace,11.0,12.0,0.0,3,91.66666666666667,
+L Wood,Right-arm pace,9.0,3.0,0.0,1,300.0,
+LA Carseldine,Left-arm orthodox,4.0,4.0,0.0,2,100.0,
+LA Carseldine,Left-arm pace,31.0,25.0,1.0,3,124.0,31.0
+LA Carseldine,Leg-spin,1.0,4.0,1.0,1,25.0,1.0
+LA Carseldine,Off-spin,13.0,10.0,1.0,3,130.0,13.0
+LA Carseldine,Right-arm pace,32.0,25.0,0.0,6,128.0,
+LA Pomersbach,Left-arm orthodox,25.0,16.0,3.0,3,156.25,8.333333333333334
+LA Pomersbach,Left-arm pace,61.0,32.0,1.0,6,190.625,61.0
+LA Pomersbach,Leg-spin,34.0,28.0,0.0,3,121.42857142857143,
+LA Pomersbach,Off-spin,63.0,64.0,1.0,12,98.4375,63.0
+LA Pomersbach,Right-arm pace,119.0,106.0,5.0,22,112.26415094339623,23.8
+LB Williams,Right-arm pace,1.0,2.0,0.0,1,50.0,
+LE Plunkett,Left-arm pace,1.0,3.0,1.0,2,33.333333333333336,1.0
+LG Pretorius,Left-arm pace,5.0,4.0,0.0,1,125.0,
+LG Pretorius,Leg-spin,2.0,2.0,0.0,1,100.0,
+LG Pretorius,Right-arm pace,0.0,2.0,1.0,1,0.0,0.0
+LH Ferguson,Left-arm pace,2.0,2.0,1.0,2,100.0,2.0
+LH Ferguson,Leg-spin,12.0,8.0,0.0,3,150.0,
+LH Ferguson,Off-spin,1.0,1.0,0.0,1,100.0,
+LH Ferguson,Right-arm pace,57.0,36.0,2.0,11,158.33333333333334,28.5
+LJ Wright,Left-arm orthodox,7.0,6.0,0.0,1,116.66666666666667,
+LJ Wright,Left-arm pace,7.0,7.0,1.0,3,100.0,7.0
+LJ Wright,Right-arm pace,92.0,47.0,3.0,8,195.74468085106383,30.666666666666668
+LMP Simmons,Left-arm orthodox,167.0,129.0,5.0,7,129.45736434108528,33.4
+LMP Simmons,Left-arm pace,190.0,160.0,4.0,13,118.75,47.5
+LMP Simmons,Leg-spin,135.0,82.0,4.0,7,164.6341463414634,33.75
+LMP Simmons,Off-spin,99.0,89.0,4.0,9,111.23595505617978,24.75
+LMP Simmons,Right-arm pace,488.0,392.0,9.0,33,124.48979591836735,54.22222222222222
+LPC Silva,Off-spin,2.0,2.0,0.0,1,100.0,
+LPC Silva,Right-arm pace,38.0,24.0,2.0,6,158.33333333333334,19.0
+LR Shukla,Left-arm orthodox,60.0,45.0,4.0,7,133.33333333333334,15.0
+LR Shukla,Left-arm pace,36.0,28.0,5.0,8,128.57142857142858,7.2
+LR Shukla,Leg-spin,35.0,35.0,0.0,5,100.0,
+LR Shukla,Off-spin,60.0,56.0,4.0,7,107.14285714285714,15.0
+LR Shukla,Right-arm pace,214.0,186.0,14.0,37,115.05376344086021,15.285714285714286
+LRPL Taylor,Left-arm orthodox,168.0,136.0,4.0,16,123.52941176470588,42.0
+LRPL Taylor,Left-arm pace,113.0,83.0,3.0,14,136.14457831325302,37.666666666666664
+LRPL Taylor,Left-arm wrist-spin,8.0,11.0,1.0,1,72.72727272727273,8.0
+LRPL Taylor,Leg-spin,90.0,98.0,2.0,8,91.83673469387755,45.0
+LRPL Taylor,Off-spin,153.0,108.0,3.0,13,141.66666666666666,51.0
+LRPL Taylor,Right-arm pace,485.0,386.0,25.0,52,125.64766839378238,19.4
+LS Livingstone,Left-arm orthodox,122.0,117.0,4.0,13,104.27350427350427,30.5
+LS Livingstone,Left-arm pace,145.0,83.0,2.0,14,174.6987951807229,72.5
+LS Livingstone,Left-arm wrist-spin,38.0,36.0,3.0,3,105.55555555555556,12.666666666666666
+LS Livingstone,Leg-spin,155.0,120.0,8.0,11,129.16666666666666,19.375
+LS Livingstone,Off-spin,51.0,27.0,0.0,6,188.88888888888889,
+LS Livingstone,Right-arm pace,555.0,304.0,24.0,51,182.56578947368422,23.125
+Lalit Yadav,Left-arm orthodox,2.0,2.0,0.0,1,100.0,
+Lalit Yadav,Left-arm pace,63.0,53.0,3.0,9,118.86792452830188,21.0
+Lalit Yadav,Leg-spin,69.0,70.0,2.0,9,98.57142857142857,34.5
+Lalit Yadav,Off-spin,29.0,38.0,4.0,6,76.3157894736842,7.25
+Lalit Yadav,Right-arm pace,142.0,127.0,6.0,30,111.81102362204724,23.666666666666668
+Liton Das,Right-arm pace,4.0,4.0,1.0,2,100.0,4.0
+M Ashwin,Left-arm orthodox,2.0,5.0,0.0,1,40.0,
+M Ashwin,Left-arm pace,5.0,9.0,1.0,2,55.55555555555556,5.0
+M Ashwin,Leg-spin,1.0,2.0,0.0,1,50.0,
+M Ashwin,Off-spin,3.0,6.0,1.0,2,50.0,3.0
+M Ashwin,Right-arm pace,24.0,28.0,6.0,12,85.71428571428571,4.0
+M Jansen,Left-arm orthodox,11.0,6.0,1.0,3,183.33333333333334,11.0
+M Jansen,Left-arm pace,16.0,13.0,1.0,4,123.07692307692308,16.0
+M Jansen,Left-arm wrist-spin,6.0,4.0,0.0,1,150.0,
+M Jansen,Leg-spin,34.0,20.0,1.0,4,170.0,34.0
+M Jansen,Off-spin,12.0,16.0,2.0,3,75.0,6.0
+M Jansen,Right-arm pace,113.0,115.0,10.0,30,98.26086956521739,11.3
+M Kaif,Left-arm orthodox,29.0,24.0,0.0,4,120.83333333333333,
+M Kaif,Left-arm pace,31.0,27.0,1.0,6,114.81481481481481,31.0
+M Kaif,Left-arm wrist-spin,6.0,3.0,0.0,1,200.0,
+M Kaif,Leg-spin,15.0,17.0,4.0,3,88.23529411764706,3.75
+M Kaif,Off-spin,55.0,41.0,4.0,7,134.14634146341464,13.75
+M Kaif,Right-arm pace,123.0,138.0,7.0,28,89.1304347826087,17.571428571428573
+M Kartik,Left-arm orthodox,15.0,9.0,0.0,4,166.66666666666666,
+M Kartik,Left-arm pace,20.0,18.0,0.0,7,111.11111111111111,
+M Kartik,Off-spin,21.0,20.0,0.0,3,105.0,
+M Kartik,Right-arm pace,57.0,61.0,6.0,20,93.44262295081967,9.5
+M Klinger,Left-arm orthodox,8.0,9.0,1.0,3,88.88888888888889,8.0
+M Klinger,Left-arm pace,44.0,38.0,0.0,4,115.78947368421052,
+M Klinger,Leg-spin,2.0,3.0,0.0,1,66.66666666666667,
+M Klinger,Off-spin,1.0,5.0,2.0,2,20.0,0.5
+M Klinger,Right-arm pace,18.0,22.0,1.0,7,81.81818181818181,18.0
+M Manhas,Left-arm orthodox,65.0,71.0,1.0,9,91.54929577464789,65.0
+M Manhas,Left-arm pace,66.0,62.0,1.0,12,106.45161290322581,66.0
+M Manhas,Leg-spin,86.0,69.0,3.0,5,124.6376811594203,28.666666666666668
+M Manhas,Off-spin,65.0,71.0,3.0,10,91.54929577464789,21.666666666666668
+M Manhas,Right-arm pace,232.0,197.0,15.0,36,117.76649746192894,15.466666666666667
+M Markande,Left-arm pace,8.0,11.0,1.0,3,72.72727272727273,8.0
+M Markande,Leg-spin,9.0,10.0,0.0,4,90.0,
+M Markande,Right-arm pace,31.0,21.0,2.0,8,147.61904761904762,15.5
+M Morkel,Left-arm orthodox,8.0,8.0,0.0,3,100.0,
+M Morkel,Left-arm pace,40.0,19.0,1.0,4,210.52631578947367,40.0
+M Morkel,Leg-spin,13.0,5.0,2.0,2,260.0,6.5
+M Morkel,Off-spin,1.0,6.0,3.0,3,16.666666666666668,0.3333333333333333
+M Morkel,Right-arm pace,64.0,52.0,4.0,17,123.07692307692308,16.0
+M Muralitharan,Left-arm pace,5.0,10.0,2.0,5,50.0,2.5
+M Muralitharan,Left-arm wrist-spin,1.0,2.0,0.0,1,50.0,
+M Muralitharan,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+M Muralitharan,Right-arm pace,14.0,17.0,3.0,7,82.3529411764706,4.666666666666667
+M Ntini,Left-arm pace,11.0,6.0,1.0,1,183.33333333333334,11.0
+M Ntini,Right-arm pace,0.0,12.0,0.0,3,0.0,
+M Prasidh Krishna,Left-arm orthodox,1.0,4.0,1.0,2,25.0,1.0
+M Prasidh Krishna,Left-arm pace,2.0,4.0,0.0,2,50.0,
+M Prasidh Krishna,Leg-spin,2.0,7.0,0.0,2,28.571428571428573,
+M Prasidh Krishna,Right-arm pace,10.0,16.0,1.0,6,62.5,10.0
+M Rawat,Left-arm orthodox,1.0,2.0,0.0,1,50.0,
+M Rawat,Left-arm pace,5.0,10.0,1.0,3,50.0,5.0
+M Rawat,Leg-spin,8.0,7.0,0.0,2,114.28571428571429,
+M Rawat,Off-spin,2.0,7.0,0.0,1,28.571428571428573,
+M Rawat,Right-arm pace,39.0,43.0,4.0,14,90.69767441860465,9.75
+M Shahrukh Khan,Left-arm orthodox,74.0,63.0,1.0,7,117.46031746031746,74.0
+M Shahrukh Khan,Left-arm pace,112.0,80.0,8.0,18,140.0,14.0
+M Shahrukh Khan,Left-arm wrist-spin,9.0,12.0,0.0,2,75.0,
+M Shahrukh Khan,Leg-spin,69.0,67.0,4.0,10,102.98507462686567,17.25
+M Shahrukh Khan,Off-spin,75.0,49.0,2.0,8,153.0612244897959,37.5
+M Shahrukh Khan,Right-arm pace,436.0,253.0,19.0,53,172.3320158102767,22.94736842105263
+M Theekshana,Left-arm orthodox,2.0,3.0,1.0,1,66.66666666666667,2.0
+M Theekshana,Left-arm pace,1.0,2.0,0.0,2,50.0,
+M Theekshana,Left-arm wrist-spin,0.0,1.0,0.0,1,0.0,
+M Theekshana,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+M Theekshana,Right-arm pace,14.0,27.0,1.0,7,51.851851851851855,14.0
+M Tiwari,Left-arm orthodox,1.0,2.0,0.0,1,50.0,
+M Tiwari,Left-arm pace,5.0,2.0,0.0,1,250.0,
+M Tiwari,Right-arm pace,15.0,8.0,1.0,3,187.5,15.0
+M Vijay,Left-arm orthodox,331.0,288.0,7.0,22,114.93055555555556,47.285714285714285
+M Vijay,Left-arm pace,409.0,333.0,14.0,20,122.82282282282283,29.214285714285715
+M Vijay,Left-arm wrist-spin,9.0,9.0,1.0,1,100.0,9.0
+M Vijay,Leg-spin,176.0,157.0,10.0,14,112.10191082802548,17.6
+M Vijay,Off-spin,311.0,260.0,17.0,26,119.61538461538461,18.294117647058822
+M Vijay,Right-arm pace,1383.0,1102.0,44.0,84,125.49909255898366,31.431818181818183
+M Vohra,Left-arm orthodox,119.0,94.0,6.0,12,126.59574468085107,19.833333333333332
+M Vohra,Left-arm pace,129.0,114.0,9.0,19,113.15789473684211,14.333333333333334
+M Vohra,Left-arm wrist-spin,3.0,8.0,0.0,1,37.5,
+M Vohra,Leg-spin,146.0,108.0,10.0,14,135.1851851851852,14.6
+M Vohra,Off-spin,118.0,101.0,4.0,13,116.83168316831683,29.5
+M Vohra,Right-arm pace,568.0,404.0,18.0,46,140.59405940594058,31.555555555555557
+M de Lange,Left-arm pace,1.0,1.0,0.0,1,100.0,
+M de Lange,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+MA Agarwal,Left-arm orthodox,214.0,173.0,10.0,15,123.69942196531792,21.4
+MA Agarwal,Left-arm pace,430.0,322.0,14.0,30,133.54037267080744,30.714285714285715
+MA Agarwal,Left-arm wrist-spin,41.0,33.0,1.0,3,124.24242424242425,41.0
+MA Agarwal,Leg-spin,306.0,215.0,21.0,17,142.32558139534885,14.571428571428571
+MA Agarwal,Off-spin,308.0,197.0,11.0,19,156.3451776649746,28.0
+MA Agarwal,Right-arm pace,1465.0,1126.0,60.0,105,130.10657193605684,24.416666666666668
+MA Khote,Left-arm pace,7.0,8.0,0.0,3,87.5,
+MA Khote,Leg-spin,1.0,2.0,0.0,1,50.0,
+MA Khote,Off-spin,6.0,2.0,1.0,1,300.0,6.0
+MA Khote,Right-arm pace,10.0,10.0,1.0,4,100.0,10.0
+MA Starc,Left-arm orthodox,5.0,10.0,0.0,3,50.0,
+MA Starc,Left-arm pace,16.0,16.0,3.0,5,100.0,5.333333333333333
+MA Starc,Leg-spin,8.0,16.0,2.0,5,50.0,4.0
+MA Starc,Off-spin,6.0,5.0,0.0,1,120.0,
+MA Starc,Right-arm pace,76.0,74.0,6.0,19,102.70270270270271,12.666666666666666
+MA Wood,Left-arm pace,1.0,1.0,0.0,1,100.0,
+MA Wood,Right-arm pace,11.0,7.0,2.0,4,157.14285714285714,5.5
+MC Henriques,Left-arm orthodox,69.0,65.0,5.0,11,106.15384615384616,13.8
+MC Henriques,Left-arm pace,152.0,89.0,0.0,13,170.7865168539326,
+MC Henriques,Left-arm wrist-spin,68.0,51.0,2.0,4,133.33333333333334,34.0
+MC Henriques,Leg-spin,140.0,133.0,5.0,12,105.26315789473684,28.0
+MC Henriques,Off-spin,138.0,114.0,5.0,15,121.05263157894737,27.6
+MC Henriques,Right-arm pace,433.0,336.0,19.0,53,128.86904761904762,22.789473684210527
+MC Juneja,Left-arm orthodox,17.0,20.0,1.0,4,85.0,17.0
+MC Juneja,Left-arm pace,18.0,11.0,1.0,2,163.63636363636363,18.0
+MC Juneja,Leg-spin,13.0,20.0,1.0,3,65.0,13.0
+MC Juneja,Off-spin,16.0,16.0,0.0,3,100.0,
+MC Juneja,Right-arm pace,61.0,61.0,4.0,13,100.0,15.25
+MD Choudhary,Left-arm orthodox,16.0,16.0,1.0,4,100.0,16.0
+MD Choudhary,Left-arm pace,25.0,24.0,1.0,6,104.16666666666667,25.0
+MD Choudhary,Left-arm wrist-spin,9.0,4.0,1.0,1,225.0,9.0
+MD Choudhary,Leg-spin,19.0,12.0,0.0,3,158.33333333333334,
+MD Choudhary,Off-spin,2.0,5.0,0.0,1,40.0,
+MD Choudhary,Right-arm pace,99.0,59.0,3.0,14,167.79661016949152,33.0
+MD Mishra,Left-arm orthodox,34.0,23.0,2.0,6,147.82608695652175,17.0
+MD Mishra,Left-arm pace,54.0,46.0,2.0,7,117.3913043478261,27.0
+MD Mishra,Leg-spin,19.0,19.0,1.0,2,100.0,19.0
+MD Mishra,Off-spin,21.0,16.0,1.0,3,131.25,21.0
+MD Mishra,Right-arm pace,109.0,104.0,9.0,20,104.8076923076923,12.11111111111111
+MD Shanaka,Left-arm orthodox,2.0,6.0,1.0,1,33.333333333333336,2.0
+MD Shanaka,Left-arm pace,11.0,9.0,1.0,3,122.22222222222223,11.0
+MD Shanaka,Leg-spin,17.0,10.0,0.0,2,170.0,
+MD Shanaka,Off-spin,25.0,14.0,0.0,2,178.57142857142858,
+MD Shanaka,Right-arm pace,34.0,33.0,4.0,12,103.03030303030303,8.5
+MDKJ Perera,Left-arm pace,5.0,8.0,0.0,2,62.5,
+MDKJ Perera,Right-arm pace,9.0,5.0,2.0,2,180.0,4.5
+MEK Hussey,Left-arm orthodox,198.0,160.0,8.0,16,123.75,24.75
+MEK Hussey,Left-arm pace,263.0,238.0,10.0,14,110.50420168067227,26.3
+MEK Hussey,Leg-spin,146.0,103.0,2.0,7,141.74757281553397,73.0
+MEK Hussey,Off-spin,288.0,278.0,8.0,20,103.59712230215827,36.0
+MEK Hussey,Right-arm pace,1082.0,833.0,21.0,59,129.8919567827131,51.523809523809526
+MF Maharoof,Left-arm orthodox,28.0,25.0,3.0,4,112.0,9.333333333333334
+MF Maharoof,Left-arm pace,33.0,21.0,1.0,4,157.14285714285714,33.0
+MF Maharoof,Leg-spin,28.0,9.0,1.0,2,311.1111111111111,28.0
+MF Maharoof,Off-spin,21.0,10.0,0.0,2,210.0,
+MF Maharoof,Right-arm pace,67.0,58.0,5.0,15,115.51724137931035,13.4
+MG Bracewell,Left-arm pace,2.0,2.0,0.0,1,100.0,
+MG Bracewell,Left-arm wrist-spin,6.0,4.0,0.0,1,150.0,
+MG Bracewell,Leg-spin,21.0,17.0,0.0,4,123.52941176470588,
+MG Bracewell,Off-spin,5.0,7.0,0.0,1,71.42857142857143,
+MG Bracewell,Right-arm pace,24.0,17.0,2.0,6,141.1764705882353,12.0
+MG Johnson,Left-arm orthodox,7.0,3.0,1.0,2,233.33333333333334,7.0
+MG Johnson,Left-arm pace,27.0,25.0,5.0,9,108.0,5.4
+MG Johnson,Off-spin,20.0,25.0,2.0,4,80.0,10.0
+MG Johnson,Right-arm pace,113.0,111.0,5.0,23,101.8018018018018,22.6
+MJ Clarke,Left-arm orthodox,11.0,15.0,0.0,5,73.33333333333333,
+MJ Clarke,Left-arm pace,1.0,2.0,0.0,1,50.0,
+MJ Clarke,Leg-spin,3.0,5.0,0.0,1,60.0,
+MJ Clarke,Off-spin,27.0,24.0,2.0,5,112.5,13.5
+MJ Clarke,Right-arm pace,56.0,48.0,4.0,10,116.66666666666667,14.0
+MJ Guptill,Left-arm orthodox,23.0,16.0,0.0,2,143.75,
+MJ Guptill,Left-arm pace,54.0,45.0,4.0,10,120.0,13.5
+MJ Guptill,Leg-spin,47.0,31.0,2.0,4,151.61290322580646,23.5
+MJ Guptill,Off-spin,1.0,6.0,2.0,2,16.666666666666668,0.5
+MJ Guptill,Right-arm pace,146.0,99.0,4.0,14,147.4747474747475,36.5
+MJ Henry,Leg-spin,0.0,2.0,1.0,1,0.0,0.0
+MJ Henry,Right-arm pace,7.0,8.0,1.0,4,87.5,7.0
+MJ Lumb,Left-arm orthodox,12.0,6.0,0.0,2,200.0,
+MJ Lumb,Left-arm pace,79.0,49.0,1.0,7,161.22448979591837,79.0
+MJ Lumb,Leg-spin,24.0,26.0,2.0,3,92.3076923076923,12.0
+MJ Lumb,Off-spin,22.0,19.0,0.0,3,115.78947368421052,
+MJ Lumb,Right-arm pace,141.0,94.0,7.0,15,150.0,20.142857142857142
+MJ McClenaghan,Left-arm pace,19.0,13.0,1.0,4,146.15384615384616,19.0
+MJ McClenaghan,Left-arm wrist-spin,7.0,4.0,1.0,1,175.0,7.0
+MJ McClenaghan,Leg-spin,25.0,12.0,3.0,5,208.33333333333334,8.333333333333334
+MJ McClenaghan,Off-spin,6.0,1.0,0.0,1,600.0,
+MJ McClenaghan,Right-arm pace,28.0,40.0,6.0,17,70.0,4.666666666666667
+MJ Owen,Left-arm pace,0.0,1.0,1.0,1,0.0,0.0
+MJ Owen,Right-arm pace,0.0,1.0,0.0,1,0.0,
+MJ Santner,Left-arm orthodox,4.0,9.0,1.0,3,44.44444444444444,4.0
+MJ Santner,Left-arm pace,29.0,22.0,2.0,6,131.8181818181818,14.5
+MJ Santner,Left-arm wrist-spin,1.0,1.0,0.0,1,100.0,
+MJ Santner,Leg-spin,4.0,8.0,2.0,2,50.0,2.0
+MJ Santner,Off-spin,2.0,2.0,0.0,1,100.0,
+MJ Santner,Right-arm pace,96.0,81.0,3.0,23,118.51851851851852,32.0
+MJ Suthar,Right-arm pace,1.0,2.0,1.0,2,50.0,1.0
+MK Lomror,Left-arm orthodox,21.0,23.0,0.0,4,91.30434782608695,
+MK Lomror,Left-arm pace,58.0,49.0,4.0,12,118.36734693877551,14.5
+MK Lomror,Left-arm wrist-spin,31.0,16.0,2.0,3,193.75,15.5
+MK Lomror,Leg-spin,102.0,69.0,7.0,10,147.82608695652175,14.571428571428571
+MK Lomror,Off-spin,100.0,65.0,3.0,8,153.84615384615384,33.333333333333336
+MK Lomror,Right-arm pace,215.0,151.0,13.0,32,142.3841059602649,16.53846153846154
+MK Pandey,Left-arm orthodox,497.0,465.0,21.0,27,106.88172043010752,23.666666666666668
+MK Pandey,Left-arm pace,469.0,365.0,14.0,33,128.4931506849315,33.5
+MK Pandey,Left-arm wrist-spin,36.0,30.0,1.0,4,120.0,36.0
+MK Pandey,Leg-spin,604.0,512.0,22.0,26,117.96875,27.454545454545453
+MK Pandey,Off-spin,435.0,378.0,9.0,25,115.07936507936508,48.333333333333336
+MK Pandey,Right-arm pace,1980.0,1547.0,68.0,117,127.98965740142211,29.11764705882353
+MK Tiwary,Left-arm orthodox,217.0,231.0,7.0,22,93.93939393939394,31.0
+MK Tiwary,Left-arm pace,194.0,139.0,5.0,16,139.568345323741,38.8
+MK Tiwary,Left-arm wrist-spin,9.0,11.0,2.0,2,81.81818181818181,4.5
+MK Tiwary,Leg-spin,190.0,159.0,1.0,13,119.49685534591195,190.0
+MK Tiwary,Off-spin,238.0,184.0,5.0,14,129.34782608695653,47.6
+MK Tiwary,Right-arm pace,847.0,725.0,37.0,82,116.82758620689656,22.89189189189189
+ML Hayden,Left-arm orthodox,50.0,40.0,3.0,6,125.0,16.666666666666668
+ML Hayden,Left-arm pace,232.0,156.0,7.0,10,148.71794871794873,33.142857142857146
+ML Hayden,Leg-spin,87.0,74.0,4.0,5,117.56756756756756,21.75
+ML Hayden,Off-spin,173.0,153.0,6.0,13,113.0718954248366,28.833333333333332
+ML Hayden,Right-arm pace,565.0,383.0,8.0,39,147.5195822454308,70.625
+MM Ali,Left-arm orthodox,48.0,39.0,4.0,5,123.07692307692308,12.0
+MM Ali,Left-arm pace,160.0,103.0,7.0,19,155.3398058252427,22.857142857142858
+MM Ali,Left-arm wrist-spin,69.0,28.0,2.0,2,246.42857142857142,34.5
+MM Ali,Leg-spin,275.0,193.0,16.0,17,142.48704663212436,17.1875
+MM Ali,Off-spin,117.0,104.0,7.0,9,112.5,16.714285714285715
+MM Ali,Right-arm pace,498.0,368.0,15.0,48,135.32608695652175,33.2
+MM Patel,Left-arm orthodox,0.0,2.0,2.0,2,0.0,0.0
+MM Patel,Left-arm pace,26.0,14.0,0.0,4,185.71428571428572,
+MM Patel,Leg-spin,0.0,4.0,1.0,1,0.0,0.0
+MM Patel,Off-spin,2.0,3.0,0.0,1,66.66666666666667,
+MM Patel,Right-arm pace,11.0,18.0,2.0,10,61.111111111111114,5.5
+MM Sharma,Left-arm orthodox,2.0,10.0,0.0,2,20.0,
+MM Sharma,Left-arm pace,28.0,29.0,5.0,10,96.55172413793103,5.6
+MM Sharma,Left-arm wrist-spin,0.0,5.0,0.0,1,0.0,
+MM Sharma,Leg-spin,10.0,11.0,1.0,3,90.9090909090909,10.0
+MM Sharma,Off-spin,22.0,18.0,2.0,4,122.22222222222223,11.0
+MM Sharma,Right-arm pace,63.0,63.0,9.0,25,100.0,7.0
+MN Samuels,Left-arm orthodox,59.0,44.0,1.0,6,134.0909090909091,59.0
+MN Samuels,Left-arm pace,8.0,9.0,0.0,2,88.88888888888889,
+MN Samuels,Leg-spin,14.0,19.0,1.0,4,73.6842105263158,14.0
+MN Samuels,Off-spin,7.0,16.0,1.0,4,43.75,7.0
+MN Samuels,Right-arm pace,73.0,84.0,8.0,18,86.9047619047619,9.125
+MN van Wyk,Left-arm orthodox,26.0,21.0,0.0,3,123.80952380952381,
+MN van Wyk,Left-arm pace,53.0,38.0,2.0,6,139.47368421052633,26.5
+MN van Wyk,Leg-spin,15.0,14.0,0.0,2,107.14285714285714,
+MN van Wyk,Off-spin,16.0,16.0,0.0,2,100.0,
+MN van Wyk,Right-arm pace,57.0,43.0,1.0,6,132.5581395348837,57.0
+MP Breetzke,Left-arm orthodox,9.0,5.0,0.0,1,180.0,
+MP Breetzke,Right-arm pace,5.0,7.0,1.0,1,71.42857142857143,5.0
+MP Stoinis,Left-arm orthodox,189.0,162.0,8.0,16,116.66666666666667,23.625
+MP Stoinis,Left-arm pace,281.0,198.0,13.0,28,141.91919191919192,21.615384615384617
+MP Stoinis,Left-arm wrist-spin,32.0,35.0,1.0,2,91.42857142857143,32.0
+MP Stoinis,Leg-spin,407.0,298.0,15.0,21,136.5771812080537,27.133333333333333
+MP Stoinis,Off-spin,163.0,106.0,6.0,10,153.77358490566039,27.166666666666668
+MP Stoinis,Right-arm pace,1170.0,721.0,34.0,70,162.27461858529819,34.411764705882355
+MP Yadav,Right-arm pace,5.0,5.0,1.0,2,100.0,5.0
+MR Marsh,Left-arm orthodox,225.0,181.0,7.0,16,124.30939226519337,32.142857142857146
+MR Marsh,Left-arm pace,361.0,217.0,12.0,24,166.35944700460828,30.083333333333332
+MR Marsh,Left-arm wrist-spin,37.0,30.0,2.0,3,123.33333333333333,18.5
+MR Marsh,Leg-spin,218.0,151.0,3.0,16,144.3708609271523,72.66666666666667
+MR Marsh,Off-spin,77.0,69.0,4.0,15,111.59420289855072,19.25
+MR Marsh,Right-arm pace,937.0,601.0,28.0,63,155.90682196339435,33.464285714285715
+MS Bhandage,Left-arm pace,0.0,2.0,1.0,1,0.0,0.0
+MS Bhandage,Leg-spin,1.0,2.0,0.0,1,50.0,
+MS Bisla,Left-arm orthodox,114.0,100.0,7.0,9,114.0,16.285714285714285
+MS Bisla,Left-arm pace,70.0,90.0,3.0,11,77.77777777777777,23.333333333333332
+MS Bisla,Left-arm wrist-spin,8.0,10.0,0.0,1,80.0,
+MS Bisla,Leg-spin,53.0,69.0,8.0,5,76.81159420289855,6.625
+MS Bisla,Off-spin,95.0,66.0,2.0,9,143.93939393939394,47.5
+MS Bisla,Right-arm pace,458.0,367.0,16.0,41,124.79564032697547,28.625
+MS Dhoni,Left-arm orthodox,578.0,516.0,14.0,26,112.01550387596899,41.285714285714285
+MS Dhoni,Left-arm pace,975.0,571.0,27.0,36,170.75306479859896,36.111111111111114
+MS Dhoni,Left-arm wrist-spin,81.0,55.0,2.0,5,147.27272727272728,40.5
+MS Dhoni,Leg-spin,652.0,606.0,20.0,33,107.59075907590758,32.6
+MS Dhoni,Off-spin,385.0,356.0,5.0,35,108.14606741573034,77.0
+MS Dhoni,Right-arm pace,2768.0,1853.0,71.0,134,149.3793847814355,38.985915492957744
+MS Gony,Left-arm orthodox,10.0,10.0,2.0,3,100.0,5.0
+MS Gony,Left-arm pace,5.0,10.0,1.0,3,50.0,5.0
+MS Gony,Leg-spin,7.0,6.0,1.0,1,116.66666666666667,7.0
+MS Gony,Off-spin,39.0,17.0,1.0,4,229.41176470588235,39.0
+MS Gony,Right-arm pace,38.0,28.0,4.0,13,135.71428571428572,9.5
+MS Wade,Left-arm orthodox,16.0,18.0,0.0,3,88.88888888888889,
+MS Wade,Left-arm pace,39.0,32.0,3.0,7,121.875,13.0
+MS Wade,Leg-spin,21.0,26.0,1.0,3,80.76923076923077,21.0
+MS Wade,Off-spin,15.0,26.0,3.0,6,57.69230769230769,5.0
+MS Wade,Right-arm pace,92.0,75.0,6.0,15,122.66666666666667,15.333333333333334
+MV Boucher,Left-arm orthodox,61.0,46.0,3.0,7,132.6086956521739,20.333333333333332
+MV Boucher,Left-arm pace,72.0,52.0,5.0,6,138.46153846153845,14.4
+MV Boucher,Leg-spin,29.0,30.0,1.0,5,96.66666666666667,29.0
+MV Boucher,Off-spin,70.0,39.0,1.0,8,179.48717948717947,70.0
+MV Boucher,Right-arm pace,162.0,142.0,4.0,28,114.08450704225352,40.5
+MW Short,Left-arm orthodox,11.0,10.0,0.0,2,110.0,
+MW Short,Left-arm pace,21.0,21.0,1.0,5,100.0,21.0
+MW Short,Left-arm wrist-spin,4.0,6.0,0.0,1,66.66666666666667,
+MW Short,Leg-spin,4.0,10.0,3.0,3,40.0,1.3333333333333333
+MW Short,Off-spin,22.0,13.0,1.0,2,169.23076923076923,22.0
+MW Short,Right-arm pace,115.0,83.0,4.0,17,138.55421686746988,28.75
+Mandeep Singh,Left-arm orthodox,166.0,156.0,11.0,15,106.41025641025641,15.090909090909092
+Mandeep Singh,Left-arm pace,226.0,155.0,10.0,21,145.80645161290323,22.6
+Mandeep Singh,Left-arm wrist-spin,10.0,9.0,0.0,2,111.11111111111111,
+Mandeep Singh,Leg-spin,173.0,152.0,9.0,15,113.8157894736842,19.22222222222222
+Mandeep Singh,Off-spin,184.0,168.0,6.0,18,109.52380952380952,30.666666666666668
+Mandeep Singh,Right-arm pace,947.0,748.0,44.0,76,126.60427807486631,21.522727272727273
+Mashrafe Mortaza,Off-spin,2.0,2.0,0.0,1,100.0,
+Mayank Dagar,Right-arm pace,0.0,1.0,0.0,1,0.0,
+Misbah-ul-Haq,Left-arm orthodox,1.0,1.0,0.0,1,100.0,
+Misbah-ul-Haq,Left-arm pace,22.0,13.0,0.0,3,169.23076923076923,
+Misbah-ul-Haq,Leg-spin,0.0,5.0,3.0,3,0.0,0.0
+Misbah-ul-Haq,Off-spin,20.0,8.0,0.0,2,250.0,
+Misbah-ul-Haq,Right-arm pace,74.0,54.0,4.0,11,137.03703703703704,18.5
+Mohammad Ashraful,Left-arm pace,0.0,6.0,1.0,2,0.0,0.0
+Mohammad Ashraful,Right-arm pace,2.0,4.0,0.0,1,50.0,
+Mohammad Asif,Left-arm orthodox,0.0,1.0,1.0,1,0.0,0.0
+Mohammad Asif,Leg-spin,1.0,1.0,0.0,1,100.0,
+Mohammad Asif,Right-arm pace,2.0,4.0,1.0,2,50.0,2.0
+Mohammad Hafeez,Left-arm orthodox,1.0,7.0,2.0,2,14.285714285714286,0.5
+Mohammad Hafeez,Left-arm pace,15.0,16.0,1.0,3,93.75,15.0
+Mohammad Hafeez,Off-spin,11.0,11.0,0.0,2,100.0,
+Mohammad Hafeez,Right-arm pace,37.0,49.0,4.0,11,75.51020408163265,9.25
+Mohammad Nabi,Left-arm orthodox,11.0,11.0,0.0,3,100.0,
+Mohammad Nabi,Left-arm pace,14.0,13.0,1.0,5,107.6923076923077,14.0
+Mohammad Nabi,Leg-spin,27.0,20.0,3.0,6,135.0,9.0
+Mohammad Nabi,Off-spin,23.0,10.0,0.0,2,230.0,
+Mohammad Nabi,Right-arm pace,146.0,98.0,12.0,22,148.9795918367347,12.166666666666666
+Mohammed Shami,Left-arm orthodox,4.0,8.0,2.0,4,50.0,2.0
+Mohammed Shami,Left-arm pace,23.0,21.0,2.0,8,109.52380952380952,11.5
+Mohammed Shami,Left-arm wrist-spin,5.0,3.0,0.0,1,166.66666666666666,
+Mohammed Shami,Leg-spin,2.0,5.0,1.0,3,40.0,2.0
+Mohammed Shami,Off-spin,8.0,10.0,4.0,3,80.0,2.0
+Mohammed Shami,Right-arm pace,73.0,64.0,10.0,26,114.0625,7.3
+Mohammed Siraj,Left-arm orthodox,5.0,13.0,1.0,2,38.46153846153846,5.0
+Mohammed Siraj,Left-arm pace,31.0,26.0,1.0,6,119.23076923076923,31.0
+Mohammed Siraj,Left-arm wrist-spin,0.0,2.0,0.0,1,0.0,
+Mohammed Siraj,Leg-spin,14.0,9.0,0.0,4,155.55555555555554,
+Mohammed Siraj,Off-spin,0.0,3.0,1.0,1,0.0,0.0
+Mohammed Siraj,Right-arm pace,67.0,86.0,8.0,22,77.90697674418605,8.375
+Mohit Rathee,Right-arm pace,1.0,2.0,0.0,1,50.0,
+Mohsin Khan,Left-arm orthodox,1.0,3.0,1.0,1,33.333333333333336,1.0
+Mohsin Khan,Left-arm pace,16.0,9.0,0.0,3,177.77777777777777,
+Mohsin Khan,Leg-spin,7.0,3.0,0.0,2,233.33333333333334,
+Mohsin Khan,Right-arm pace,1.0,13.0,3.0,5,7.6923076923076925,0.3333333333333333
+Mujeeb Ur Rahman,Left-arm pace,1.0,2.0,1.0,2,50.0,1.0
+Mujeeb Ur Rahman,Leg-spin,9.0,5.0,0.0,2,180.0,
+Mujeeb Ur Rahman,Right-arm pace,2.0,8.0,2.0,5,25.0,1.0
+Mukesh Choudhary,Left-arm pace,0.0,1.0,0.0,1,0.0,
+Mukesh Choudhary,Leg-spin,4.0,4.0,0.0,2,100.0,
+Mukesh Choudhary,Right-arm pace,4.0,3.0,0.0,1,133.33333333333334,
+Mukesh Kumar,Left-arm pace,3.0,5.0,0.0,3,60.0,
+Mukesh Kumar,Right-arm pace,7.0,13.0,1.0,5,53.84615384615385,7.0
+Musheer Khan,Leg-spin,0.0,3.0,1.0,1,0.0,0.0
+Mustafizur Rahman,Left-arm pace,7.0,6.0,0.0,1,116.66666666666667,
+Mustafizur Rahman,Leg-spin,1.0,1.0,0.0,1,100.0,
+Mustafizur Rahman,Off-spin,0.0,3.0,0.0,1,0.0,
+Mustafizur Rahman,Right-arm pace,5.0,14.0,2.0,7,35.714285714285715,2.5
+N Burger,Right-arm pace,14.0,9.0,1.0,5,155.55555555555554,14.0
+N Jagadeesan,Left-arm orthodox,24.0,13.0,0.0,2,184.6153846153846,
+N Jagadeesan,Left-arm pace,40.0,38.0,2.0,9,105.26315789473684,20.0
+N Jagadeesan,Leg-spin,36.0,30.0,1.0,4,120.0,36.0
+N Jagadeesan,Off-spin,9.0,9.0,0.0,2,100.0,
+N Jagadeesan,Right-arm pace,53.0,57.0,6.0,13,92.98245614035088,8.833333333333334
+N Pooran,Left-arm orthodox,214.0,99.0,3.0,10,216.16161616161617,71.33333333333333
+N Pooran,Left-arm pace,409.0,232.0,10.0,24,176.29310344827587,40.9
+N Pooran,Left-arm wrist-spin,53.0,50.0,4.0,2,106.0,13.25
+N Pooran,Leg-spin,476.0,280.0,10.0,21,170.0,47.6
+N Pooran,Off-spin,266.0,176.0,6.0,15,151.13636363636363,44.333333333333336
+N Pooran,Right-arm pace,1109.0,706.0,47.0,68,157.08215297450425,23.595744680851062
+N Rana,Left-arm orthodox,306.0,194.0,6.0,14,157.7319587628866,51.0
+N Rana,Left-arm pace,445.0,319.0,11.0,26,139.49843260188086,40.45454545454545
+N Rana,Left-arm wrist-spin,81.0,44.0,1.0,3,184.0909090909091,81.0
+N Rana,Leg-spin,465.0,393.0,25.0,23,118.3206106870229,18.6
+N Rana,Off-spin,418.0,263.0,14.0,22,158.93536121673003,29.857142857142858
+N Rana,Right-arm pace,1363.0,1022.0,54.0,87,133.36594911937377,25.24074074074074
+N Saini,Left-arm orthodox,45.0,34.0,1.0,5,132.35294117647058,45.0
+N Saini,Left-arm pace,30.0,29.0,1.0,2,103.44827586206897,30.0
+N Saini,Off-spin,3.0,5.0,0.0,3,60.0,
+N Saini,Right-arm pace,62.0,73.0,8.0,17,84.93150684931507,7.75
+N Sindhu,Left-arm orthodox,2.0,3.0,0.0,1,66.66666666666667,
+N Sindhu,Left-arm pace,3.0,3.0,0.0,1,100.0,
+N Sindhu,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+N Sindhu,Right-arm pace,58.0,43.0,4.0,11,134.88372093023256,14.5
+N Wadhera,Left-arm orthodox,65.0,49.0,2.0,7,132.6530612244898,32.5
+N Wadhera,Left-arm pace,64.0,45.0,6.0,11,142.22222222222223,10.666666666666666
+N Wadhera,Left-arm wrist-spin,47.0,27.0,0.0,3,174.07407407407408,
+N Wadhera,Leg-spin,223.0,144.0,5.0,12,154.86111111111111,44.6
+N Wadhera,Off-spin,72.0,60.0,3.0,8,120.0,24.0
+N Wadhera,Right-arm pace,313.0,235.0,16.0,38,133.19148936170214,19.5625
+ND Doshi,Left-arm pace,0.0,6.0,1.0,2,0.0,0.0
+ND Doshi,Off-spin,0.0,3.0,0.0,1,0.0,
+ND Doshi,Right-arm pace,0.0,4.0,0.0,1,0.0,
+NJ Maddinson,Left-arm pace,5.0,3.0,0.0,1,166.66666666666666,
+NJ Maddinson,Off-spin,7.0,3.0,0.0,2,233.33333333333334,
+NJ Maddinson,Right-arm pace,8.0,15.0,3.0,3,53.333333333333336,2.6666666666666665
+NJ Rimmington,Left-arm pace,1.0,1.0,0.0,1,100.0,
+NK Patel,Left-arm orthodox,2.0,2.0,0.0,1,100.0,
+NK Patel,Left-arm pace,11.0,14.0,0.0,2,78.57142857142857,
+NK Patel,Leg-spin,6.0,7.0,1.0,1,85.71428571428571,6.0
+NK Patel,Off-spin,6.0,3.0,0.0,1,200.0,
+NK Patel,Right-arm pace,96.0,93.0,3.0,18,103.2258064516129,32.0
+NL McCullum,Left-arm orthodox,7.0,5.0,0.0,1,140.0,
+NL McCullum,Left-arm pace,3.0,5.0,1.0,1,60.0,3.0
+NL McCullum,Off-spin,4.0,4.0,0.0,2,100.0,
+NL McCullum,Right-arm pace,12.0,8.0,0.0,3,150.0,
+NLTC Perera,Left-arm orthodox,13.0,13.0,0.0,4,100.0,
+NLTC Perera,Left-arm pace,47.0,42.0,5.0,8,111.9047619047619,9.4
+NLTC Perera,Left-arm wrist-spin,6.0,2.0,0.0,1,300.0,
+NLTC Perera,Leg-spin,50.0,30.0,1.0,6,166.66666666666666,50.0
+NLTC Perera,Off-spin,64.0,56.0,1.0,8,114.28571428571429,64.0
+NLTC Perera,Right-arm pace,244.0,166.0,15.0,35,146.9879518072289,16.266666666666666
+NM Coulter-Nile,Left-arm orthodox,1.0,7.0,1.0,2,14.285714285714286,1.0
+NM Coulter-Nile,Left-arm pace,23.0,12.0,1.0,5,191.66666666666666,23.0
+NM Coulter-Nile,Left-arm wrist-spin,4.0,3.0,0.0,1,133.33333333333334,
+NM Coulter-Nile,Leg-spin,3.0,8.0,0.0,2,37.5,
+NM Coulter-Nile,Off-spin,1.0,2.0,1.0,2,50.0,1.0
+NM Coulter-Nile,Right-arm pace,50.0,40.0,7.0,17,125.0,7.142857142857143
+NS Naik,Left-arm pace,12.0,18.0,2.0,3,66.66666666666667,6.0
+NS Naik,Leg-spin,1.0,9.0,1.0,1,11.11111111111111,1.0
+NS Naik,Off-spin,0.0,1.0,0.0,1,0.0,
+NS Naik,Right-arm pace,18.0,22.0,1.0,5,81.81818181818181,18.0
+NT Ellis,Left-arm wrist-spin,0.0,2.0,1.0,1,0.0,0.0
+NT Ellis,Leg-spin,1.0,3.0,1.0,2,33.333333333333336,1.0
+NT Ellis,Right-arm pace,18.0,20.0,2.0,5,90.0,9.0
+NV Ojha,Left-arm orthodox,187.0,136.0,12.0,18,137.5,15.583333333333334
+NV Ojha,Left-arm pace,206.0,188.0,13.0,19,109.57446808510639,15.846153846153847
+NV Ojha,Left-arm wrist-spin,13.0,16.0,0.0,3,81.25,
+NV Ojha,Leg-spin,146.0,111.0,11.0,12,131.53153153153153,13.272727272727273
+NV Ojha,Off-spin,223.0,169.0,6.0,15,131.9526627218935,37.166666666666664
+NV Ojha,Right-arm pace,779.0,693.0,30.0,76,112.4098124098124,25.966666666666665
+Naman Dhir,Left-arm orthodox,51.0,37.0,2.0,10,137.83783783783784,25.5
+Naman Dhir,Left-arm pace,94.0,66.0,6.0,10,142.42424242424244,15.666666666666666
+Naman Dhir,Left-arm wrist-spin,16.0,14.0,1.0,2,114.28571428571429,16.0
+Naman Dhir,Leg-spin,59.0,43.0,2.0,8,137.2093023255814,29.5
+Naman Dhir,Off-spin,21.0,11.0,1.0,4,190.9090909090909,21.0
+Naman Dhir,Right-arm pace,469.0,262.0,14.0,43,179.00763358778627,33.5
+Navdeep Saini,Left-arm orthodox,4.0,5.0,0.0,1,80.0,
+Navdeep Saini,Left-arm pace,8.0,7.0,1.0,2,114.28571428571429,8.0
+Navdeep Saini,Leg-spin,5.0,7.0,3.0,3,71.42857142857143,1.6666666666666667
+Navdeep Saini,Off-spin,1.0,2.0,0.0,1,50.0,
+Navdeep Saini,Right-arm pace,15.0,16.0,0.0,5,93.75,
+Naveen-ul-Haq,Left-arm orthodox,1.0,2.0,0.0,1,50.0,
+Naveen-ul-Haq,Leg-spin,1.0,1.0,0.0,1,100.0,
+Naveen-ul-Haq,Right-arm pace,16.0,22.0,1.0,8,72.72727272727273,16.0
+Nithish Kumar Reddy,Left-arm orthodox,126.0,81.0,4.0,10,155.55555555555554,31.5
+Nithish Kumar Reddy,Left-arm pace,100.0,76.0,6.0,14,131.57894736842104,16.666666666666668
+Nithish Kumar Reddy,Left-arm wrist-spin,23.0,15.0,1.0,2,153.33333333333334,23.0
+Nithish Kumar Reddy,Leg-spin,155.0,91.0,2.0,9,170.32967032967034,77.5
+Nithish Kumar Reddy,Off-spin,46.0,23.0,1.0,7,200.0,46.0
+Nithish Kumar Reddy,Right-arm pace,337.0,255.0,13.0,37,132.15686274509804,25.923076923076923
+Noor Ahmad,Left-arm orthodox,2.0,6.0,0.0,2,33.333333333333336,
+Noor Ahmad,Left-arm wrist-spin,0.0,4.0,1.0,2,0.0,0.0
+Noor Ahmad,Leg-spin,3.0,13.0,1.0,5,23.076923076923077,3.0
+Noor Ahmad,Off-spin,1.0,2.0,0.0,1,50.0,
+Noor Ahmad,Right-arm pace,25.0,33.0,9.0,13,75.75757575757575,2.7777777777777777
+OA Shah,Left-arm orthodox,97.0,81.0,1.0,13,119.75308641975309,97.0
+OA Shah,Left-arm pace,62.0,42.0,3.0,7,147.61904761904762,20.666666666666668
+OA Shah,Leg-spin,5.0,10.0,1.0,2,50.0,5.0
+OA Shah,Off-spin,109.0,81.0,1.0,10,134.5679012345679,109.0
+OA Shah,Right-arm pace,233.0,175.0,6.0,24,133.14285714285714,38.833333333333336
+OC McCoy,Left-arm orthodox,7.0,2.0,0.0,1,350.0,
+OC McCoy,Left-arm pace,1.0,3.0,0.0,1,33.333333333333336,
+OF Smith,Left-arm pace,3.0,4.0,0.0,1,75.0,
+OF Smith,Leg-spin,1.0,1.0,0.0,1,100.0,
+OF Smith,Off-spin,1.0,4.0,0.0,1,25.0,
+OF Smith,Right-arm pace,46.0,35.0,3.0,11,131.42857142857142,15.333333333333334
+P Awana,Left-arm pace,0.0,6.0,1.0,3,0.0,0.0
+P Awana,Right-arm pace,5.0,8.0,1.0,5,62.5,5.0
+P Chopra,Right-arm pace,8.0,6.0,1.0,2,133.33333333333334,8.0
+P Dogra,Left-arm orthodox,9.0,10.0,1.0,4,90.0,9.0
+P Dogra,Left-arm pace,23.0,23.0,1.0,5,100.0,23.0
+P Dogra,Leg-spin,36.0,39.0,1.0,3,92.3076923076923,36.0
+P Dogra,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+P Dogra,Right-arm pace,59.0,65.0,4.0,17,90.76923076923077,14.75
+P Dubey,Left-arm orthodox,3.0,6.0,0.0,2,50.0,
+P Dubey,Left-arm pace,8.0,6.0,0.0,2,133.33333333333334,
+P Dubey,Leg-spin,7.0,10.0,0.0,1,70.0,
+P Dubey,Off-spin,1.0,4.0,0.0,1,25.0,
+P Dubey,Right-arm pace,4.0,7.0,1.0,3,57.142857142857146,4.0
+P Kumar,Left-arm orthodox,2.0,4.0,1.0,3,50.0,2.0
+P Kumar,Left-arm pace,53.0,45.0,4.0,13,117.77777777777777,13.25
+P Kumar,Left-arm wrist-spin,7.0,6.0,0.0,1,116.66666666666667,
+P Kumar,Leg-spin,28.0,26.0,3.0,4,107.6923076923077,9.333333333333334
+P Kumar,Off-spin,12.0,12.0,2.0,5,100.0,6.0
+P Kumar,Right-arm pace,238.0,221.0,24.0,51,107.6923076923077,9.916666666666666
+P Negi,Left-arm orthodox,36.0,23.0,1.0,7,156.52173913043478,36.0
+P Negi,Left-arm pace,51.0,41.0,2.0,7,124.39024390243902,25.5
+P Negi,Left-arm wrist-spin,8.0,8.0,2.0,1,100.0,4.0
+P Negi,Leg-spin,28.0,12.0,2.0,5,233.33333333333334,14.0
+P Negi,Off-spin,19.0,26.0,2.0,6,73.07692307692308,9.5
+P Negi,Right-arm pace,223.0,179.0,13.0,37,124.58100558659218,17.153846153846153
+P Nissanka,Left-arm orthodox,52.0,39.0,3.0,4,133.33333333333334,17.333333333333332
+P Nissanka,Left-arm pace,62.0,36.0,3.0,6,172.22222222222223,20.666666666666668
+P Nissanka,Leg-spin,16.0,17.0,0.0,4,94.11764705882354,
+P Nissanka,Off-spin,6.0,5.0,0.0,1,120.0,
+P Nissanka,Right-arm pace,142.0,78.0,4.0,19,182.05128205128204,35.5
+P Parameswaran,Right-arm pace,1.0,2.0,0.0,2,50.0,
+P Ray Barman,Leg-spin,5.0,7.0,0.0,1,71.42857142857143,
+P Ray Barman,Off-spin,1.0,3.0,0.0,1,33.333333333333336,
+P Ray Barman,Right-arm pace,13.0,14.0,1.0,3,92.85714285714286,13.0
+P Sahu,Left-arm pace,5.0,4.0,0.0,1,125.0,
+P Sahu,Right-arm pace,14.0,9.0,0.0,3,155.55555555555554,
+P Simran Singh,Left-arm orthodox,119.0,103.0,7.0,11,115.53398058252426,17.0
+P Simran Singh,Left-arm pace,333.0,235.0,9.0,21,141.70212765957447,37.0
+P Simran Singh,Left-arm wrist-spin,81.0,48.0,6.0,3,168.75,13.5
+P Simran Singh,Leg-spin,223.0,136.0,7.0,14,163.97058823529412,31.857142857142858
+P Simran Singh,Off-spin,103.0,62.0,2.0,10,166.1290322580645,51.5
+P Simran Singh,Right-arm pace,1006.0,605.0,31.0,53,166.28099173553719,32.45161290322581
+PA Patel,Left-arm orthodox,262.0,189.0,7.0,15,138.62433862433863,37.42857142857143
+PA Patel,Left-arm pace,550.0,395.0,20.0,26,139.2405063291139,27.5
+PA Patel,Left-arm wrist-spin,14.0,13.0,2.0,2,107.6923076923077,7.0
+PA Patel,Leg-spin,210.0,190.0,15.0,22,110.52631578947368,14.0
+PA Patel,Off-spin,347.0,372.0,18.0,27,93.27956989247312,19.27777777777778
+PA Patel,Right-arm pace,1465.0,1199.0,59.0,88,122.18515429524604,24.83050847457627
+PA Reddy,Left-arm orthodox,11.0,9.0,1.0,2,122.22222222222223,11.0
+PA Reddy,Left-arm pace,19.0,30.0,2.0,5,63.333333333333336,9.5
+PA Reddy,Leg-spin,14.0,13.0,1.0,2,107.6923076923077,14.0
+PA Reddy,Off-spin,29.0,32.0,2.0,5,90.625,14.5
+PA Reddy,Right-arm pace,91.0,76.0,4.0,15,119.73684210526316,22.75
+PBB Rajapaksa,Left-arm orthodox,15.0,11.0,1.0,2,136.36363636363637,15.0
+PBB Rajapaksa,Left-arm pace,18.0,13.0,0.0,3,138.46153846153845,
+PBB Rajapaksa,Leg-spin,47.0,42.0,2.0,5,111.9047619047619,23.5
+PBB Rajapaksa,Off-spin,34.0,23.0,0.0,4,147.82608695652175,
+PBB Rajapaksa,Right-arm pace,163.0,102.0,9.0,20,159.80392156862746,18.11111111111111
+PC Valthaty,Left-arm orthodox,11.0,10.0,0.0,4,110.0,
+PC Valthaty,Left-arm pace,77.0,60.0,4.0,7,128.33333333333334,19.25
+PC Valthaty,Leg-spin,34.0,36.0,5.0,4,94.44444444444444,6.8
+PC Valthaty,Off-spin,99.0,65.0,3.0,10,152.30769230769232,33.0
+PC Valthaty,Right-arm pace,284.0,247.0,10.0,33,114.97975708502024,28.4
+PD Collingwood,Left-arm orthodox,41.0,42.0,0.0,5,97.61904761904762,
+PD Collingwood,Left-arm pace,0.0,3.0,0.0,1,0.0,
+PD Collingwood,Leg-spin,43.0,30.0,1.0,4,143.33333333333334,43.0
+PD Collingwood,Off-spin,40.0,31.0,1.0,6,129.03225806451613,40.0
+PD Collingwood,Right-arm pace,79.0,50.0,2.0,12,158.0,39.5
+PD Salt,Left-arm orthodox,154.0,79.0,4.0,12,194.9367088607595,38.5
+PD Salt,Left-arm pace,309.0,196.0,6.0,14,157.6530612244898,51.5
+PD Salt,Left-arm wrist-spin,44.0,25.0,3.0,3,176.0,14.666666666666666
+PD Salt,Leg-spin,132.0,81.0,5.0,7,162.96296296296296,26.4
+PD Salt,Off-spin,43.0,20.0,0.0,6,215.0,
+PD Salt,Right-arm pace,576.0,320.0,19.0,44,180.0,30.31578947368421
+PHKD Mendis,Left-arm orthodox,7.0,7.0,0.0,2,100.0,
+PHKD Mendis,Left-arm pace,4.0,3.0,0.0,1,133.33333333333334,
+PHKD Mendis,Left-arm wrist-spin,14.0,9.0,0.0,1,155.55555555555554,
+PHKD Mendis,Leg-spin,19.0,12.0,0.0,2,158.33333333333334,
+PHKD Mendis,Off-spin,4.0,4.0,1.0,1,100.0,4.0
+PHKD Mendis,Right-arm pace,44.0,34.0,3.0,9,129.41176470588235,14.666666666666666
+PJ Cummins,Left-arm orthodox,32.0,25.0,1.0,6,128.0,32.0
+PJ Cummins,Left-arm pace,156.0,70.0,4.0,14,222.85714285714286,39.0
+PJ Cummins,Left-arm wrist-spin,1.0,6.0,2.0,1,16.666666666666668,0.5
+PJ Cummins,Leg-spin,65.0,55.0,4.0,8,118.18181818181819,16.25
+PJ Cummins,Off-spin,30.0,39.0,2.0,4,76.92307692307692,15.0
+PJ Cummins,Right-arm pace,358.0,226.0,19.0,39,158.4070796460177,18.842105263157894
+PJ Sangwan,Left-arm orthodox,2.0,9.0,1.0,2,22.22222222222222,2.0
+PJ Sangwan,Left-arm pace,12.0,13.0,3.0,7,92.3076923076923,4.0
+PJ Sangwan,Leg-spin,0.0,3.0,0.0,1,0.0,
+PJ Sangwan,Off-spin,1.0,1.0,0.0,1,100.0,
+PJ Sangwan,Right-arm pace,11.0,18.0,3.0,8,61.111111111111114,3.6666666666666665
+PK Garg,Left-arm orthodox,42.0,33.0,1.0,6,127.27272727272727,42.0
+PK Garg,Left-arm pace,64.0,40.0,4.0,7,160.0,16.0
+PK Garg,Leg-spin,57.0,60.0,4.0,7,95.0,14.25
+PK Garg,Off-spin,14.0,14.0,0.0,2,100.0,
+PK Garg,Right-arm pace,96.0,94.0,9.0,23,102.12765957446808,10.666666666666666
+PM Sarvesh Kumar,Leg-spin,1.0,2.0,0.0,1,50.0,
+PN Mankad,Left-arm orthodox,6.0,4.0,0.0,1,150.0,
+PN Mankad,Left-arm pace,33.0,23.0,1.0,3,143.47826086956522,33.0
+PN Mankad,Leg-spin,26.0,13.0,0.0,2,200.0,
+PN Mankad,Off-spin,7.0,7.0,0.0,1,100.0,
+PN Mankad,Right-arm pace,25.0,26.0,2.0,5,96.15384615384616,12.5
+PP Chawla,Left-arm orthodox,13.0,17.0,1.0,6,76.47058823529412,13.0
+PP Chawla,Left-arm pace,92.0,65.0,6.0,17,141.53846153846155,15.333333333333334
+PP Chawla,Leg-spin,69.0,68.0,4.0,9,101.47058823529412,17.25
+PP Chawla,Off-spin,59.0,81.0,7.0,13,72.8395061728395,8.428571428571429
+PP Chawla,Right-arm pace,391.0,332.0,35.0,65,117.7710843373494,11.17142857142857
+PP Hinge,Leg-spin,3.0,4.0,1.0,1,75.0,3.0
+PP Hinge,Right-arm pace,0.0,5.0,0.0,2,0.0,
+PP Ojha,Left-arm pace,4.0,9.0,1.0,4,44.44444444444444,4.0
+PP Ojha,Leg-spin,2.0,5.0,2.0,3,40.0,1.0
+PP Ojha,Off-spin,1.0,6.0,2.0,2,16.666666666666668,0.5
+PP Ojha,Right-arm pace,9.0,25.0,4.0,10,36.0,2.25
+PP Shaw,Left-arm orthodox,122.0,89.0,6.0,9,137.07865168539325,20.333333333333332
+PP Shaw,Left-arm pace,356.0,228.0,12.0,21,156.140350877193,29.666666666666668
+PP Shaw,Left-arm wrist-spin,25.0,11.0,0.0,1,227.27272727272728,
+PP Shaw,Leg-spin,237.0,154.0,14.0,11,153.8961038961039,16.928571428571427
+PP Shaw,Off-spin,239.0,163.0,6.0,13,146.62576687116564,39.833333333333336
+PP Shaw,Right-arm pace,913.0,638.0,38.0,59,143.10344827586206,24.026315789473685
+PR Shah,Left-arm orthodox,19.0,16.0,0.0,3,118.75,
+PR Shah,Left-arm pace,16.0,22.0,2.0,6,72.72727272727273,8.0
+PR Shah,Leg-spin,1.0,2.0,0.0,1,50.0,
+PR Shah,Off-spin,4.0,5.0,2.0,2,80.0,2.0
+PR Shah,Right-arm pace,52.0,46.0,4.0,11,113.04347826086956,13.0
+PR Veer,Left-arm orthodox,24.0,10.0,0.0,1,240.0,
+PR Veer,Left-arm pace,5.0,4.0,0.0,2,125.0,
+PR Veer,Leg-spin,10.0,12.0,0.0,1,83.33333333333333,
+PR Veer,Right-arm pace,51.0,41.0,2.0,12,124.39024390243902,25.5
+PSP Handscomb,Off-spin,3.0,4.0,1.0,1,75.0,3.0
+PSP Handscomb,Right-arm pace,3.0,8.0,0.0,2,37.5,
+PV Tambe,Left-arm pace,4.0,12.0,1.0,3,33.333333333333336,4.0
+PV Tambe,Off-spin,1.0,7.0,0.0,2,14.285714285714286,
+PV Tambe,Right-arm pace,13.0,20.0,0.0,7,65.0,
+PVD Chameera,Left-arm orthodox,1.0,1.0,0.0,1,100.0,
+PVD Chameera,Left-arm pace,15.0,13.0,1.0,3,115.38461538461539,15.0
+PVD Chameera,Leg-spin,8.0,13.0,1.0,5,61.53846153846154,8.0
+PVD Chameera,Right-arm pace,29.0,18.0,1.0,9,161.11111111111111,29.0
+PVSN Raju,Right-arm pace,1.0,1.0,0.0,1,100.0,
+PWA Mulder,Left-arm orthodox,0.0,2.0,0.0,1,0.0,
+PWA Mulder,Left-arm pace,1.0,2.0,1.0,1,50.0,1.0
+PWA Mulder,Left-arm wrist-spin,1.0,2.0,0.0,1,50.0,
+PWA Mulder,Leg-spin,2.0,2.0,0.0,1,100.0,
+PWA Mulder,Right-arm pace,5.0,3.0,0.0,1,166.66666666666666,
+PWH de Silva,Left-arm orthodox,6.0,4.0,2.0,2,150.0,3.0
+PWH de Silva,Left-arm pace,8.0,10.0,3.0,3,80.0,2.6666666666666665
+PWH de Silva,Left-arm wrist-spin,4.0,4.0,0.0,1,100.0,
+PWH de Silva,Leg-spin,15.0,15.0,4.0,3,100.0,3.75
+PWH de Silva,Off-spin,9.0,10.0,1.0,4,90.0,9.0
+PWH de Silva,Right-arm pace,39.0,45.0,5.0,16,86.66666666666667,7.8
+Pankaj Singh,Left-arm pace,3.0,8.0,1.0,3,37.5,3.0
+Pankaj Singh,Off-spin,3.0,2.0,0.0,1,150.0,
+Pankaj Singh,Right-arm pace,1.0,2.0,1.0,1,50.0,1.0
+Parvez Rasool,Left-arm pace,6.0,5.0,0.0,3,120.0,
+Parvez Rasool,Off-spin,1.0,3.0,0.0,1,33.333333333333336,
+Parvez Rasool,Right-arm pace,10.0,12.0,2.0,5,83.33333333333333,5.0
+Prince Yadav,Left-arm pace,2.0,4.0,0.0,1,50.0,
+Prince Yadav,Leg-spin,1.0,1.0,0.0,1,100.0,
+Prince Yadav,Right-arm pace,2.0,6.0,0.0,3,33.333333333333336,
+Priyansh Arya,Left-arm orthodox,81.0,38.0,5.0,7,213.1578947368421,16.2
+Priyansh Arya,Left-arm pace,240.0,116.0,6.0,15,206.89655172413794,40.0
+Priyansh Arya,Left-arm wrist-spin,27.0,13.0,1.0,2,207.69230769230768,27.0
+Priyansh Arya,Leg-spin,18.0,12.0,2.0,3,150.0,9.0
+Priyansh Arya,Off-spin,73.0,31.0,1.0,6,235.48387096774192,73.0
+Priyansh Arya,Right-arm pace,470.0,261.0,16.0,28,180.07662835249042,29.375
+Q de Kock,Left-arm orthodox,180.0,122.0,3.0,13,147.54098360655738,60.0
+Q de Kock,Left-arm pace,508.0,398.0,17.0,28,127.63819095477388,29.88235294117647
+Q de Kock,Left-arm wrist-spin,36.0,29.0,4.0,4,124.13793103448276,9.0
+Q de Kock,Leg-spin,442.0,342.0,17.0,21,129.23976608187135,26.0
+Q de Kock,Off-spin,432.0,401.0,12.0,28,107.73067331670823,36.0
+Q de Kock,Right-arm pace,1846.0,1261.0,55.0,75,146.39175257731958,33.56363636363636
+R Ashwin,Left-arm orthodox,57.0,59.0,4.0,12,96.61016949152543,14.25
+R Ashwin,Left-arm pace,115.0,97.0,12.0,24,118.55670103092784,9.583333333333334
+R Ashwin,Left-arm wrist-spin,27.0,23.0,1.0,2,117.3913043478261,27.0
+R Ashwin,Leg-spin,104.0,102.0,7.0,14,101.96078431372548,14.857142857142858
+R Ashwin,Off-spin,74.0,78.0,7.0,10,94.87179487179488,10.571428571428571
+R Ashwin,Right-arm pace,456.0,346.0,30.0,67,131.79190751445086,15.2
+R Bhatia,Left-arm orthodox,37.0,42.0,5.0,8,88.0952380952381,7.4
+R Bhatia,Left-arm pace,57.0,50.0,4.0,8,114.0,14.25
+R Bhatia,Leg-spin,17.0,14.0,1.0,4,121.42857142857143,17.0
+R Bhatia,Off-spin,16.0,32.0,2.0,5,50.0,8.0
+R Bhatia,Right-arm pace,215.0,146.0,17.0,33,147.26027397260273,12.647058823529411
+R Bishnoi,Left-arm orthodox,1.0,2.0,1.0,1,50.0,1.0
+R Bishnoi,Left-arm pace,6.0,6.0,1.0,2,100.0,6.0
+R Bishnoi,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+R Bishnoi,Right-arm pace,12.0,8.0,0.0,1,150.0,
+R Dhawan,Left-arm orthodox,30.0,39.0,2.0,7,76.92307692307692,15.0
+R Dhawan,Left-arm pace,31.0,20.0,0.0,7,155.0,
+R Dhawan,Left-arm wrist-spin,2.0,5.0,0.0,1,40.0,
+R Dhawan,Leg-spin,13.0,20.0,2.0,4,65.0,6.5
+R Dhawan,Off-spin,15.0,14.0,0.0,3,107.14285714285714,
+R Dhawan,Right-arm pace,119.0,89.0,6.0,22,133.7078651685393,19.833333333333332
+R Dravid,Left-arm orthodox,391.0,322.0,12.0,17,121.42857142857143,32.583333333333336
+R Dravid,Left-arm pace,272.0,224.0,8.0,16,121.42857142857143,34.0
+R Dravid,Leg-spin,142.0,131.0,4.0,8,108.3969465648855,35.5
+R Dravid,Off-spin,229.0,205.0,11.0,18,111.70731707317073,20.818181818181817
+R Dravid,Right-arm pace,1134.0,996.0,40.0,73,113.855421686747,28.35
+R Dravid,Unknown,6.0,4.0,0.0,1,150.0,
+R McLaren,Left-arm orthodox,10.0,14.0,0.0,3,71.42857142857143,
+R McLaren,Left-arm pace,31.0,32.0,2.0,6,96.875,15.5
+R McLaren,Leg-spin,26.0,23.0,1.0,3,113.04347826086956,26.0
+R McLaren,Off-spin,24.0,26.0,2.0,7,92.3076923076923,12.0
+R McLaren,Right-arm pace,68.0,76.0,3.0,19,89.47368421052632,22.666666666666668
+R Minz,Left-arm orthodox,1.0,3.0,1.0,1,33.333333333333336,1.0
+R Minz,Left-arm wrist-spin,2.0,5.0,1.0,1,40.0,2.0
+R Minz,Off-spin,1.0,4.0,0.0,1,25.0,
+R Minz,Right-arm pace,8.0,7.0,1.0,4,114.28571428571429,8.0
+R Ninan,Right-arm pace,3.0,6.0,1.0,3,50.0,3.0
+R Parag,Left-arm orthodox,223.0,174.0,5.0,10,128.16091954022988,44.6
+R Parag,Left-arm pace,288.0,184.0,14.0,18,156.52173913043478,20.571428571428573
+R Parag,Left-arm wrist-spin,102.0,69.0,1.0,2,147.82608695652175,102.0
+R Parag,Leg-spin,260.0,216.0,8.0,19,120.37037037037037,32.5
+R Parag,Off-spin,123.0,80.0,4.0,11,153.75,30.75
+R Parag,Right-arm pace,883.0,579.0,39.0,64,152.5043177892919,22.641025641025642
+R Powell,Left-arm orthodox,23.0,27.0,1.0,6,85.18518518518519,23.0
+R Powell,Left-arm pace,73.0,43.0,7.0,10,169.7674418604651,10.428571428571429
+R Powell,Left-arm wrist-spin,19.0,16.0,0.0,2,118.75,
+R Powell,Leg-spin,100.0,83.0,5.0,15,120.48192771084338,20.0
+R Powell,Off-spin,70.0,47.0,4.0,7,148.93617021276594,17.5
+R Powell,Right-arm pace,270.0,174.0,7.0,36,155.17241379310346,38.57142857142857
+R Rampaul,Left-arm pace,9.0,6.0,0.0,2,150.0,
+R Rampaul,Leg-spin,10.0,6.0,1.0,1,166.66666666666666,10.0
+R Rampaul,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+R Rampaul,Right-arm pace,32.0,37.0,3.0,11,86.48648648648648,10.666666666666666
+R Ravindra,Left-arm orthodox,21.0,16.0,0.0,3,131.25,
+R Ravindra,Left-arm pace,88.0,73.0,4.0,9,120.54794520547945,22.0
+R Ravindra,Left-arm wrist-spin,24.0,10.0,0.0,1,240.0,
+R Ravindra,Leg-spin,52.0,32.0,3.0,7,162.5,17.333333333333332
+R Ravindra,Off-spin,44.0,45.0,4.0,7,97.77777777777777,11.0
+R Ravindra,Right-arm pace,184.0,111.0,5.0,22,165.76576576576576,36.8
+R Sai Kishore,Left-arm wrist-spin,2.0,5.0,0.0,1,40.0,
+R Sai Kishore,Off-spin,1.0,2.0,1.0,1,50.0,1.0
+R Sai Kishore,Right-arm pace,15.0,9.0,2.0,5,166.66666666666666,7.5
+R Sanjay Yadav,Right-arm pace,0.0,2.0,1.0,1,0.0,0.0
+R Sathish,Left-arm orthodox,27.0,27.0,2.0,5,100.0,13.5
+R Sathish,Left-arm pace,34.0,34.0,3.0,8,100.0,11.333333333333334
+R Sathish,Leg-spin,38.0,29.0,1.0,6,131.0344827586207,38.0
+R Sathish,Off-spin,30.0,26.0,1.0,6,115.38461538461539,30.0
+R Sathish,Right-arm pace,141.0,115.0,9.0,27,122.6086956521739,15.666666666666666
+R Sharma,Left-arm orthodox,12.0,10.0,0.0,3,120.0,
+R Sharma,Left-arm pace,21.0,13.0,0.0,4,161.53846153846155,
+R Sharma,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+R Sharma,Off-spin,0.0,2.0,1.0,2,0.0,0.0
+R Sharma,Right-arm pace,33.0,49.0,9.0,15,67.34693877551021,3.6666666666666665
+R Shepherd,Left-arm orthodox,17.0,13.0,1.0,5,130.76923076923077,17.0
+R Shepherd,Left-arm pace,42.0,17.0,1.0,4,247.05882352941177,42.0
+R Shepherd,Left-arm wrist-spin,0.0,1.0,1.0,1,0.0,0.0
+R Shepherd,Leg-spin,49.0,29.0,2.0,6,168.9655172413793,24.5
+R Shepherd,Off-spin,7.0,11.0,0.0,2,63.63636363636363,
+R Shepherd,Right-arm pace,153.0,82.0,6.0,22,186.58536585365854,25.5
+R Shukla,Left-arm pace,2.0,7.0,0.0,2,28.571428571428573,
+R Shukla,Right-arm pace,17.0,16.0,1.0,5,106.25,17.0
+R Smaran,Left-arm pace,0.0,3.0,1.0,1,0.0,0.0
+R Smaran,Leg-spin,0.0,2.0,1.0,1,0.0,0.0
+R Smaran,Right-arm pace,19.0,20.0,1.0,5,95.0,19.0
+R Tewatia,Left-arm orthodox,42.0,51.0,3.0,6,82.3529411764706,14.0
+R Tewatia,Left-arm pace,242.0,134.0,10.0,22,180.59701492537314,24.2
+R Tewatia,Left-arm wrist-spin,10.0,16.0,2.0,3,62.5,5.0
+R Tewatia,Leg-spin,137.0,99.0,4.0,11,138.3838383838384,34.25
+R Tewatia,Off-spin,92.0,87.0,2.0,12,105.74712643678161,46.0
+R Tewatia,Right-arm pace,779.0,556.0,32.0,73,140.10791366906474,24.34375
+R Vinay Kumar,Left-arm orthodox,19.0,24.0,4.0,7,79.16666666666667,4.75
+R Vinay Kumar,Left-arm pace,61.0,44.0,5.0,11,138.63636363636363,12.2
+R Vinay Kumar,Leg-spin,16.0,16.0,0.0,3,100.0,
+R Vinay Kumar,Off-spin,16.0,21.0,1.0,6,76.19047619047619,16.0
+R Vinay Kumar,Right-arm pace,198.0,169.0,15.0,38,117.15976331360947,13.2
+RA Bawa,Left-arm pace,3.0,2.0,0.0,1,150.0,
+RA Bawa,Leg-spin,1.0,4.0,0.0,1,25.0,
+RA Bawa,Off-spin,8.0,6.0,1.0,1,133.33333333333334,8.0
+RA Bawa,Right-arm pace,23.0,20.0,2.0,8,115.0,11.5
+RA Jadeja,Left-arm orthodox,286.0,224.0,9.0,25,127.67857142857143,31.77777777777778
+RA Jadeja,Left-arm pace,615.0,413.0,22.0,36,148.91041162227603,27.954545454545453
+RA Jadeja,Left-arm wrist-spin,40.0,37.0,3.0,3,108.10810810810811,13.333333333333334
+RA Jadeja,Leg-spin,432.0,400.0,18.0,30,108.0,24.0
+RA Jadeja,Off-spin,355.0,325.0,10.0,28,109.23076923076923,35.5
+RA Jadeja,Right-arm pace,1798.0,1300.0,57.0,129,138.30769230769232,31.54385964912281
+RA Tripathi,Left-arm orthodox,195.0,169.0,11.0,14,115.38461538461539,17.727272727272727
+RA Tripathi,Left-arm pace,297.0,233.0,15.0,26,127.46781115879828,19.8
+RA Tripathi,Left-arm wrist-spin,38.0,19.0,1.0,1,200.0,38.0
+RA Tripathi,Leg-spin,399.0,289.0,14.0,19,138.06228373702422,28.5
+RA Tripathi,Off-spin,277.0,215.0,7.0,15,128.8372093023256,39.57142857142857
+RA Tripathi,Right-arm pace,1085.0,737.0,37.0,66,147.21845318860244,29.324324324324323
+RD Chahar,Left-arm orthodox,1.0,5.0,0.0,1,20.0,
+RD Chahar,Left-arm pace,26.0,18.0,1.0,3,144.44444444444446,26.0
+RD Chahar,Leg-spin,9.0,11.0,1.0,4,81.81818181818181,9.0
+RD Chahar,Off-spin,4.0,4.0,1.0,1,100.0,4.0
+RD Chahar,Right-arm pace,89.0,86.0,12.0,25,103.48837209302326,7.416666666666667
+RD Gaikwad,Left-arm orthodox,275.0,190.0,6.0,12,144.73684210526315,45.833333333333336
+RD Gaikwad,Left-arm pace,507.0,374.0,19.0,21,135.5614973262032,26.68421052631579
+RD Gaikwad,Left-arm wrist-spin,72.0,47.0,2.0,4,153.19148936170214,36.0
+RD Gaikwad,Leg-spin,405.0,314.0,14.0,17,128.98089171974522,28.928571428571427
+RD Gaikwad,Off-spin,280.0,191.0,4.0,19,146.59685863874344,70.0
+RD Gaikwad,Right-arm pace,1300.0,977.0,27.0,71,133.0603889457523,48.148148148148145
+RD Rickelton,Left-arm orthodox,82.0,37.0,1.0,7,221.6216216216216,82.0
+RD Rickelton,Left-arm pace,167.0,101.0,6.0,13,165.34653465346534,27.833333333333332
+RD Rickelton,Left-arm wrist-spin,17.0,15.0,3.0,3,113.33333333333333,5.666666666666667
+RD Rickelton,Leg-spin,78.0,51.0,2.0,7,152.94117647058823,39.0
+RD Rickelton,Off-spin,55.0,36.0,1.0,3,152.77777777777777,55.0
+RD Rickelton,Right-arm pace,437.0,257.0,11.0,34,170.03891050583658,39.72727272727273
+RE Levi,Left-arm orthodox,31.0,18.0,2.0,5,172.22222222222223,15.5
+RE Levi,Left-arm pace,19.0,13.0,0.0,2,146.15384615384616,
+RE Levi,Left-arm wrist-spin,5.0,3.0,1.0,1,166.66666666666666,5.0
+RE Levi,Off-spin,9.0,9.0,0.0,1,100.0,
+RE Levi,Right-arm pace,19.0,30.0,3.0,6,63.333333333333336,6.333333333333333
+RE van der Merwe,Left-arm orthodox,30.0,27.0,1.0,4,111.11111111111111,30.0
+RE van der Merwe,Left-arm pace,36.0,23.0,1.0,3,156.52173913043478,36.0
+RE van der Merwe,Leg-spin,13.0,9.0,0.0,4,144.44444444444446,
+RE van der Merwe,Off-spin,28.0,28.0,3.0,7,100.0,9.333333333333334
+RE van der Merwe,Right-arm pace,52.0,54.0,6.0,15,96.29629629629629,8.666666666666666
+RG More,Right-arm pace,2.0,2.0,0.0,1,100.0,
+RG Sharma,Left-arm orthodox,795.0,721.0,24.0,34,110.26352288488211,33.125
+RG Sharma,Left-arm pace,788.0,592.0,35.0,38,133.1081081081081,22.514285714285716
+RG Sharma,Left-arm wrist-spin,100.0,74.0,2.0,4,135.13513513513513,50.0
+RG Sharma,Leg-spin,856.0,732.0,37.0,34,116.93989071038251,23.135135135135137
+RG Sharma,Off-spin,737.0,619.0,22.0,34,119.06300484652665,33.5
+RG Sharma,Right-arm pace,4055.0,2779.0,124.0,160,145.9157970492983,32.70161290322581
+RJ Gleeson,Left-arm pace,2.0,2.0,0.0,1,100.0,
+RJ Harris,Left-arm orthodox,18.0,20.0,1.0,3,90.0,18.0
+RJ Harris,Left-arm pace,13.0,13.0,2.0,5,100.0,6.5
+RJ Harris,Leg-spin,3.0,8.0,3.0,3,37.5,1.0
+RJ Harris,Off-spin,3.0,6.0,0.0,2,50.0,
+RJ Harris,Right-arm pace,80.0,65.0,6.0,19,123.07692307692308,13.333333333333334
+RJ Peterson,Left-arm orthodox,10.0,8.0,0.0,3,125.0,
+RJ Peterson,Left-arm pace,4.0,7.0,1.0,2,57.142857142857146,4.0
+RJ Peterson,Leg-spin,15.0,5.0,0.0,2,300.0,
+RJ Peterson,Right-arm pace,3.0,10.0,2.0,4,30.0,1.5
+RJ Quiney,Left-arm pace,17.0,27.0,3.0,4,62.96296296296296,5.666666666666667
+RJ Quiney,Leg-spin,2.0,2.0,0.0,1,100.0,
+RJ Quiney,Off-spin,25.0,26.0,1.0,5,96.15384615384616,25.0
+RJ Quiney,Right-arm pace,59.0,47.0,3.0,8,125.53191489361703,19.666666666666668
+RJW Topley,Leg-spin,1.0,2.0,0.0,1,50.0,
+RJW Topley,Right-arm pace,2.0,4.0,0.0,2,50.0,
+RK Bhui,Left-arm orthodox,0.0,2.0,1.0,1,0.0,0.0
+RK Bhui,Left-arm pace,0.0,2.0,1.0,1,0.0,0.0
+RK Bhui,Leg-spin,7.0,10.0,0.0,2,70.0,
+RK Bhui,Right-arm pace,3.0,12.0,2.0,4,25.0,1.5
+RK Singh,Left-arm orthodox,142.0,117.0,4.0,14,121.36752136752136,35.5
+RK Singh,Left-arm pace,186.0,107.0,7.0,18,173.83177570093457,26.571428571428573
+RK Singh,Left-arm wrist-spin,52.0,47.0,4.0,3,110.63829787234043,13.0
+RK Singh,Leg-spin,200.0,139.0,6.0,14,143.88489208633092,33.333333333333336
+RK Singh,Off-spin,97.0,102.0,1.0,15,95.09803921568627,97.0
+RK Singh,Right-arm pace,721.0,444.0,19.0,50,162.38738738738738,37.94736842105263
+RM Patidar,Left-arm orthodox,195.0,131.0,6.0,14,148.85496183206106,32.5
+RM Patidar,Left-arm pace,168.0,112.0,8.0,17,150.0,21.0
+RM Patidar,Left-arm wrist-spin,44.0,36.0,1.0,2,122.22222222222223,44.0
+RM Patidar,Leg-spin,335.0,153.0,6.0,11,218.95424836601308,55.833333333333336
+RM Patidar,Off-spin,109.0,70.0,5.0,7,155.71428571428572,21.8
+RM Patidar,Right-arm pace,761.0,478.0,21.0,60,159.20502092050208,36.23809523809524
+RN ten Doeschate,Left-arm orthodox,46.0,33.0,1.0,7,139.3939393939394,46.0
+RN ten Doeschate,Left-arm pace,45.0,35.0,2.0,8,128.57142857142858,22.5
+RN ten Doeschate,Leg-spin,21.0,14.0,4.0,5,150.0,5.25
+RN ten Doeschate,Off-spin,16.0,19.0,1.0,3,84.21052631578948,16.0
+RN ten Doeschate,Right-arm pace,198.0,134.0,6.0,27,147.76119402985074,33.0
+RP Meredith,Right-arm pace,0.0,3.0,0.0,2,0.0,
+RP Singh,Left-arm orthodox,4.0,6.0,0.0,4,66.66666666666667,
+RP Singh,Left-arm pace,8.0,15.0,3.0,6,53.333333333333336,2.6666666666666665
+RP Singh,Leg-spin,4.0,5.0,1.0,2,80.0,4.0
+RP Singh,Off-spin,5.0,12.0,3.0,3,41.666666666666664,1.6666666666666667
+RP Singh,Right-arm pace,31.0,38.0,7.0,14,81.57894736842105,4.428571428571429
+RR Bhatkal,Left-arm pace,0.0,2.0,1.0,1,0.0,0.0
+RR Pant,Left-arm orthodox,253.0,170.0,7.0,14,148.8235294117647,36.142857142857146
+RR Pant,Left-arm pace,434.0,272.0,12.0,26,159.55882352941177,36.166666666666664
+RR Pant,Left-arm wrist-spin,81.0,81.0,3.0,5,100.0,27.0
+RR Pant,Leg-spin,792.0,532.0,18.0,25,148.87218045112783,44.0
+RR Pant,Off-spin,481.0,392.0,13.0,21,122.70408163265306,37.0
+RR Pant,Right-arm pace,1838.0,1197.0,58.0,87,153.55054302422724,31.689655172413794
+RR Powar,Left-arm orthodox,4.0,5.0,1.0,3,80.0,4.0
+RR Powar,Left-arm pace,7.0,9.0,1.0,2,77.77777777777777,7.0
+RR Powar,Off-spin,2.0,5.0,0.0,1,40.0,
+RR Powar,Right-arm pace,54.0,45.0,0.0,9,120.0,
+RR Raje,Left-arm pace,4.0,6.0,0.0,3,66.66666666666667,
+RR Raje,Off-spin,2.0,2.0,0.0,1,100.0,
+RR Raje,Right-arm pace,14.0,10.0,1.0,4,140.0,14.0
+RR Rossouw,Left-arm orthodox,54.0,31.0,2.0,3,174.19354838709677,27.0
+RR Rossouw,Left-arm pace,61.0,45.0,2.0,7,135.55555555555554,30.5
+RR Rossouw,Left-arm wrist-spin,5.0,4.0,1.0,1,125.0,5.0
+RR Rossouw,Leg-spin,68.0,48.0,3.0,6,141.66666666666666,22.666666666666668
+RR Rossouw,Off-spin,33.0,48.0,3.0,9,68.75,11.0
+RR Rossouw,Right-arm pace,252.0,132.0,9.0,30,190.9090909090909,28.0
+RR Sarwan,Left-arm pace,24.0,23.0,1.0,4,104.34782608695652,24.0
+RR Sarwan,Leg-spin,3.0,7.0,0.0,2,42.857142857142854,
+RR Sarwan,Off-spin,6.0,7.0,0.0,1,85.71428571428571,
+RR Sarwan,Right-arm pace,40.0,38.0,2.0,11,105.26315789473684,20.0
+RS Bopara,Left-arm orthodox,35.0,20.0,1.0,6,175.0,35.0
+RS Bopara,Left-arm pace,73.0,76.0,4.0,9,96.05263157894737,18.25
+RS Bopara,Leg-spin,87.0,77.0,0.0,5,112.98701298701299,
+RS Bopara,Off-spin,40.0,43.0,2.0,9,93.02325581395348,20.0
+RS Bopara,Right-arm pace,296.0,237.0,10.0,33,124.89451476793249,29.6
+RS Gavaskar,Off-spin,1.0,3.0,0.0,1,33.333333333333336,
+RS Gavaskar,Right-arm pace,1.0,5.0,1.0,1,20.0,1.0
+RS Sodhi,Right-arm pace,4.0,2.0,0.0,1,200.0,
+RT Ponting,Left-arm orthodox,11.0,19.0,2.0,6,57.89473684210526,5.5
+RT Ponting,Left-arm pace,11.0,29.0,2.0,6,37.93103448275862,5.5
+RT Ponting,Leg-spin,2.0,4.0,0.0,1,50.0,
+RT Ponting,Off-spin,6.0,13.0,1.0,2,46.15384615384615,6.0
+RT Ponting,Right-arm pace,61.0,63.0,3.0,12,96.82539682539682,20.333333333333332
+RV Gomez,Left-arm orthodox,12.0,10.0,0.0,3,120.0,
+RV Gomez,Left-arm pace,16.0,14.0,2.0,5,114.28571428571429,8.0
+RV Gomez,Leg-spin,2.0,5.0,0.0,1,40.0,
+RV Gomez,Off-spin,0.0,3.0,0.0,1,0.0,
+RV Gomez,Right-arm pace,20.0,19.0,3.0,8,105.26315789473684,6.666666666666667
+RV Patel,Left-arm orthodox,15.0,14.0,1.0,1,107.14285714285714,15.0
+RV Patel,Left-arm pace,17.0,10.0,0.0,2,170.0,
+RV Patel,Left-arm wrist-spin,1.0,2.0,0.0,1,50.0,
+RV Patel,Leg-spin,7.0,2.0,0.0,1,350.0,
+RV Patel,Off-spin,8.0,7.0,1.0,2,114.28571428571429,8.0
+RV Patel,Right-arm pace,32.0,38.0,2.0,7,84.21052631578948,16.0
+RV Uthappa,Left-arm orthodox,581.0,509.0,23.0,26,114.14538310412574,25.26086956521739
+RV Uthappa,Left-arm pace,531.0,445.0,22.0,36,119.32584269662921,24.136363636363637
+RV Uthappa,Leg-spin,554.0,403.0,30.0,24,137.46898263027296,18.466666666666665
+RV Uthappa,Off-spin,538.0,373.0,22.0,25,144.23592493297588,24.454545454545453
+RV Uthappa,Right-arm pace,2750.0,2071.0,78.0,125,132.78609367455334,35.256410256410255
+Rahmanullah Gurbaz,Left-arm orthodox,20.0,17.0,1.0,2,117.6470588235294,20.0
+Rahmanullah Gurbaz,Left-arm pace,98.0,78.0,4.0,12,125.64102564102564,24.5
+Rahmanullah Gurbaz,Left-arm wrist-spin,9.0,5.0,1.0,1,180.0,9.0
+Rahmanullah Gurbaz,Leg-spin,55.0,31.0,2.0,5,177.41935483870967,27.5
+Rahmanullah Gurbaz,Off-spin,27.0,13.0,1.0,3,207.69230769230768,27.0
+Rahmanullah Gurbaz,Right-arm pace,154.0,125.0,8.0,19,123.2,19.25
+Ramandeep Singh,Left-arm orthodox,44.0,30.0,3.0,7,146.66666666666666,14.666666666666666
+Ramandeep Singh,Left-arm pace,46.0,22.0,0.0,6,209.0909090909091,
+Ramandeep Singh,Left-arm wrist-spin,10.0,8.0,0.0,2,125.0,
+Ramandeep Singh,Leg-spin,30.0,36.0,3.0,10,83.33333333333333,10.0
+Ramandeep Singh,Off-spin,14.0,12.0,1.0,3,116.66666666666667,14.0
+Ramandeep Singh,Right-arm pace,155.0,97.0,9.0,26,159.79381443298968,17.22222222222222
+Rashid Khan,Left-arm orthodox,29.0,28.0,1.0,4,103.57142857142857,29.0
+Rashid Khan,Left-arm pace,45.0,44.0,12.0,12,102.27272727272727,3.75
+Rashid Khan,Left-arm wrist-spin,47.0,20.0,1.0,3,235.0,47.0
+Rashid Khan,Leg-spin,33.0,20.0,0.0,7,165.0,
+Rashid Khan,Off-spin,23.0,14.0,0.0,4,164.28571428571428,
+Rashid Khan,Right-arm pace,458.0,280.0,32.0,45,163.57142857142858,14.3125
+Rasikh Salam,Left-arm pace,16.0,10.0,0.0,4,160.0,
+Rasikh Salam,Leg-spin,2.0,6.0,0.0,2,33.333333333333336,
+Rasikh Salam,Off-spin,3.0,5.0,0.0,2,60.0,
+Rasikh Salam,Right-arm pace,22.0,21.0,5.0,9,104.76190476190476,4.4
+Ravi Bishnoi,Left-arm orthodox,2.0,3.0,1.0,1,66.66666666666667,2.0
+Ravi Bishnoi,Left-arm pace,6.0,10.0,3.0,6,60.0,2.0
+Ravi Bishnoi,Leg-spin,2.0,4.0,0.0,3,50.0,
+Ravi Bishnoi,Right-arm pace,35.0,52.0,7.0,16,67.3076923076923,5.0
+Ravi Singh,Left-arm pace,4.0,2.0,1.0,1,200.0,4.0
+S Anirudha,Left-arm orthodox,16.0,20.0,1.0,4,80.0,16.0
+S Anirudha,Left-arm pace,8.0,10.0,1.0,1,80.0,8.0
+S Anirudha,Leg-spin,15.0,10.0,0.0,1,150.0,
+S Anirudha,Off-spin,11.0,15.0,1.0,4,73.33333333333333,11.0
+S Anirudha,Right-arm pace,86.0,58.0,5.0,13,148.27586206896552,17.2
+S Aravind,Left-arm orthodox,1.0,2.0,0.0,1,50.0,
+S Aravind,Left-arm pace,17.0,14.0,2.0,4,121.42857142857143,8.5
+S Aravind,Left-arm wrist-spin,0.0,2.0,0.0,1,0.0,
+S Aravind,Leg-spin,0.0,1.0,0.0,1,0.0,
+S Aravind,Off-spin,2.0,5.0,1.0,1,40.0,2.0
+S Aravind,Right-arm pace,39.0,33.0,0.0,13,118.18181818181819,
+S Arora,Left-arm pace,33.0,24.0,2.0,6,137.5,16.5
+S Arora,Left-arm wrist-spin,1.0,3.0,0.0,1,33.333333333333336,
+S Arora,Leg-spin,2.0,5.0,1.0,3,40.0,2.0
+S Arora,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+S Arora,Right-arm pace,85.0,44.0,2.0,14,193.1818181818182,42.5
+S Badree,Left-arm orthodox,2.0,3.0,2.0,2,66.66666666666667,1.0
+S Badree,Left-arm pace,1.0,6.0,1.0,1,16.666666666666668,1.0
+S Badree,Leg-spin,2.0,3.0,1.0,2,66.66666666666667,2.0
+S Badree,Off-spin,5.0,4.0,0.0,1,125.0,
+S Badree,Right-arm pace,3.0,7.0,1.0,3,42.857142857142854,3.0
+S Badrinath,Left-arm orthodox,210.0,179.0,7.0,17,117.31843575418995,30.0
+S Badrinath,Left-arm pace,133.0,138.0,7.0,12,96.3768115942029,19.0
+S Badrinath,Left-arm wrist-spin,1.0,5.0,1.0,1,20.0,1.0
+S Badrinath,Leg-spin,108.0,119.0,5.0,6,90.75630252100841,21.6
+S Badrinath,Off-spin,178.0,140.0,2.0,14,127.14285714285714,89.0
+S Badrinath,Right-arm pace,811.0,631.0,24.0,67,128.52614896988908,33.791666666666664
+S Chanderpaul,Left-arm pace,11.0,7.0,0.0,2,157.14285714285714,
+S Chanderpaul,Right-arm pace,14.0,24.0,3.0,5,58.333333333333336,4.666666666666667
+S Dhawan,Left-arm orthodox,528.0,384.0,14.0,24,137.5,37.714285714285715
+S Dhawan,Left-arm pace,1007.0,786.0,29.0,44,128.11704834605598,34.724137931034484
+S Dhawan,Left-arm wrist-spin,70.0,74.0,3.0,5,94.5945945945946,23.333333333333332
+S Dhawan,Leg-spin,738.0,547.0,25.0,26,134.9177330895795,29.52
+S Dhawan,Off-spin,938.0,836.0,26.0,39,112.20095693779905,36.07692307692308
+S Dhawan,Right-arm pace,3488.0,2699.0,90.0,143,129.2330492775102,38.75555555555555
+S Dube,Left-arm orthodox,114.0,70.0,3.0,11,162.85714285714286,38.0
+S Dube,Left-arm pace,298.0,170.0,11.0,20,175.2941176470588,27.09090909090909
+S Dube,Left-arm wrist-spin,24.0,25.0,3.0,5,96.0,8.0
+S Dube,Leg-spin,369.0,240.0,10.0,20,153.75,36.9
+S Dube,Off-spin,276.0,210.0,7.0,19,131.42857142857142,39.42857142857143
+S Dube,Right-arm pace,1048.0,749.0,33.0,69,139.91989319092121,31.757575757575758
+S Gopal,Left-arm orthodox,11.0,15.0,0.0,2,73.33333333333333,
+S Gopal,Left-arm pace,7.0,7.0,0.0,2,100.0,
+S Gopal,Left-arm wrist-spin,0.0,2.0,0.0,1,0.0,
+S Gopal,Leg-spin,29.0,38.0,2.0,7,76.3157894736842,14.5
+S Gopal,Off-spin,26.0,14.0,1.0,2,185.71428571428572,26.0
+S Gopal,Right-arm pace,107.0,93.0,9.0,25,115.05376344086021,11.88888888888889
+S Kaul,Left-arm pace,1.0,10.0,2.0,3,10.0,0.5
+S Kaul,Leg-spin,2.0,5.0,0.0,1,40.0,
+S Kaul,Right-arm pace,17.0,21.0,1.0,9,80.95238095238095,17.0
+S Kaushik,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+S Ladda,Left-arm orthodox,0.0,4.0,0.0,1,0.0,
+S Ladda,Left-arm pace,0.0,1.0,1.0,1,0.0,0.0
+S Ladda,Right-arm pace,0.0,4.0,0.0,1,0.0,
+S Lamichhane,Left-arm pace,0.0,1.0,1.0,1,0.0,0.0
+S Nadeem,Left-arm orthodox,8.0,18.0,4.0,5,44.44444444444444,2.0
+S Nadeem,Left-arm pace,0.0,5.0,1.0,2,0.0,0.0
+S Nadeem,Left-arm wrist-spin,3.0,4.0,0.0,1,75.0,
+S Nadeem,Leg-spin,5.0,2.0,0.0,2,250.0,
+S Nadeem,Off-spin,9.0,20.0,1.0,2,45.0,9.0
+S Nadeem,Right-arm pace,14.0,38.0,8.0,21,36.8421052631579,1.75
+S Narwal,Left-arm pace,8.0,5.0,0.0,2,160.0,
+S Narwal,Leg-spin,5.0,4.0,0.0,1,125.0,
+S Narwal,Right-arm pace,24.0,18.0,3.0,5,133.33333333333334,8.0
+S Rana,Left-arm orthodox,2.0,3.0,1.0,2,66.66666666666667,2.0
+S Rana,Left-arm pace,6.0,7.0,0.0,3,85.71428571428571,
+S Rana,Leg-spin,2.0,1.0,0.0,1,200.0,
+S Rana,Off-spin,3.0,5.0,1.0,3,60.0,3.0
+S Rana,Right-arm pace,78.0,65.0,2.0,16,120.0,39.0
+S Randiv,Right-arm pace,2.0,4.0,1.0,1,50.0,2.0
+S Sohal,Left-arm orthodox,27.0,27.0,3.0,5,100.0,9.0
+S Sohal,Left-arm pace,69.0,64.0,4.0,8,107.8125,17.25
+S Sohal,Leg-spin,10.0,7.0,1.0,2,142.85714285714286,10.0
+S Sohal,Off-spin,58.0,41.0,2.0,8,141.46341463414635,29.0
+S Sohal,Right-arm pace,204.0,153.0,8.0,22,133.33333333333334,25.5
+S Sreesanth,Left-arm orthodox,0.0,2.0,1.0,1,0.0,0.0
+S Sreesanth,Left-arm pace,14.0,11.0,0.0,2,127.27272727272727,
+S Sreesanth,Leg-spin,0.0,5.0,0.0,2,0.0,
+S Sreesanth,Off-spin,0.0,5.0,0.0,1,0.0,
+S Sreesanth,Right-arm pace,20.0,32.0,2.0,11,62.5,10.0
+S Sriram,Leg-spin,0.0,2.0,1.0,1,0.0,0.0
+S Sriram,Off-spin,5.0,8.0,0.0,1,62.5,
+S Sriram,Right-arm pace,26.0,26.0,1.0,5,100.0,26.0
+S Tyagi,Left-arm pace,1.0,2.0,0.0,1,50.0,
+S Tyagi,Off-spin,2.0,2.0,0.0,1,100.0,
+S Vidyut,Left-arm pace,35.0,30.0,3.0,4,116.66666666666667,11.666666666666666
+S Vidyut,Off-spin,21.0,12.0,1.0,3,175.0,21.0
+S Vidyut,Right-arm pace,89.0,67.0,4.0,8,132.83582089552237,22.25
+SA Abbott,Left-arm orthodox,0.0,2.0,0.0,1,0.0,
+SA Abbott,Left-arm pace,6.0,3.0,2.0,2,200.0,3.0
+SA Abbott,Off-spin,1.0,2.0,0.0,1,50.0,
+SA Abbott,Right-arm pace,15.0,11.0,0.0,4,136.36363636363637,
+SA Asnodkar,Left-arm orthodox,18.0,18.0,1.0,5,100.0,18.0
+SA Asnodkar,Left-arm pace,32.0,34.0,3.0,7,94.11764705882354,10.666666666666666
+SA Asnodkar,Leg-spin,7.0,11.0,1.0,1,63.63636363636363,7.0
+SA Asnodkar,Off-spin,49.0,38.0,2.0,6,128.94736842105263,24.5
+SA Asnodkar,Right-arm pace,317.0,238.0,11.0,27,133.19327731092437,28.818181818181817
+SA Yadav,Left-arm orthodox,436.0,371.0,15.0,22,117.52021563342318,29.066666666666666
+SA Yadav,Left-arm pace,579.0,362.0,23.0,34,159.94475138121547,25.17391304347826
+SA Yadav,Left-arm wrist-spin,147.0,100.0,3.0,3,147.0,49.0
+SA Yadav,Leg-spin,820.0,586.0,16.0,25,139.93174061433447,51.25
+SA Yadav,Off-spin,477.0,348.0,5.0,21,137.06896551724137,95.4
+SA Yadav,Right-arm pace,2122.0,1317.0,71.0,97,161.12376613515565,29.887323943661972
+SB Bangar,Left-arm orthodox,4.0,2.0,1.0,1,200.0,4.0
+SB Bangar,Left-arm pace,4.0,9.0,1.0,2,44.44444444444444,4.0
+SB Bangar,Leg-spin,17.0,11.0,1.0,3,154.54545454545453,17.0
+SB Bangar,Off-spin,7.0,3.0,0.0,1,233.33333333333334,
+SB Bangar,Right-arm pace,17.0,33.0,3.0,11,51.515151515151516,5.666666666666667
+SB Dubey,Left-arm orthodox,3.0,4.0,0.0,1,75.0,
+SB Dubey,Left-arm pace,47.0,28.0,3.0,7,167.85714285714286,15.666666666666666
+SB Dubey,Left-arm wrist-spin,2.0,3.0,0.0,1,66.66666666666667,
+SB Dubey,Leg-spin,35.0,24.0,2.0,5,145.83333333333334,17.5
+SB Dubey,Off-spin,7.0,12.0,0.0,3,58.333333333333336,
+SB Dubey,Right-arm pace,126.0,72.0,5.0,23,175.0,25.2
+SB Jakati,Left-arm pace,13.0,8.0,1.0,2,162.5,13.0
+SB Jakati,Off-spin,3.0,3.0,0.0,1,100.0,
+SB Jakati,Right-arm pace,12.0,18.0,0.0,5,66.66666666666667,
+SB Joshi,Leg-spin,1.0,6.0,1.0,1,16.666666666666668,1.0
+SB Joshi,Off-spin,2.0,2.0,0.0,1,100.0,
+SB Joshi,Right-arm pace,3.0,6.0,1.0,3,50.0,3.0
+SB Styris,Left-arm orthodox,5.0,3.0,0.0,1,166.66666666666666,
+SB Styris,Left-arm pace,0.0,1.0,1.0,1,0.0,0.0
+SB Styris,Leg-spin,7.0,9.0,0.0,2,77.77777777777777,
+SB Styris,Off-spin,29.0,29.0,4.0,4,100.0,7.25
+SB Styris,Right-arm pace,90.0,91.0,2.0,15,98.9010989010989,45.0
+SB Wagh,Right-arm pace,2.0,3.0,2.0,2,66.66666666666667,1.0
+SC Ganguly,Left-arm orthodox,166.0,143.0,7.0,17,116.08391608391608,23.714285714285715
+SC Ganguly,Left-arm pace,209.0,178.0,8.0,14,117.41573033707866,26.125
+SC Ganguly,Leg-spin,136.0,116.0,2.0,5,117.24137931034483,68.0
+SC Ganguly,Off-spin,225.0,246.0,7.0,19,91.46341463414635,32.142857142857146
+SC Ganguly,Right-arm pace,613.0,580.0,28.0,58,105.6896551724138,21.892857142857142
+SD Chitnis,Left-arm pace,11.0,10.0,1.0,2,110.0,11.0
+SD Chitnis,Leg-spin,8.0,8.0,0.0,2,100.0,
+SD Chitnis,Right-arm pace,80.0,71.0,6.0,21,112.67605633802818,13.333333333333334
+SD Hope,Left-arm orthodox,12.0,13.0,0.0,2,92.3076923076923,
+SD Hope,Left-arm pace,39.0,31.0,1.0,6,125.80645161290323,39.0
+SD Hope,Leg-spin,45.0,28.0,2.0,5,160.71428571428572,22.5
+SD Hope,Off-spin,21.0,10.0,0.0,3,210.0,
+SD Hope,Right-arm pace,66.0,40.0,4.0,11,165.0,16.5
+SD Lad,Right-arm pace,15.0,13.0,1.0,2,115.38461538461539,15.0
+SE Bond,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+SE Bond,Right-arm pace,1.0,1.0,0.0,1,100.0,
+SE Marsh,Left-arm orthodox,173.0,100.0,3.0,13,173.0,57.666666666666664
+SE Marsh,Left-arm pace,305.0,252.0,13.0,21,121.03174603174604,23.46153846153846
+SE Marsh,Left-arm wrist-spin,1.0,2.0,1.0,1,50.0,1.0
+SE Marsh,Leg-spin,248.0,149.0,3.0,16,166.44295302013424,82.66666666666667
+SE Marsh,Off-spin,490.0,365.0,10.0,28,134.24657534246575,49.0
+SE Marsh,Right-arm pace,1272.0,1003.0,32.0,86,126.81954137587238,39.75
+SE Rutherford,Left-arm orthodox,44.0,22.0,0.0,4,200.0,
+SE Rutherford,Left-arm pace,50.0,41.0,5.0,7,121.95121951219512,10.0
+SE Rutherford,Left-arm wrist-spin,21.0,14.0,1.0,2,150.0,21.0
+SE Rutherford,Leg-spin,68.0,68.0,3.0,12,100.0,22.666666666666668
+SE Rutherford,Off-spin,39.0,33.0,1.0,7,118.18181818181819,39.0
+SE Rutherford,Right-arm pace,298.0,186.0,11.0,35,160.21505376344086,27.09090909090909
+SH Johnson,Left-arm pace,4.0,4.0,0.0,2,100.0,
+SH Johnson,Left-arm wrist-spin,1.0,2.0,0.0,1,50.0,
+SH Johnson,Right-arm pace,3.0,6.0,1.0,5,50.0,3.0
+SJ Srivastava,Left-arm pace,1.0,1.0,0.0,1,100.0,
+SJ Srivastava,Right-arm pace,4.0,4.0,1.0,3,100.0,4.0
+SK Raina,Left-arm orthodox,481.0,327.0,13.0,19,147.0948012232416,37.0
+SK Raina,Left-arm pace,634.0,458.0,20.0,33,138.42794759825327,31.7
+SK Raina,Left-arm wrist-spin,67.0,68.0,2.0,3,98.52941176470588,33.5
+SK Raina,Leg-spin,753.0,568.0,27.0,25,132.57042253521126,27.88888888888889
+SK Raina,Off-spin,857.0,699.0,24.0,37,122.60371959942775,35.708333333333336
+SK Raina,Right-arm pace,2744.0,1926.0,76.0,117,142.47144340602284,36.10526315789474
+SK Rasheed,Left-arm orthodox,6.0,9.0,2.0,2,66.66666666666667,3.0
+SK Rasheed,Left-arm pace,23.0,18.0,1.0,4,127.77777777777777,23.0
+SK Rasheed,Leg-spin,5.0,5.0,0.0,1,100.0,
+SK Rasheed,Right-arm pace,37.0,31.0,2.0,6,119.35483870967742,18.5
+SK Trivedi,Left-arm orthodox,1.0,3.0,0.0,2,33.333333333333336,
+SK Trivedi,Left-arm pace,7.0,16.0,1.0,3,43.75,7.0
+SK Trivedi,Leg-spin,7.0,7.0,0.0,3,100.0,
+SK Trivedi,Off-spin,2.0,3.0,0.0,2,66.66666666666667,
+SK Trivedi,Right-arm pace,25.0,30.0,6.0,15,83.33333333333333,4.166666666666667
+SK Warne,Left-arm orthodox,27.0,31.0,1.0,8,87.09677419354838,27.0
+SK Warne,Left-arm pace,27.0,31.0,0.0,5,87.09677419354838,
+SK Warne,Leg-spin,16.0,20.0,5.0,4,80.0,3.2
+SK Warne,Off-spin,41.0,23.0,3.0,9,178.2608695652174,13.666666666666666
+SK Warne,Right-arm pace,87.0,109.0,8.0,25,79.81651376146789,10.875
+SL Malinga,Left-arm orthodox,7.0,6.0,2.0,2,116.66666666666667,3.5
+SL Malinga,Left-arm pace,13.0,21.0,2.0,6,61.904761904761905,6.5
+SL Malinga,Leg-spin,1.0,5.0,0.0,1,20.0,
+SL Malinga,Off-spin,8.0,6.0,0.0,2,133.33333333333334,
+SL Malinga,Right-arm pace,59.0,61.0,7.0,16,96.72131147540983,8.428571428571429
+SM Curran,Left-arm orthodox,84.0,60.0,2.0,7,140.0,42.0
+SM Curran,Left-arm pace,161.0,95.0,7.0,12,169.47368421052633,23.0
+SM Curran,Left-arm wrist-spin,21.0,26.0,0.0,3,80.76923076923077,
+SM Curran,Leg-spin,189.0,146.0,10.0,18,129.45205479452054,18.9
+SM Curran,Off-spin,98.0,76.0,3.0,11,128.94736842105263,32.666666666666664
+SM Curran,Right-arm pace,444.0,328.0,18.0,47,135.3658536585366,24.666666666666668
+SM Harwood,Left-arm orthodox,1.0,1.0,0.0,1,100.0,
+SM Harwood,Right-arm pace,8.0,13.0,0.0,4,61.53846153846154,
+SM Katich,Left-arm orthodox,17.0,12.0,0.0,3,141.66666666666666,
+SM Katich,Left-arm pace,32.0,16.0,0.0,4,200.0,
+SM Katich,Off-spin,26.0,39.0,4.0,8,66.66666666666667,6.5
+SM Katich,Right-arm pace,166.0,119.0,5.0,23,139.49579831932772,33.2
+SM Pollock,Left-arm orthodox,8.0,9.0,1.0,2,88.88888888888889,8.0
+SM Pollock,Left-arm pace,9.0,12.0,2.0,5,75.0,4.5
+SM Pollock,Leg-spin,7.0,20.0,0.0,3,35.0,
+SM Pollock,Off-spin,3.0,5.0,0.0,3,60.0,
+SM Pollock,Right-arm pace,120.0,65.0,5.0,16,184.6153846153846,24.0
+SMSM Senanayake,Left-arm orthodox,2.0,6.0,0.0,2,33.333333333333336,
+SMSM Senanayake,Off-spin,2.0,3.0,0.0,1,66.66666666666667,
+SMSM Senanayake,Right-arm pace,6.0,8.0,1.0,4,75.0,6.0
+SN Khan,Left-arm orthodox,97.0,78.0,5.0,10,124.35897435897436,19.4
+SN Khan,Left-arm pace,105.0,68.0,4.0,13,154.41176470588235,26.25
+SN Khan,Left-arm wrist-spin,2.0,4.0,0.0,1,50.0,
+SN Khan,Leg-spin,87.0,75.0,5.0,12,116.0,17.4
+SN Khan,Off-spin,27.0,34.0,4.0,9,79.41176470588235,6.75
+SN Khan,Right-arm pace,428.0,284.0,15.0,47,150.70422535211267,28.533333333333335
+SN Thakur,Left-arm orthodox,3.0,5.0,0.0,2,60.0,
+SN Thakur,Left-arm pace,73.0,44.0,4.0,14,165.9090909090909,18.25
+SN Thakur,Left-arm wrist-spin,2.0,7.0,1.0,2,28.571428571428573,2.0
+SN Thakur,Leg-spin,43.0,46.0,3.0,12,93.47826086956522,14.333333333333334
+SN Thakur,Off-spin,36.0,26.0,1.0,6,138.46153846153845,36.0
+SN Thakur,Right-arm pace,192.0,135.0,19.0,38,142.22222222222223,10.105263157894736
+SO Hetmyer,Left-arm orthodox,36.0,29.0,2.0,7,124.13793103448276,18.0
+SO Hetmyer,Left-arm pace,308.0,186.0,9.0,25,165.59139784946237,34.22222222222222
+SO Hetmyer,Left-arm wrist-spin,19.0,18.0,0.0,3,105.55555555555556,
+SO Hetmyer,Leg-spin,197.0,160.0,9.0,13,123.125,21.88888888888889
+SO Hetmyer,Off-spin,145.0,119.0,5.0,15,121.84873949579831,29.0
+SO Hetmyer,Right-arm pace,861.0,537.0,31.0,58,160.33519553072625,27.774193548387096
+SP Fleming,Left-arm pace,27.0,22.0,1.0,5,122.72727272727273,27.0
+SP Fleming,Leg-spin,9.0,10.0,1.0,1,90.0,9.0
+SP Fleming,Off-spin,17.0,7.0,1.0,2,242.85714285714286,17.0
+SP Fleming,Right-arm pace,143.0,126.0,6.0,17,113.4920634920635,23.833333333333332
+SP Goswami,Left-arm orthodox,25.0,31.0,2.0,5,80.64516129032258,12.5
+SP Goswami,Left-arm pace,33.0,26.0,1.0,4,126.92307692307692,33.0
+SP Goswami,Left-arm wrist-spin,6.0,4.0,1.0,1,150.0,6.0
+SP Goswami,Leg-spin,7.0,5.0,0.0,1,140.0,
+SP Goswami,Off-spin,30.0,40.0,1.0,6,75.0,30.0
+SP Goswami,Right-arm pace,192.0,189.0,14.0,28,101.58730158730158,13.714285714285714
+SP Jackson,Left-arm orthodox,1.0,2.0,0.0,1,50.0,
+SP Jackson,Left-arm pace,8.0,9.0,1.0,4,88.88888888888889,8.0
+SP Jackson,Leg-spin,11.0,13.0,1.0,4,84.61538461538461,11.0
+SP Jackson,Off-spin,4.0,2.0,1.0,1,200.0,4.0
+SP Jackson,Right-arm pace,37.0,31.0,3.0,12,119.35483870967742,12.333333333333334
+SP Narine,Left-arm orthodox,93.0,53.0,10.0,7,175.47169811320754,9.3
+SP Narine,Left-arm pace,326.0,225.0,23.0,24,144.88888888888889,14.173913043478262
+SP Narine,Left-arm wrist-spin,4.0,5.0,4.0,2,80.0,1.0
+SP Narine,Leg-spin,223.0,117.0,13.0,17,190.5982905982906,17.153846153846153
+SP Narine,Off-spin,238.0,109.0,7.0,9,218.348623853211,34.0
+SP Narine,Right-arm pace,936.0,592.0,41.0,75,158.1081081081081,22.829268292682926
+SPD Smith,Left-arm orthodox,394.0,300.0,9.0,21,131.33333333333334,43.77777777777778
+SPD Smith,Left-arm pace,320.0,241.0,12.0,24,132.78008298755188,26.666666666666668
+SPD Smith,Left-arm wrist-spin,57.0,37.0,0.0,2,154.05405405405406,
+SPD Smith,Leg-spin,365.0,321.0,5.0,18,113.70716510903426,73.0
+SPD Smith,Off-spin,177.0,165.0,5.0,13,107.27272727272727,35.4
+SPD Smith,Right-arm pace,1182.0,881.0,39.0,83,134.16572077185018,30.307692307692307
+SR Dubey,Left-arm pace,4.0,2.0,0.0,1,200.0,
+SR Tendulkar,Left-arm orthodox,372.0,315.0,10.0,18,118.0952380952381,37.2
+SR Tendulkar,Left-arm pace,261.0,261.0,12.0,17,100.0,21.75
+SR Tendulkar,Left-arm wrist-spin,19.0,14.0,0.0,1,135.71428571428572,
+SR Tendulkar,Leg-spin,232.0,181.0,10.0,8,128.1767955801105,23.2
+SR Tendulkar,Off-spin,250.0,197.0,6.0,18,126.90355329949239,41.666666666666664
+SR Tendulkar,Right-arm pace,1200.0,980.0,29.0,75,122.44897959183673,41.37931034482759
+SR Watson,Left-arm orthodox,617.0,464.0,25.0,24,132.97413793103448,24.68
+SR Watson,Left-arm pace,444.0,385.0,18.0,25,115.32467532467533,24.666666666666668
+SR Watson,Left-arm wrist-spin,12.0,4.0,0.0,1,300.0,
+SR Watson,Leg-spin,478.0,347.0,16.0,20,137.7521613832853,29.875
+SR Watson,Off-spin,306.0,203.0,11.0,15,150.73891625615764,27.818181818181817
+SR Watson,Right-arm pace,2023.0,1410.0,54.0,100,143.47517730496455,37.46296296296296
+SS Cottrell,Left-arm pace,0.0,1.0,1.0,1,0.0,0.0
+SS Cottrell,Right-arm pace,0.0,1.0,0.0,1,0.0,
+SS Iyer,Left-arm orthodox,387.0,314.0,5.0,18,123.2484076433121,77.4
+SS Iyer,Left-arm pace,632.0,441.0,19.0,33,143.31065759637187,33.26315789473684
+SS Iyer,Left-arm wrist-spin,164.0,105.0,4.0,5,156.1904761904762,41.0
+SS Iyer,Leg-spin,625.0,463.0,20.0,25,134.98920086393088,31.25
+SS Iyer,Off-spin,415.0,308.0,7.0,19,134.74025974025975,59.285714285714285
+SS Iyer,Right-arm pace,2010.0,1464.0,63.0,101,137.29508196721312,31.904761904761905
+SS Mishra,Right-arm pace,1.0,3.0,0.0,1,33.333333333333336,
+SS Prabhudessai,Left-arm orthodox,34.0,23.0,2.0,4,147.82608695652175,17.0
+SS Prabhudessai,Left-arm pace,5.0,6.0,0.0,1,83.33333333333333,
+SS Prabhudessai,Leg-spin,26.0,27.0,2.0,5,96.29629629629629,13.0
+SS Prabhudessai,Off-spin,9.0,10.0,2.0,4,90.0,4.5
+SS Prabhudessai,Right-arm pace,52.0,40.0,3.0,10,130.0,17.333333333333332
+SS Shaikh,Leg-spin,5.0,2.0,0.0,1,250.0,
+SS Shaikh,Off-spin,1.0,5.0,0.0,1,20.0,
+SS Tiwary,Left-arm orthodox,128.0,100.0,7.0,11,128.0,18.285714285714285
+SS Tiwary,Left-arm pace,142.0,133.0,4.0,19,106.76691729323308,35.5
+SS Tiwary,Left-arm wrist-spin,21.0,18.0,0.0,2,116.66666666666667,
+SS Tiwary,Leg-spin,206.0,158.0,7.0,13,130.37974683544303,29.428571428571427
+SS Tiwary,Off-spin,268.0,229.0,8.0,27,117.03056768558952,33.5
+SS Tiwary,Right-arm pace,729.0,606.0,23.0,80,120.29702970297029,31.695652173913043
+ST Jayasuriya,Left-arm orthodox,7.0,9.0,2.0,2,77.77777777777777,3.5
+ST Jayasuriya,Left-arm pace,84.0,74.0,7.0,9,113.51351351351352,12.0
+ST Jayasuriya,Leg-spin,57.0,35.0,3.0,4,162.85714285714286,19.0
+ST Jayasuriya,Off-spin,57.0,47.0,1.0,7,121.27659574468085,57.0
+ST Jayasuriya,Right-arm pace,563.0,367.0,15.0,38,153.4059945504087,37.53333333333333
+STR Binny,Left-arm orthodox,118.0,84.0,4.0,11,140.47619047619048,29.5
+STR Binny,Left-arm pace,96.0,75.0,6.0,15,128.0,16.0
+STR Binny,Left-arm wrist-spin,0.0,1.0,1.0,1,0.0,0.0
+STR Binny,Leg-spin,98.0,90.0,7.0,10,108.88888888888889,14.0
+STR Binny,Off-spin,92.0,64.0,0.0,7,143.75,
+STR Binny,Right-arm pace,476.0,369.0,25.0,57,128.99728997289972,19.04
+SU Parakh,Left-arm pace,1.0,2.0,1.0,2,50.0,1.0
+SU Parakh,Leg-spin,13.0,10.0,0.0,2,130.0,
+SU Parakh,Off-spin,12.0,8.0,1.0,1,150.0,12.0
+SU Parakh,Right-arm pace,20.0,13.0,2.0,4,153.84615384615384,10.0
+SV Samson,Left-arm orthodox,656.0,462.0,17.0,20,141.99134199134198,38.588235294117645
+SV Samson,Left-arm pace,781.0,516.0,20.0,41,151.35658914728683,39.05
+SV Samson,Left-arm wrist-spin,120.0,87.0,5.0,5,137.93103448275863,24.0
+SV Samson,Leg-spin,822.0,598.0,24.0,28,137.4581939799331,34.25
+SV Samson,Off-spin,406.0,314.0,8.0,21,129.29936305732485,50.75
+SV Samson,Right-arm pace,2396.0,1694.0,85.0,115,141.44037780401416,28.188235294117646
+SW Billings,Left-arm orthodox,50.0,43.0,2.0,5,116.27906976744185,25.0
+SW Billings,Left-arm pace,25.0,31.0,2.0,8,80.64516129032258,12.5
+SW Billings,Left-arm wrist-spin,31.0,19.0,0.0,2,163.1578947368421,
+SW Billings,Leg-spin,107.0,93.0,6.0,15,115.05376344086021,17.833333333333332
+SW Billings,Off-spin,42.0,30.0,1.0,6,140.0,42.0
+SW Billings,Right-arm pace,248.0,172.0,15.0,32,144.1860465116279,16.533333333333335
+SW Tait,Left-arm orthodox,2.0,4.0,1.0,2,50.0,2.0
+SW Tait,Left-arm pace,7.0,5.0,1.0,3,140.0,7.0
+SW Tait,Leg-spin,7.0,4.0,0.0,1,175.0,
+SW Tait,Off-spin,2.0,4.0,1.0,2,50.0,2.0
+SW Tait,Right-arm pace,5.0,9.0,0.0,4,55.55555555555556,
+SZ Mulani,Right-arm pace,1.0,1.0,0.0,1,100.0,
+Sachin Baby,Left-arm orthodox,11.0,11.0,1.0,3,100.0,11.0
+Sachin Baby,Left-arm pace,28.0,14.0,1.0,5,200.0,28.0
+Sachin Baby,Leg-spin,12.0,20.0,2.0,4,60.0,6.0
+Sachin Baby,Off-spin,2.0,3.0,1.0,2,66.66666666666667,2.0
+Sachin Baby,Right-arm pace,91.0,70.0,4.0,18,130.0,22.75
+Sakib Hussain,Left-arm pace,4.0,3.0,0.0,1,133.33333333333334,
+Sakib Hussain,Right-arm pace,1.0,4.0,0.0,1,25.0,
+Salil Arora,Left-arm orthodox,10.0,9.0,1.0,1,111.11111111111111,10.0
+Salil Arora,Left-arm pace,4.0,2.0,0.0,1,200.0,
+Salil Arora,Leg-spin,5.0,5.0,0.0,1,100.0,
+Salil Arora,Right-arm pace,16.0,5.0,0.0,1,320.0,
+Salman Butt,Left-arm pace,32.0,31.0,2.0,5,103.2258064516129,16.0
+Salman Butt,Leg-spin,7.0,7.0,0.0,1,100.0,
+Salman Butt,Off-spin,32.0,18.0,0.0,2,177.77777777777777,
+Salman Butt,Right-arm pace,122.0,105.0,5.0,11,116.19047619047619,24.4
+Sameer Rizvi,Left-arm orthodox,61.0,56.0,4.0,9,108.92857142857143,15.25
+Sameer Rizvi,Left-arm pace,74.0,52.0,1.0,9,142.30769230769232,74.0
+Sameer Rizvi,Left-arm wrist-spin,10.0,5.0,0.0,1,200.0,
+Sameer Rizvi,Leg-spin,55.0,32.0,1.0,7,171.875,55.0
+Sameer Rizvi,Off-spin,14.0,8.0,1.0,2,175.0,14.0
+Sameer Rizvi,Right-arm pace,210.0,140.0,7.0,22,150.0,30.0
+Sandeep Sharma,Left-arm orthodox,3.0,2.0,0.0,1,150.0,
+Sandeep Sharma,Left-arm pace,6.0,10.0,2.0,4,60.0,3.0
+Sandeep Sharma,Leg-spin,5.0,3.0,1.0,1,166.66666666666666,5.0
+Sandeep Sharma,Off-spin,6.0,8.0,0.0,4,75.0,
+Sandeep Sharma,Right-arm pace,40.0,52.0,2.0,24,76.92307692307692,20.0
+Sanvir Singh,Left-arm orthodox,6.0,4.0,0.0,2,150.0,
+Sanvir Singh,Leg-spin,1.0,1.0,0.0,1,100.0,
+Sanvir Singh,Off-spin,0.0,1.0,1.0,1,0.0,0.0
+Sanvir Singh,Right-arm pace,18.0,15.0,1.0,5,120.0,18.0
+Saurav Chauhan,Left-arm pace,1.0,1.0,0.0,1,100.0,
+Saurav Chauhan,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+Saurav Chauhan,Off-spin,7.0,3.0,0.0,1,233.33333333333334,
+Saurav Chauhan,Right-arm pace,10.0,10.0,2.0,4,100.0,5.0
+Sediqullah Atal,Left-arm orthodox,1.0,2.0,0.0,1,50.0,
+Sediqullah Atal,Left-arm pace,8.0,5.0,0.0,1,160.0,
+Sediqullah Atal,Leg-spin,2.0,4.0,1.0,1,50.0,2.0
+Sediqullah Atal,Right-arm pace,11.0,5.0,0.0,1,220.0,
+Shahbaz Ahmed,Left-arm orthodox,64.0,55.0,1.0,9,116.36363636363636,64.0
+Shahbaz Ahmed,Left-arm pace,125.0,91.0,8.0,11,137.36263736263737,15.625
+Shahbaz Ahmed,Left-arm wrist-spin,22.0,17.0,0.0,2,129.41176470588235,
+Shahbaz Ahmed,Leg-spin,49.0,67.0,4.0,8,73.13432835820896,12.25
+Shahbaz Ahmed,Off-spin,56.0,53.0,5.0,6,105.66037735849056,11.2
+Shahbaz Ahmed,Right-arm pace,287.0,206.0,10.0,38,139.32038834951456,28.7
+Shahid Afridi,Left-arm pace,5.0,3.0,0.0,1,166.66666666666666,
+Shahid Afridi,Leg-spin,0.0,3.0,2.0,2,0.0,0.0
+Shahid Afridi,Off-spin,10.0,5.0,1.0,2,200.0,10.0
+Shahid Afridi,Right-arm pace,66.0,35.0,5.0,12,188.57142857142858,13.2
+Shakib Al Hasan,Left-arm orthodox,78.0,61.0,5.0,10,127.8688524590164,15.6
+Shakib Al Hasan,Left-arm pace,91.0,80.0,4.0,14,113.75,22.75
+Shakib Al Hasan,Left-arm wrist-spin,10.0,11.0,0.0,2,90.9090909090909,
+Shakib Al Hasan,Leg-spin,86.0,83.0,6.0,10,103.6144578313253,14.333333333333334
+Shakib Al Hasan,Off-spin,110.0,89.0,2.0,14,123.59550561797752,55.0
+Shakib Al Hasan,Right-arm pace,420.0,315.0,22.0,49,133.33333333333334,19.09090909090909
+Shashank Singh,Left-arm orthodox,86.0,70.0,3.0,10,122.85714285714286,28.666666666666668
+Shashank Singh,Left-arm pace,86.0,60.0,5.0,12,143.33333333333334,17.2
+Shashank Singh,Left-arm wrist-spin,41.0,25.0,0.0,1,164.0,
+Shashank Singh,Leg-spin,157.0,90.0,2.0,11,174.44444444444446,78.5
+Shashank Singh,Off-spin,38.0,34.0,0.0,6,111.76470588235294,
+Shashank Singh,Right-arm pace,497.0,281.0,14.0,49,176.86832740213524,35.5
+Shivam Mavi,Left-arm pace,9.0,4.0,0.0,2,225.0,
+Shivam Mavi,Leg-spin,7.0,14.0,4.0,5,50.0,1.75
+Shivam Mavi,Right-arm pace,35.0,38.0,5.0,11,92.10526315789474,7.0
+Shivam Sharma,Left-arm pace,4.0,2.0,1.0,1,200.0,4.0
+Shivam Sharma,Right-arm pace,1.0,1.0,0.0,1,100.0,
+Shivam Singh,Left-arm pace,1.0,1.0,0.0,1,100.0,
+Shivam Singh,Right-arm pace,1.0,2.0,0.0,1,50.0,
+Shivang Kumar,Left-arm orthodox,5.0,5.0,0.0,2,100.0,
+Shivang Kumar,Left-arm pace,10.0,12.0,1.0,3,83.33333333333333,10.0
+Shivang Kumar,Leg-spin,4.0,5.0,0.0,1,80.0,
+Shivang Kumar,Right-arm pace,34.0,24.0,5.0,9,141.66666666666666,6.8
+Shoaib Ahmed,Left-arm pace,0.0,3.0,1.0,1,0.0,0.0
+Shoaib Ahmed,Off-spin,1.0,2.0,0.0,1,50.0,
+Shoaib Ahmed,Right-arm pace,0.0,1.0,1.0,1,0.0,0.0
+Shoaib Akhtar,Off-spin,1.0,4.0,0.0,1,25.0,
+Shoaib Akhtar,Right-arm pace,1.0,3.0,1.0,2,33.333333333333336,1.0
+Shoaib Malik,Left-arm orthodox,2.0,2.0,0.0,1,100.0,
+Shoaib Malik,Left-arm pace,4.0,4.0,0.0,2,100.0,
+Shoaib Malik,Leg-spin,2.0,3.0,0.0,1,66.66666666666667,
+Shoaib Malik,Off-spin,3.0,4.0,0.0,1,75.0,
+Shoaib Malik,Right-arm pace,41.0,34.0,4.0,12,120.58823529411765,10.25
+Shubman Gill,Left-arm orthodox,554.0,373.0,3.0,18,148.5254691689008,184.66666666666666
+Shubman Gill,Left-arm pace,684.0,522.0,11.0,29,131.0344827586207,62.18181818181818
+Shubman Gill,Left-arm wrist-spin,124.0,70.0,2.0,3,177.14285714285714,62.0
+Shubman Gill,Leg-spin,761.0,519.0,20.0,26,146.6281310211946,38.05
+Shubman Gill,Off-spin,371.0,257.0,7.0,15,144.3579766536965,53.0
+Shubman Gill,Right-arm pace,2104.0,1495.0,68.0,90,140.73578595317727,30.941176470588236
+Sikandar Raza,Left-arm orthodox,28.0,13.0,0.0,2,215.3846153846154,
+Sikandar Raza,Left-arm pace,18.0,13.0,1.0,3,138.46153846153845,18.0
+Sikandar Raza,Left-arm wrist-spin,11.0,9.0,0.0,1,122.22222222222223,
+Sikandar Raza,Leg-spin,31.0,21.0,1.0,5,147.61904761904762,31.0
+Sikandar Raza,Off-spin,20.0,18.0,2.0,3,111.11111111111111,10.0
+Sikandar Raza,Right-arm pace,74.0,62.0,3.0,16,119.35483870967742,24.666666666666668
+Simarjeet Singh,Left-arm pace,3.0,3.0,0.0,1,100.0,
+Simarjeet Singh,Left-arm wrist-spin,2.0,3.0,1.0,1,66.66666666666667,2.0
+Simarjeet Singh,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+Simarjeet Singh,Right-arm pace,5.0,8.0,1.0,4,62.5,5.0
+Sohail Tanvir,Left-arm pace,0.0,1.0,1.0,1,0.0,0.0
+Sohail Tanvir,Right-arm pace,36.0,28.0,2.0,11,128.57142857142858,18.0
+Sumit Kumar,Left-arm pace,0.0,3.0,1.0,1,0.0,0.0
+Sumit Kumar,Left-arm wrist-spin,8.0,6.0,0.0,1,133.33333333333334,
+Sumit Kumar,Leg-spin,2.0,8.0,0.0,3,25.0,
+Sumit Kumar,Off-spin,6.0,3.0,1.0,1,200.0,6.0
+Sumit Kumar,Right-arm pace,2.0,4.0,0.0,2,50.0,
+Sunny Gupta,Left-arm orthodox,0.0,1.0,1.0,1,0.0,0.0
+Sunny Singh,Left-arm orthodox,11.0,7.0,2.0,3,157.14285714285714,5.5
+Sunny Singh,Left-arm pace,11.0,6.0,0.0,3,183.33333333333334,
+Sunny Singh,Off-spin,13.0,7.0,1.0,2,185.71428571428572,13.0
+Sunny Singh,Right-arm pace,8.0,11.0,1.0,5,72.72727272727273,8.0
+Suryansh Shedge,Left-arm orthodox,51.0,19.0,0.0,4,268.42105263157896,
+Suryansh Shedge,Left-arm pace,25.0,13.0,1.0,4,192.30769230769232,25.0
+Suryansh Shedge,Leg-spin,26.0,20.0,1.0,4,130.0,26.0
+Suryansh Shedge,Off-spin,14.0,10.0,1.0,2,140.0,14.0
+Suryansh Shedge,Right-arm pace,49.0,39.0,4.0,14,125.64102564102564,12.25
+Swapnil Singh,Left-arm pace,11.0,9.0,2.0,2,122.22222222222223,5.5
+Swapnil Singh,Left-arm wrist-spin,11.0,10.0,0.0,2,110.0,
+Swapnil Singh,Leg-spin,12.0,11.0,0.0,2,109.0909090909091,
+Swapnil Singh,Right-arm pace,17.0,15.0,3.0,9,113.33333333333333,5.666666666666667
+T Banton,Right-arm pace,18.0,20.0,2.0,3,90.0,9.0
+T Dahiya,Left-arm orthodox,0.0,1.0,1.0,1,0.0,0.0
+T Dahiya,Left-arm wrist-spin,1.0,2.0,0.0,1,50.0,
+T Dahiya,Off-spin,5.0,4.0,0.0,1,125.0,
+T Dahiya,Right-arm pace,6.0,8.0,1.0,2,75.0,6.0
+T Henderson,Right-arm pace,11.0,16.0,1.0,5,68.75,11.0
+T Kohler-Cadmore,Left-arm orthodox,1.0,2.0,0.0,1,50.0,
+T Kohler-Cadmore,Left-arm pace,20.0,15.0,0.0,3,133.33333333333334,
+T Kohler-Cadmore,Leg-spin,0.0,1.0,1.0,1,0.0,0.0
+T Kohler-Cadmore,Right-arm pace,27.0,36.0,2.0,6,75.0,13.5
+T Kohli,Left-arm orthodox,1.0,2.0,0.0,1,50.0,
+T Kohli,Right-arm pace,10.0,17.0,3.0,6,58.8235294117647,3.3333333333333335
+T Natarajan,Right-arm pace,4.0,7.0,0.0,4,57.142857142857146,
+T Shamsi,Right-arm pace,2.0,4.0,0.0,2,50.0,
+T Stubbs,Left-arm orthodox,100.0,67.0,2.0,11,149.2537313432836,50.0
+T Stubbs,Left-arm pace,173.0,111.0,1.0,15,155.85585585585585,173.0
+T Stubbs,Left-arm wrist-spin,15.0,14.0,0.0,1,107.14285714285714,
+T Stubbs,Leg-spin,147.0,101.0,4.0,13,145.54455445544554,36.75
+T Stubbs,Off-spin,69.0,37.0,1.0,5,186.48648648648648,69.0
+T Stubbs,Right-arm pace,482.0,319.0,13.0,46,151.09717868338558,37.07692307692308
+T Taibu,Left-arm pace,7.0,5.0,2.0,2,140.0,3.5
+T Taibu,Leg-spin,4.0,8.0,0.0,2,50.0,
+T Taibu,Right-arm pace,20.0,13.0,1.0,5,153.84615384615384,20.0
+T Thushara,Left-arm orthodox,5.0,4.0,0.0,1,125.0,
+T Thushara,Left-arm pace,1.0,1.0,1.0,1,100.0,1.0
+T Thushara,Right-arm pace,6.0,13.0,1.0,4,46.15384615384615,6.0
+TA Boult,Left-arm orthodox,15.0,8.0,2.0,3,187.5,7.5
+TA Boult,Left-arm pace,15.0,11.0,1.0,5,136.36363636363637,15.0
+TA Boult,Left-arm wrist-spin,13.0,8.0,1.0,2,162.5,13.0
+TA Boult,Leg-spin,4.0,9.0,0.0,5,44.44444444444444,
+TA Boult,Off-spin,0.0,2.0,0.0,2,0.0,
+TA Boult,Right-arm pace,46.0,47.0,5.0,20,97.87234042553192,9.2
+TD Paine,Left-arm orthodox,1.0,3.0,0.0,1,33.333333333333336,
+TD Paine,Left-arm pace,6.0,13.0,1.0,2,46.15384615384615,6.0
+TD Paine,Right-arm pace,3.0,10.0,1.0,4,30.0,3.0
+TG Southee,Left-arm orthodox,0.0,2.0,1.0,2,0.0,0.0
+TG Southee,Left-arm pace,25.0,24.0,4.0,5,104.16666666666667,6.25
+TG Southee,Leg-spin,4.0,9.0,1.0,4,44.44444444444444,4.0
+TG Southee,Off-spin,1.0,3.0,0.0,1,33.333333333333336,
+TG Southee,Right-arm pace,90.0,69.0,5.0,20,130.43478260869566,18.0
+TH David,Left-arm orthodox,83.0,48.0,2.0,9,172.91666666666666,41.5
+TH David,Left-arm pace,298.0,137.0,6.0,13,217.5182481751825,49.666666666666664
+TH David,Left-arm wrist-spin,29.0,17.0,1.0,2,170.58823529411765,29.0
+TH David,Leg-spin,97.0,76.0,6.0,9,127.63157894736842,16.166666666666668
+TH David,Off-spin,33.0,30.0,1.0,6,110.0,33.0
+TH David,Right-arm pace,611.0,342.0,18.0,50,178.6549707602339,33.94444444444444
+TK Curran,Left-arm orthodox,4.0,5.0,1.0,1,80.0,4.0
+TK Curran,Left-arm pace,20.0,15.0,1.0,5,133.33333333333334,20.0
+TK Curran,Left-arm wrist-spin,9.0,5.0,0.0,1,180.0,
+TK Curran,Leg-spin,28.0,25.0,1.0,5,112.0,28.0
+TK Curran,Off-spin,27.0,12.0,0.0,1,225.0,
+TK Curran,Right-arm pace,39.0,45.0,2.0,14,86.66666666666667,19.5
+TL Seifert,Left-arm pace,10.0,7.0,1.0,3,142.85714285714286,10.0
+TL Seifert,Leg-spin,0.0,3.0,1.0,1,0.0,0.0
+TL Seifert,Right-arm pace,35.0,31.0,4.0,7,112.90322580645162,8.75
+TL Suman,Left-arm orthodox,71.0,80.0,3.0,12,88.75,23.666666666666668
+TL Suman,Left-arm pace,108.0,88.0,3.0,9,122.72727272727273,36.0
+TL Suman,Leg-spin,72.0,69.0,4.0,7,104.34782608695652,18.0
+TL Suman,Off-spin,103.0,68.0,5.0,9,151.47058823529412,20.6
+TL Suman,Right-arm pace,322.0,270.0,15.0,39,119.25925925925925,21.466666666666665
+TM Dilshan,Left-arm orthodox,99.0,101.0,3.0,11,98.01980198019803,33.0
+TM Dilshan,Left-arm pace,93.0,94.0,4.0,12,98.93617021276596,23.25
+TM Dilshan,Left-arm wrist-spin,20.0,15.0,0.0,1,133.33333333333334,
+TM Dilshan,Leg-spin,63.0,73.0,4.0,7,86.3013698630137,15.75
+TM Dilshan,Off-spin,192.0,162.0,5.0,14,118.51851851851852,38.4
+TM Dilshan,Right-arm pace,686.0,562.0,24.0,53,122.06405693950178,28.583333333333332
+TM Head,Left-arm orthodox,35.0,28.0,2.0,4,125.0,17.5
+TM Head,Left-arm pace,301.0,163.0,8.0,17,184.66257668711657,37.625
+TM Head,Left-arm wrist-spin,19.0,16.0,2.0,3,118.75,9.5
+TM Head,Leg-spin,160.0,94.0,6.0,9,170.2127659574468,26.666666666666668
+TM Head,Off-spin,207.0,140.0,5.0,13,147.85714285714286,41.4
+TM Head,Right-arm pace,834.0,474.0,24.0,50,175.9493670886076,34.75
+TM Srivastava,Right-arm pace,8.0,11.0,1.0,4,72.72727272727273,8.0
+TR Birt,Left-arm orthodox,10.0,9.0,0.0,2,111.11111111111111,
+TR Birt,Left-arm pace,9.0,4.0,0.0,1,225.0,
+TR Birt,Leg-spin,6.0,5.0,0.0,2,120.0,
+TR Birt,Off-spin,3.0,9.0,2.0,2,33.333333333333336,1.5
+TR Birt,Right-arm pace,47.0,31.0,3.0,6,151.61290322580646,15.666666666666666
+TS Mills,Right-arm pace,8.0,14.0,4.0,6,57.142857142857146,2.0
+TU Deshpande,Left-arm orthodox,3.0,3.0,1.0,1,100.0,3.0
+TU Deshpande,Left-arm pace,8.0,6.0,0.0,3,133.33333333333334,
+TU Deshpande,Right-arm pace,43.0,27.0,3.0,11,159.25925925925927,14.333333333333334
+Tanush Kotian,Left-arm pace,12.0,13.0,0.0,2,92.3076923076923,
+Tanush Kotian,Leg-spin,1.0,7.0,1.0,1,14.285714285714286,1.0
+Tanush Kotian,Right-arm pace,11.0,11.0,0.0,2,100.0,
+Tilak Varma,Left-arm orthodox,182.0,128.0,3.0,9,142.1875,60.666666666666664
+Tilak Varma,Left-arm pace,232.0,160.0,4.0,17,145.0,58.0
+Tilak Varma,Left-arm wrist-spin,78.0,56.0,2.0,2,139.28571428571428,39.0
+Tilak Varma,Leg-spin,357.0,245.0,8.0,13,145.71428571428572,44.625
+Tilak Varma,Off-spin,150.0,131.0,2.0,9,114.50381679389314,75.0
+Tilak Varma,Right-arm pace,859.0,564.0,31.0,63,152.3049645390071,27.70967741935484
+U Kaul,Right-arm pace,0.0,1.0,0.0,1,0.0,
+UA Birla,Left-arm orthodox,0.0,1.0,1.0,1,0.0,0.0
+UA Birla,Off-spin,4.0,5.0,0.0,1,80.0,
+UA Birla,Right-arm pace,3.0,8.0,0.0,2,37.5,
+UBT Chand,Left-arm orthodox,48.0,36.0,1.0,7,133.33333333333334,48.0
+UBT Chand,Left-arm pace,17.0,15.0,1.0,4,113.33333333333333,17.0
+UBT Chand,Leg-spin,58.0,47.0,5.0,8,123.40425531914893,11.6
+UBT Chand,Off-spin,8.0,16.0,1.0,5,50.0,8.0
+UBT Chand,Right-arm pace,169.0,186.0,12.0,35,90.86021505376344,14.083333333333334
+UT Khawaja,Left-arm orthodox,3.0,4.0,1.0,2,75.0,3.0
+UT Khawaja,Left-arm pace,23.0,13.0,1.0,2,176.92307692307693,23.0
+UT Khawaja,Leg-spin,1.0,6.0,1.0,1,16.666666666666668,1.0
+UT Khawaja,Off-spin,32.0,21.0,1.0,3,152.38095238095238,32.0
+UT Khawaja,Right-arm pace,68.0,56.0,1.0,12,121.42857142857143,68.0
+UT Yadav,Left-arm orthodox,2.0,7.0,1.0,3,28.571428571428573,2.0
+UT Yadav,Left-arm pace,54.0,43.0,5.0,16,125.5813953488372,10.8
+UT Yadav,Left-arm wrist-spin,1.0,2.0,1.0,1,50.0,1.0
+UT Yadav,Leg-spin,7.0,14.0,1.0,4,50.0,7.0
+UT Yadav,Off-spin,10.0,11.0,3.0,6,90.9090909090909,3.3333333333333335
+UT Yadav,Right-arm pace,134.0,124.0,9.0,35,108.06451612903226,14.88888888888889
+Umar Gul,Left-arm pace,7.0,4.0,2.0,1,175.0,3.5
+Umar Gul,Leg-spin,1.0,2.0,0.0,1,50.0,
+Umar Gul,Right-arm pace,31.0,13.0,1.0,6,238.46153846153845,31.0
+Umran Malik,Left-arm pace,12.0,5.0,0.0,1,240.0,
+Umran Malik,Leg-spin,0.0,2.0,1.0,2,0.0,0.0
+Umran Malik,Right-arm pace,11.0,9.0,0.0,5,122.22222222222223,
+Urvil Patel,Left-arm orthodox,25.0,13.0,3.0,3,192.30769230769232,8.333333333333334
+Urvil Patel,Left-arm pace,0.0,3.0,1.0,1,0.0,0.0
+Urvil Patel,Leg-spin,30.0,9.0,0.0,2,333.3333333333333,
+Urvil Patel,Off-spin,17.0,5.0,1.0,2,340.0,17.0
+Urvil Patel,Right-arm pace,125.0,66.0,5.0,17,189.3939393939394,25.0
+V Kohli,Left-arm orthodox,1094.0,945.0,17.0,31,115.76719576719577,64.3529411764706
+V Kohli,Left-arm pace,1388.0,994.0,42.0,46,139.63782696177063,33.04761904761905
+V Kohli,Left-arm wrist-spin,224.0,152.0,3.0,7,147.3684210526316,74.66666666666667
+V Kohli,Leg-spin,1321.0,963.0,26.0,31,137.1754932502596,50.80769230769231
+V Kohli,Off-spin,830.0,688.0,17.0,41,120.63953488372093,48.8235294117647
+V Kohli,Right-arm pace,4489.0,3188.0,124.0,148,140.80928481806777,36.20161290322581
+V Nigam,Left-arm orthodox,37.0,21.0,2.0,5,176.1904761904762,18.5
+V Nigam,Left-arm pace,8.0,8.0,0.0,3,100.0,
+V Nigam,Leg-spin,35.0,17.0,1.0,5,205.88235294117646,35.0
+V Nigam,Off-spin,16.0,6.0,0.0,2,266.6666666666667,
+V Nigam,Right-arm pace,61.0,37.0,3.0,13,164.86486486486487,20.333333333333332
+V Pratap Singh,Right-arm pace,0.0,1.0,1.0,1,0.0,0.0
+V Sehwag,Left-arm orthodox,225.0,152.0,8.0,13,148.02631578947367,28.125
+V Sehwag,Left-arm pace,447.0,272.0,17.0,22,164.33823529411765,26.294117647058822
+V Sehwag,Left-arm wrist-spin,25.0,16.0,2.0,1,156.25,12.5
+V Sehwag,Leg-spin,210.0,129.0,5.0,9,162.7906976744186,42.0
+V Sehwag,Off-spin,259.0,145.0,11.0,13,178.6206896551724,23.545454545454547
+V Sehwag,Right-arm pace,1562.0,1041.0,52.0,81,150.04803073967338,30.03846153846154
+V Shankar,Left-arm orthodox,89.0,95.0,2.0,9,93.6842105263158,44.5
+V Shankar,Left-arm pace,154.0,101.0,3.0,15,152.47524752475246,51.333333333333336
+V Shankar,Left-arm wrist-spin,50.0,38.0,1.0,2,131.57894736842104,50.0
+V Shankar,Leg-spin,232.0,194.0,9.0,20,119.58762886597938,25.77777777777778
+V Shankar,Off-spin,98.0,65.0,4.0,9,150.76923076923077,24.5
+V Shankar,Right-arm pace,610.0,457.0,27.0,61,133.47921225382933,22.59259259259259
+V Suryavanshi,Left-arm orthodox,51.0,18.0,2.0,4,283.3333333333333,25.5
+V Suryavanshi,Left-arm pace,114.0,55.0,3.0,8,207.27272727272728,38.0
+V Suryavanshi,Left-arm wrist-spin,38.0,12.0,0.0,1,316.6666666666667,
+V Suryavanshi,Leg-spin,52.0,31.0,2.0,4,167.74193548387098,26.0
+V Suryavanshi,Off-spin,82.0,46.0,2.0,7,178.2608695652174,41.0
+V Suryavanshi,Right-arm pace,691.0,287.0,14.0,32,240.7665505226481,49.357142857142854
+V Viyaskanth,Left-arm pace,1.0,1.0,0.0,1,100.0,
+V Viyaskanth,Leg-spin,2.0,2.0,0.0,1,100.0,
+V Viyaskanth,Right-arm pace,4.0,2.0,0.0,2,200.0,
+VG Arora,Left-arm pace,5.0,15.0,2.0,6,33.333333333333336,2.5
+VG Arora,Leg-spin,0.0,1.0,0.0,1,0.0,
+VG Arora,Off-spin,1.0,1.0,0.0,1,100.0,
+VG Arora,Right-arm pace,4.0,10.0,2.0,5,40.0,2.0
+VH Zol,Left-arm pace,14.0,9.0,0.0,2,155.55555555555554,
+VH Zol,Leg-spin,7.0,6.0,1.0,2,116.66666666666667,7.0
+VH Zol,Off-spin,2.0,3.0,0.0,1,66.66666666666667,
+VH Zol,Right-arm pace,6.0,8.0,1.0,3,75.0,6.0
+VR Aaron,Left-arm orthodox,5.0,6.0,0.0,1,83.33333333333333,
+VR Aaron,Left-arm pace,5.0,15.0,0.0,4,33.333333333333336,
+VR Aaron,Off-spin,1.0,3.0,1.0,2,33.333333333333336,1.0
+VR Aaron,Right-arm pace,39.0,48.0,3.0,13,81.25,13.0
+VR Iyer,Left-arm orthodox,152.0,104.0,5.0,11,146.15384615384616,30.4
+VR Iyer,Left-arm pace,308.0,222.0,11.0,22,138.73873873873873,28.0
+VR Iyer,Left-arm wrist-spin,24.0,20.0,1.0,3,120.0,24.0
+VR Iyer,Leg-spin,253.0,182.0,8.0,14,139.01098901098902,31.625
+VR Iyer,Off-spin,125.0,110.0,5.0,15,113.63636363636364,25.0
+VR Iyer,Right-arm pace,815.0,543.0,23.0,47,150.09208103130754,35.43478260869565
+VRV Singh,Right-arm pace,4.0,3.0,1.0,2,133.33333333333334,4.0
+VS Malik,Left-arm pace,6.0,4.0,1.0,2,150.0,6.0
+VS Malik,Right-arm pace,1.0,3.0,0.0,2,33.333333333333336,
+VS Yeligati,Right-arm pace,2.0,2.0,1.0,1,100.0,2.0
+VVS Laxman,Left-arm orthodox,12.0,11.0,1.0,3,109.0909090909091,12.0
+VVS Laxman,Left-arm pace,38.0,40.0,1.0,7,95.0,38.0
+VVS Laxman,Leg-spin,27.0,19.0,2.0,3,142.10526315789474,13.5
+VVS Laxman,Off-spin,34.0,33.0,2.0,7,103.03030303030303,17.0
+VVS Laxman,Right-arm pace,171.0,164.0,10.0,26,104.26829268292683,17.1
+VY Mahesh,Left-arm pace,4.0,5.0,0.0,2,80.0,
+VY Mahesh,Leg-spin,2.0,5.0,0.0,1,40.0,
+VY Mahesh,Right-arm pace,9.0,17.0,2.0,6,52.94117647058823,4.5
+Vijaykumar Vyshak,Left-arm orthodox,1.0,1.0,0.0,1,100.0,
+Vijaykumar Vyshak,Left-arm pace,0.0,1.0,0.0,1,0.0,
+Vijaykumar Vyshak,Leg-spin,2.0,2.0,0.0,1,100.0,
+Vijaykumar Vyshak,Off-spin,1.0,2.0,0.0,1,50.0,
+Vijaykumar Vyshak,Right-arm pace,12.0,10.0,2.0,6,120.0,6.0
+Virat Singh,Left-arm orthodox,0.0,2.0,0.0,1,0.0,
+Virat Singh,Leg-spin,4.0,6.0,1.0,2,66.66666666666667,4.0
+Virat Singh,Off-spin,3.0,7.0,0.0,1,42.857142857142854,
+Virat Singh,Right-arm pace,8.0,11.0,1.0,3,72.72727272727273,8.0
+Vishnu Vinod,Left-arm orthodox,1.0,2.0,0.0,1,50.0,
+Vishnu Vinod,Left-arm pace,13.0,9.0,1.0,3,144.44444444444446,13.0
+Vishnu Vinod,Left-arm wrist-spin,8.0,8.0,0.0,1,100.0,
+Vishnu Vinod,Right-arm pace,49.0,46.0,5.0,11,106.52173913043478,9.8
+Vivrant Sharma,Left-arm pace,13.0,11.0,0.0,1,118.18181818181819,
+Vivrant Sharma,Left-arm wrist-spin,9.0,6.0,0.0,1,150.0,
+Vivrant Sharma,Leg-spin,23.0,13.0,0.0,1,176.92307692307693,
+Vivrant Sharma,Right-arm pace,24.0,17.0,1.0,3,141.1764705882353,24.0
+W Jaffer,Left-arm orthodox,4.0,5.0,1.0,1,80.0,4.0
+W Jaffer,Left-arm pace,14.0,16.0,1.0,2,87.5,14.0
+W Jaffer,Leg-spin,10.0,7.0,0.0,1,142.85714285714286,
+W Jaffer,Right-arm pace,102.0,93.0,5.0,17,109.6774193548387,20.4
+WA Mota,Left-arm orthodox,6.0,9.0,0.0,1,66.66666666666667,
+WA Mota,Left-arm pace,1.0,1.0,0.0,1,100.0,
+WA Mota,Off-spin,18.0,30.0,3.0,8,60.0,6.0
+WA Mota,Right-arm pace,31.0,35.0,2.0,8,88.57142857142857,15.5
+WD Parnell,Left-arm orthodox,14.0,14.0,2.0,3,100.0,7.0
+WD Parnell,Left-arm pace,9.0,7.0,2.0,2,128.57142857142858,4.5
+WD Parnell,Leg-spin,6.0,7.0,0.0,1,85.71428571428571,
+WD Parnell,Off-spin,14.0,17.0,2.0,3,82.3529411764706,7.0
+WD Parnell,Right-arm pace,22.0,35.0,4.0,11,62.857142857142854,5.5
+WG Jacks,Left-arm orthodox,71.0,44.0,1.0,6,161.36363636363637,71.0
+WG Jacks,Left-arm pace,112.0,55.0,0.0,11,203.63636363636363,
+WG Jacks,Left-arm wrist-spin,31.0,19.0,2.0,2,163.1578947368421,15.5
+WG Jacks,Leg-spin,130.0,92.0,5.0,10,141.30434782608697,26.0
+WG Jacks,Off-spin,28.0,26.0,1.0,3,107.6923076923077,28.0
+WG Jacks,Right-arm pace,230.0,143.0,12.0,33,160.83916083916083,19.166666666666668
+WP Saha,Left-arm orthodox,267.0,234.0,11.0,18,114.1025641025641,24.272727272727273
+WP Saha,Left-arm pace,573.0,398.0,15.0,31,143.96984924623115,38.2
+WP Saha,Left-arm wrist-spin,43.0,28.0,2.0,4,153.57142857142858,21.5
+WP Saha,Leg-spin,337.0,302.0,20.0,20,111.58940397350993,16.85
+WP Saha,Off-spin,274.0,224.0,6.0,18,122.32142857142857,45.666666666666664
+WP Saha,Right-arm pace,1440.0,1114.0,64.0,102,129.26391382405745,22.5
+WPUJC Vaas,Left-arm orthodox,6.0,7.0,0.0,3,85.71428571428571,
+WPUJC Vaas,Left-arm pace,23.0,13.0,1.0,3,176.92307692307693,23.0
+WPUJC Vaas,Leg-spin,13.0,8.0,0.0,2,162.5,
+WPUJC Vaas,Off-spin,6.0,8.0,1.0,1,75.0,6.0
+WPUJC Vaas,Right-arm pace,33.0,37.0,5.0,13,89.1891891891892,6.6
+Washington Sundar,Left-arm orthodox,48.0,56.0,4.0,8,85.71428571428571,12.0
+Washington Sundar,Left-arm pace,158.0,104.0,10.0,13,151.92307692307693,15.8
+Washington Sundar,Left-arm wrist-spin,13.0,11.0,0.0,1,118.18181818181819,
+Washington Sundar,Leg-spin,95.0,90.0,7.0,11,105.55555555555556,13.571428571428571
+Washington Sundar,Off-spin,43.0,39.0,0.0,8,110.25641025641026,
+Washington Sundar,Right-arm pace,531.0,356.0,20.0,55,149.1573033707865,26.55
+X Thalaivan Sargunam,Off-spin,1.0,3.0,0.0,1,33.333333333333336,
+X Thalaivan Sargunam,Right-arm pace,9.0,14.0,1.0,3,64.28571428571429,9.0
+XC Bartlett,Leg-spin,4.0,7.0,0.0,1,57.142857142857146,
+XC Bartlett,Off-spin,2.0,3.0,0.0,1,66.66666666666667,
+XC Bartlett,Right-arm pace,34.0,18.0,2.0,7,188.88888888888889,17.0
+Y Gnaneswara Rao,Left-arm orthodox,11.0,6.0,0.0,1,183.33333333333334,
+Y Gnaneswara Rao,Left-arm pace,1.0,1.0,0.0,1,100.0,
+Y Gnaneswara Rao,Off-spin,3.0,6.0,0.0,1,50.0,
+Y Gnaneswara Rao,Right-arm pace,4.0,4.0,1.0,1,100.0,4.0
+Y Nagar,Left-arm orthodox,48.0,42.0,1.0,7,114.28571428571429,48.0
+Y Nagar,Left-arm pace,24.0,28.0,1.0,9,85.71428571428571,24.0
+Y Nagar,Left-arm wrist-spin,5.0,7.0,0.0,1,71.42857142857143,
+Y Nagar,Leg-spin,15.0,15.0,1.0,4,100.0,15.0
+Y Nagar,Off-spin,20.0,26.0,1.0,6,76.92307692307692,20.0
+Y Nagar,Right-arm pace,173.0,141.0,10.0,26,122.69503546099291,17.3
+Y Prithvi Raj,Right-arm pace,0.0,1.0,0.0,1,0.0,
+Y Venugopal Rao,Left-arm orthodox,187.0,152.0,8.0,15,123.02631578947368,23.375
+Y Venugopal Rao,Left-arm pace,97.0,72.0,4.0,13,134.72222222222223,24.25
+Y Venugopal Rao,Leg-spin,70.0,64.0,5.0,5,109.375,14.0
+Y Venugopal Rao,Off-spin,108.0,92.0,3.0,11,117.3913043478261,36.0
+Y Venugopal Rao,Right-arm pace,523.0,456.0,22.0,56,114.69298245614036,23.772727272727273
+YA Abdulla,Left-arm pace,0.0,1.0,0.0,1,0.0,
+YBK Jaiswal,Left-arm orthodox,139.0,109.0,5.0,10,127.5229357798165,27.8
+YBK Jaiswal,Left-arm pace,599.0,342.0,18.0,20,175.14619883040936,33.27777777777778
+YBK Jaiswal,Left-arm wrist-spin,23.0,22.0,1.0,3,104.54545454545455,23.0
+YBK Jaiswal,Leg-spin,285.0,206.0,4.0,14,138.3495145631068,71.25
+YBK Jaiswal,Off-spin,249.0,157.0,7.0,18,158.59872611464968,35.57142857142857
+YBK Jaiswal,Right-arm pace,1298.0,861.0,41.0,62,150.75493612078978,31.658536585365855
+YK Pathan,Left-arm orthodox,435.0,280.0,9.0,22,155.35714285714286,48.333333333333336
+YK Pathan,Left-arm pace,417.0,298.0,12.0,25,139.93288590604027,34.75
+YK Pathan,Left-arm wrist-spin,36.0,22.0,0.0,4,163.63636363636363,
+YK Pathan,Leg-spin,379.0,252.0,17.0,20,150.3968253968254,22.294117647058822
+YK Pathan,Off-spin,270.0,179.0,7.0,17,150.83798882681563,38.57142857142857
+YK Pathan,Right-arm pace,1685.0,1214.0,60.0,109,138.79736408566723,28.083333333333332
+YS Chahal,Left-arm orthodox,5.0,6.0,0.0,2,83.33333333333333,
+YS Chahal,Left-arm pace,7.0,11.0,2.0,4,63.63636363636363,3.5
+YS Chahal,Leg-spin,2.0,16.0,2.0,2,12.5,1.0
+YS Chahal,Right-arm pace,23.0,53.0,2.0,18,43.39622641509434,11.5
+YV Dhull,Left-arm orthodox,9.0,7.0,1.0,1,128.57142857142858,9.0
+YV Dhull,Left-arm pace,1.0,2.0,0.0,1,50.0,
+YV Dhull,Leg-spin,1.0,2.0,0.0,1,50.0,
+YV Dhull,Off-spin,4.0,7.0,0.0,1,57.142857142857146,
+YV Dhull,Right-arm pace,1.0,5.0,2.0,3,20.0,0.5
+YV Takawale,Left-arm orthodox,7.0,8.0,0.0,1,87.5,
+YV Takawale,Left-arm pace,7.0,22.0,1.0,4,31.818181818181817,7.0
+YV Takawale,Leg-spin,18.0,16.0,1.0,2,112.5,18.0
+YV Takawale,Off-spin,17.0,20.0,2.0,3,85.0,8.5
+YV Takawale,Right-arm pace,143.0,112.0,4.0,13,127.67857142857143,35.75
+Yash Dayal,Left-arm orthodox,0.0,1.0,1.0,1,0.0,0.0
+Yash Dayal,Left-arm pace,1.0,1.0,0.0,1,100.0,
+Yash Dayal,Right-arm pace,3.0,7.0,2.0,3,42.857142857142854,1.5
+Yashpal Singh,Left-arm orthodox,5.0,4.0,0.0,1,125.0,
+Yashpal Singh,Left-arm pace,11.0,16.0,0.0,3,68.75,
+Yashpal Singh,Leg-spin,10.0,11.0,2.0,3,90.9090909090909,5.0
+Yashpal Singh,Off-spin,1.0,2.0,0.0,1,50.0,
+Yashpal Singh,Right-arm pace,20.0,33.0,2.0,5,60.60606060606061,10.0
+Younis Khan,Left-arm pace,1.0,5.0,1.0,1,20.0,1.0
+Younis Khan,Right-arm pace,2.0,2.0,0.0,1,100.0,
+Yudhvir Singh,Left-arm pace,0.0,2.0,2.0,2,0.0,0.0
+Yudhvir Singh,Left-arm wrist-spin,1.0,2.0,0.0,1,50.0,
+Yudhvir Singh,Leg-spin,6.0,5.0,1.0,1,120.0,6.0
+Yudhvir Singh,Right-arm pace,15.0,7.0,1.0,3,214.28571428571428,15.0
+Yuvraj Singh,Left-arm orthodox,270.0,170.0,6.0,14,158.8235294117647,45.0
+Yuvraj Singh,Left-arm pace,240.0,190.0,14.0,22,126.3157894736842,17.142857142857142
+Yuvraj Singh,Left-arm wrist-spin,41.0,24.0,1.0,2,170.83333333333334,41.0
+Yuvraj Singh,Leg-spin,348.0,250.0,13.0,16,139.2,26.76923076923077
+Yuvraj Singh,Off-spin,475.0,474.0,14.0,28,100.21097046413502,33.92857142857143
+Yuvraj Singh,Right-arm pace,1380.0,1014.0,59.0,98,136.09467455621302,23.389830508474578
+Z Khan,Left-arm orthodox,13.0,14.0,1.0,4,92.85714285714286,13.0
+Z Khan,Left-arm pace,17.0,23.0,2.0,4,73.91304347826087,8.5
+Z Khan,Left-arm wrist-spin,0.0,4.0,1.0,1,0.0,0.0
+Z Khan,Leg-spin,3.0,16.0,3.0,3,18.75,1.0
+Z Khan,Off-spin,3.0,7.0,0.0,4,42.857142857142854,
+Z Khan,Right-arm pace,81.0,77.0,7.0,22,105.1948051948052,11.571428571428571

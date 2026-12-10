@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "80bdaea316f54eafb102",
+  "position": {
+    "x": 960,
+    "y": 150,
+    "z": 300,
+    "height": 125,
+    "width": 288,
+    "tabOrder": 300
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics venue_dashboard"
+                    }
+                  },
+                  "Property": "Venue Count"
+                }
+              },
+              "queryRef": "ipl_analytics venue_dashboard.Venue Count",
+              "nativeQueryRef": "Venue Count",
+              "displayName": "Venues"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ipl_analytics venue_dashboard"
+                  }
+                },
+                "Property": "Venue Count"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

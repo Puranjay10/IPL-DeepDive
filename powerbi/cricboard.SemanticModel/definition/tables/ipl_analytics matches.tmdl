@@ -1,0 +1,182 @@
+table 'ipl_analytics matches'
+	lineageTag: bcef5563-1e9d-4197-92c1-71ba51106d95
+
+	measure 'Match Count' = COUNTROWS('ipl_analytics matches')
+		formatString: #,0
+		lineageTag: 6452eddc-2ea4-49e5-a177-d2eb0396febb
+
+	column match_id
+		dataType: string
+		lineageTag: 7095d868-15e5-46a7-818d-78c57c2c7d28
+		summarizeBy: none
+		sourceColumn: match_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column match_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8f6e76e8-713c-464b-b6e5-54a3fd0e4e83
+		summarizeBy: none
+		sourceColumn: match_date
+
+		variation Variation
+			isDefault
+			relationship: 6face9ee-2068-4c95-ada5-59d97691dfc3
+			defaultHierarchy: LocalDateTable_2c340591-d2d4-4ae7-b787-1e481aad63bb.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column season
+		dataType: string
+		lineageTag: 091fdaeb-3a96-41b6-979d-923ea6aab98a
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	column venue
+		dataType: string
+		lineageTag: afcec83b-26bd-489b-b3da-7494b104cb03
+		summarizeBy: none
+		sourceColumn: venue
+
+		annotation SummarizationSetBy = Automatic
+
+	column team1
+		dataType: string
+		lineageTag: f362c77f-e9e0-4473-bc12-c6f24b1d6a40
+		summarizeBy: none
+		sourceColumn: team1
+
+		annotation SummarizationSetBy = Automatic
+
+	column team2
+		dataType: string
+		lineageTag: 77392e99-59f0-4804-b3e0-51a58448b380
+		summarizeBy: none
+		sourceColumn: team2
+
+		annotation SummarizationSetBy = Automatic
+
+	column toss_winner
+		dataType: string
+		lineageTag: 7e52e8c7-4e78-4acb-85b4-3bcdf780ec42
+		summarizeBy: none
+		sourceColumn: toss_winner
+
+		annotation SummarizationSetBy = Automatic
+
+	column toss_decision
+		dataType: string
+		lineageTag: 30e1def3-651d-4206-a4fb-ed5386cd3d80
+		summarizeBy: none
+		sourceColumn: toss_decision
+
+		annotation SummarizationSetBy = Automatic
+
+	column winner
+		dataType: string
+		lineageTag: 4e30e3ea-2f7a-4a3e-84df-6bc7152e0f03
+		summarizeBy: none
+		sourceColumn: winner
+
+		annotation SummarizationSetBy = Automatic
+
+	column win_by_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: 0513672c-0ddb-40c8-b73b-8474ea8f216a
+		summarizeBy: sum
+		sourceColumn: win_by_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column win_by_wickets
+		dataType: int64
+		formatString: 0
+		lineageTag: d7958988-2201-462d-9c61-a7a864e756c4
+		summarizeBy: sum
+		sourceColumn: win_by_wickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column toss_winner_won
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 8c57ba25-a872-4e8c-a3e9-be11f43702dc
+		summarizeBy: none
+		sourceColumn: toss_winner_won
+
+		annotation SummarizationSetBy = Automatic
+
+	column batting_first_team
+		dataType: string
+		lineageTag: 96f3d80f-ccb7-43d7-8ea3-556f3c9275fe
+		summarizeBy: none
+		sourceColumn: batting_first_team
+
+		annotation SummarizationSetBy = Automatic
+
+	column batting_first_won
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 391d694e-9deb-4dd9-a686-455950cc493e
+		summarizeBy: none
+		sourceColumn: batting_first_won
+
+		annotation SummarizationSetBy = Automatic
+
+	column team1_franchise
+		dataType: string
+		lineageTag: a21527c7-23b1-4472-bfd0-4852fdc2e66d
+		summarizeBy: none
+		sourceColumn: team1_franchise
+
+		annotation SummarizationSetBy = Automatic
+
+	column team2_franchise
+		dataType: string
+		lineageTag: 74202954-cfa3-4f8d-8ddb-0dd5e29ea96b
+		summarizeBy: none
+		sourceColumn: team2_franchise
+
+		annotation SummarizationSetBy = Automatic
+
+	column winner_franchise
+		dataType: string
+		lineageTag: 370b583e-5695-4df2-abe9-dbf0fa9ba1fc
+		summarizeBy: none
+		sourceColumn: winner_franchise
+
+		annotation SummarizationSetBy = Automatic
+
+	column toss_winner_franchise
+		dataType: string
+		lineageTag: 73962ed2-125a-46b7-9587-df7bb6644899
+		summarizeBy: none
+		sourceColumn: toss_winner_franchise
+
+		annotation SummarizationSetBy = Automatic
+
+	column venue_standardized
+		dataType: string
+		lineageTag: 19a7ea7f-1065-4d25-a336-cc9280bdd08a
+		summarizeBy: none
+		sourceColumn: venue_standardized
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics matches' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_matches = Source{[Schema="ipl_analytics",Item="matches"]}[Data]
+				in
+				    ipl_analytics_matches
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,82 @@
+table 'ipl_analytics team_dashboard'
+	lineageTag: 41dc5483-27f0-4c42-a6c6-1bb2245bc20a
+
+	measure 'Team Win Percentage' = AVERAGE('ipl_analytics team_dashboard'[win_percentage])
+		formatString: 0.0
+		lineageTag: 5deb598d-0523-42cf-862b-db8d6466455c
+
+	measure 'Team Wins' = SUM('ipl_analytics team_dashboard'[wins])
+		formatString: #,0
+		lineageTag: 556f0e48-90f5-4e12-af2f-ca72739866a6
+
+	measure 'Team Matches' = SUM('ipl_analytics team_dashboard'[matches])
+		formatString: #,0
+		lineageTag: 9deb765f-8221-402b-ad3f-053bd2d909fd
+
+	measure 'Team Count' = COUNTROWS('ipl_analytics team_dashboard')
+		formatString: #,0
+		lineageTag: 7e25e93a-24fa-4c6d-893f-126f7a098c3b
+
+	measure 'Top Team Win Percentage' = MAX('ipl_analytics team_dashboard'[win_percentage])
+		formatString: 0.0\%
+		lineageTag: 89427084-fce2-4430-bbd6-db44f8e2bc4f
+
+	column team
+		dataType: string
+		lineageTag: 27b44a96-e52e-4f7f-b57a-fd5305a37b5b
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column matches
+		dataType: int64
+		lineageTag: 05790126-b116-4b28-928d-3cab7aff6771
+		summarizeBy: sum
+		sourceColumn: matches
+
+		annotation SummarizationSetBy = Automatic
+
+	column wins
+		dataType: int64
+		lineageTag: 3c58a26d-ea09-4197-a0d2-3300dd019176
+		summarizeBy: sum
+		sourceColumn: wins
+
+		annotation SummarizationSetBy = Automatic
+
+	column win_percentage
+		dataType: double
+		lineageTag: 5120a45e-c4c1-4927-8293-fbebe2895014
+		summarizeBy: sum
+		sourceColumn: win_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+	column team_match_rank
+		dataType: int64
+		lineageTag: b6c5c7b0-f06f-45bf-958b-efd1875eb734
+		summarizeBy: sum
+		sourceColumn: team_match_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column sample_group
+		dataType: string
+		lineageTag: e33a9919-063c-4c21-8838-b49676223880
+		summarizeBy: none
+		sourceColumn: sample_group
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics team_dashboard' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    DashboardTable = Source{[Schema="ipl_analytics",Item="team_dashboard"]}[Data]
+				in
+				    DashboardTable
+
+	annotation PBI_ResultType = Table
+

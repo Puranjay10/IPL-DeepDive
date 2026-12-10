@@ -1,0 +1,98 @@
+table 'ipl_analytics phase_bowling_stats'
+	lineageTag: f0161962-4d65-49fa-9aff-05117ba04750
+
+	column bowler
+		dataType: string
+		lineageTag: d9184ea6-dcdf-4e64-8430-742c5623f7a8
+		summarizeBy: none
+		sourceColumn: bowler
+
+		annotation SummarizationSetBy = Automatic
+
+	column phase
+		dataType: string
+		lineageTag: 1292be4d-dcf8-401a-bcfe-346b1dd6710d
+		summarizeBy: none
+		sourceColumn: phase
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs_conceded
+		dataType: int64
+		formatString: 0
+		lineageTag: 1b2e9138-c287-4478-a0b9-b05cc7c20544
+		summarizeBy: sum
+		sourceColumn: runs_conceded
+
+		annotation SummarizationSetBy = Automatic
+
+	column wickets
+		dataType: int64
+		formatString: 0
+		lineageTag: c057669b-595e-4047-af25-b9cd3bc2eb9e
+		summarizeBy: sum
+		sourceColumn: wickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 85740dce-d2a7-4b90-bae6-a408d7da7263
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column dot_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: 475c49ee-02a1-4f38-a169-da2da5b614da
+		summarizeBy: sum
+		sourceColumn: dot_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column economy
+		dataType: double
+		lineageTag: f6378deb-1f92-4468-8be1-e9f4e5d1f150
+		summarizeBy: sum
+		sourceColumn: economy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dot_ball_percentage
+		dataType: double
+		lineageTag: d220b478-a3ca-4593-b0f4-9aef0cd587b4
+		summarizeBy: sum
+		sourceColumn: dot_ball_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column wickets_per_100_balls
+		dataType: double
+		lineageTag: 02a88524-109f-4531-9869-f9dd876214ff
+		summarizeBy: sum
+		sourceColumn: wickets_per_100_balls
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'ipl_analytics phase_bowling_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_phase_bowling_stats = Source{[Schema="ipl_analytics",Item="phase_bowling_stats"]}[Data]
+				in
+				    ipl_analytics_phase_bowling_stats
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

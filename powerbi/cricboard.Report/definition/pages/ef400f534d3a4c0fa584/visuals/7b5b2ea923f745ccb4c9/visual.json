@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "7b5b2ea923f745ccb4c9",
+  "position": {
+    "x": 648,
+    "y": 150,
+    "z": 200,
+    "height": 125,
+    "width": 288,
+    "tabOrder": 200
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics team_dashboard"
+                    }
+                  },
+                  "Property": "Top Team Win Percentage"
+                }
+              },
+              "queryRef": "ipl_analytics team_dashboard.Top Team Win Percentage",
+              "nativeQueryRef": "Top Team Win Percentage",
+              "displayName": "Top Win Rate"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ipl_analytics team_dashboard"
+                  }
+                },
+                "Property": "Top Team Win Percentage"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

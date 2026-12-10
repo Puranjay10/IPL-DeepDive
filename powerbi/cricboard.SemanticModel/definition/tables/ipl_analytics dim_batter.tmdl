@@ -1,0 +1,29 @@
+table 'ipl_analytics dim_batter'
+	lineageTag: c305e6eb-ab1b-45cb-926d-b073f1556851
+
+	column batter_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 81c22a4d-7689-4384-9eac-f01a6ad9ea2b
+		summarizeBy: sum
+		sourceColumn: batter_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column batter
+		dataType: string
+		lineageTag: 16eeb93e-c92a-4efa-8602-20812d1d497a
+		summarizeBy: none
+		sourceColumn: batter
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'ipl_analytics dim_batter' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_dim_batter = Source{[Schema="ipl_analytics",Item="dim_batter"]}[Data]
+				in
+				    ipl_analytics_dim_batter
+

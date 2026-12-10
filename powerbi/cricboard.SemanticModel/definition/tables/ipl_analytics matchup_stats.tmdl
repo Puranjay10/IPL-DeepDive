@@ -1,0 +1,86 @@
+table 'ipl_analytics matchup_stats'
+	lineageTag: 3eb0020e-0958-41f1-9cd3-c600b8be425b
+
+	column batter
+		dataType: string
+		lineageTag: f261dd9c-bf15-4f5c-8052-dc73292778d0
+		summarizeBy: none
+		sourceColumn: batter
+
+		annotation SummarizationSetBy = Automatic
+
+	column bowler
+		dataType: string
+		lineageTag: 9195f12f-5454-4510-a687-d81c241024b6
+		summarizeBy: none
+		sourceColumn: bowler
+
+		annotation SummarizationSetBy = Automatic
+
+	column runs
+		dataType: int64
+		formatString: 0
+		lineageTag: 76b5a693-44ea-4f08-8d21-f1d6136bc18e
+		summarizeBy: sum
+		sourceColumn: runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column balls_faced
+		dataType: int64
+		formatString: 0
+		lineageTag: c1a5c763-6979-42ac-bf27-1985bd3b8cc0
+		summarizeBy: sum
+		sourceColumn: balls_faced
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_deliveries
+		dataType: int64
+		formatString: 0
+		lineageTag: 6f624b21-ea08-4ad7-b40d-1b97695e052d
+		summarizeBy: sum
+		sourceColumn: total_deliveries
+
+		annotation SummarizationSetBy = Automatic
+
+	column dismissals
+		dataType: int64
+		formatString: 0
+		lineageTag: 34287e96-d6ec-4a7c-886a-addadde96737
+		summarizeBy: sum
+		sourceColumn: dismissals
+
+		annotation SummarizationSetBy = Automatic
+
+	column strike_rate
+		dataType: double
+		lineageTag: 834f2526-2813-453b-9709-a1c23bbe8fe2
+		summarizeBy: sum
+		sourceColumn: strike_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column dismissal_rate
+		dataType: double
+		lineageTag: 086f959f-6b6a-49be-83b5-2b2e95f38e16
+		summarizeBy: sum
+		sourceColumn: dismissal_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'ipl_analytics matchup_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_matchup_stats = Source{[Schema="ipl_analytics",Item="matchup_stats"]}[Data]
+				in
+				    ipl_analytics_matchup_stats
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,124 @@
+table 'ipl_analytics season_phase_batting_stats'
+	lineageTag: 1444e9f8-b79f-40ff-85ac-48f1caf9b982
+
+	column season
+		dataType: string
+		lineageTag: b38820fd-fea4-4500-990e-b451f13f3f0a
+		summarizeBy: none
+		sourceColumn: season
+
+		annotation SummarizationSetBy = Automatic
+
+	column phase
+		dataType: string
+		lineageTag: a82df1ec-da67-4612-a3c5-9fcff38b69b2
+		summarizeBy: none
+		sourceColumn: phase
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: 6cfcc743-e330-40cb-857f-66e44046cc06
+		summarizeBy: sum
+		sourceColumn: total_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column batter_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: fccf179a-ea32-4e96-b0a2-59c983d85e7b
+		summarizeBy: sum
+		sourceColumn: batter_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column legal_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: e974f65b-3f38-447e-935a-142eaa414074
+		summarizeBy: sum
+		sourceColumn: legal_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column fours
+		dataType: int64
+		formatString: 0
+		lineageTag: 45df3e6a-41c3-48cb-8c5a-7c04bc74f420
+		summarizeBy: sum
+		sourceColumn: fours
+
+		annotation SummarizationSetBy = Automatic
+
+	column sixes
+		dataType: int64
+		formatString: 0
+		lineageTag: b4a284b4-e10a-42d3-91bf-17b909fb66e4
+		summarizeBy: sum
+		sourceColumn: sixes
+
+		annotation SummarizationSetBy = Automatic
+
+	column wickets
+		dataType: int64
+		formatString: 0
+		lineageTag: c9d343fc-bd90-4959-a63a-9154b100259d
+		summarizeBy: sum
+		sourceColumn: wickets
+
+		annotation SummarizationSetBy = Automatic
+
+	column dot_balls
+		dataType: int64
+		formatString: 0
+		lineageTag: ecb78c2e-e148-4156-a5fc-9624a01944f9
+		summarizeBy: sum
+		sourceColumn: dot_balls
+
+		annotation SummarizationSetBy = Automatic
+
+	column run_rate
+		dataType: double
+		lineageTag: 0fd08e22-e0ca-49a0-8547-9f9ba7367ba3
+		summarizeBy: sum
+		sourceColumn: run_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column boundary_runs
+		dataType: int64
+		formatString: 0
+		lineageTag: b94c5681-f228-4787-8230-929ed1dc509d
+		summarizeBy: sum
+		sourceColumn: boundary_runs
+
+		annotation SummarizationSetBy = Automatic
+
+	column boundary_percentage
+		dataType: double
+		lineageTag: 4ce95369-e01b-4c0b-bdba-b0738653d61a
+		summarizeBy: sum
+		sourceColumn: boundary_percentage
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'ipl_analytics season_phase_batting_stats' = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost", "ipl_analytics", [ReturnSingleDatabase=true]),
+				    ipl_analytics_season_phase_batting_stats = Source{[Schema="ipl_analytics",Item="season_phase_batting_stats"]}[Data]
+				in
+				    ipl_analytics_season_phase_batting_stats
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

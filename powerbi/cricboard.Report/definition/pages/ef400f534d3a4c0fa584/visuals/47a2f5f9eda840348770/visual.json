@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "47a2f5f9eda840348770",
+  "position": {
+    "x": 1584,
+    "y": 150,
+    "z": 500,
+    "height": 125,
+    "width": 288,
+    "tabOrder": 500
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics venue_dashboard"
+                    }
+                  },
+                  "Property": "Venue Chasing Win Percentage"
+                }
+              },
+              "queryRef": "ipl_analytics venue_dashboard.Venue Chasing Win Percentage",
+              "nativeQueryRef": "Venue Chasing Win Percentage",
+              "displayName": "Chasing Win Rate"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ipl_analytics venue_dashboard"
+                  }
+                },
+                "Property": "Venue Chasing Win Percentage"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

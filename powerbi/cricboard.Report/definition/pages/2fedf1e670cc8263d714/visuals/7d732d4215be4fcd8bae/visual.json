@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "7d732d4215be4fcd8bae",
+  "position": {
+    "x": 656,
+    "y": 145,
+    "z": 5,
+    "height": 112,
+    "width": 288
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics matchup_intelligence"
+                    }
+                  },
+                  "Property": "Batter Upper Hand Matchups"
+                }
+              },
+              "queryRef": "ipl_analytics matchup_intelligence.Batter Upper Hand Matchups",
+              "nativeQueryRef": "Batter Upper Hand Matchups",
+              "displayName": "Batter Upper Hand"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

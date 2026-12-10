@@ -1,0 +1,100 @@
+{
+    "name": "IPL Analytics - Midnight Refined",
+    "dataColors": [
+        "#80A9C9",
+        "#8BB9A8",
+        "#D4B77C",
+        "#A9A4C8",
+        "#C58F87",
+        "#91A6A0"
+    ],
+    "background": "#151C2B",
+    "foreground": "#E8EDF3",
+    "tableAccent": "#80A9C9",
+    "visualStyles": {
+        "*": {
+            "*": {
+                "title": [
+                    {
+                        "show": true,
+                        "fontFamily": "Segoe UI",
+                        "fontSize": 12,
+                        "color": {
+                            "solid": {
+                                "color": "#E8EDF3"
+                            }
+                        }
+                    }
+                ],
+                "labels": [
+                    {
+                        "fontFamily": "Segoe UI",
+                        "color": {
+                            "solid": {
+                                "color": "#B8C4D3"
+                            }
+                        }
+                    }
+                ],
+                "border": [
+                    {
+                        "show": false
+                    }
+                ]
+            }
+        },
+        "lineChart": {
+            "*": {
+                "categoryAxis": [
+                    {
+                        "labelColor": {
+                            "solid": {
+                                "color": "#AEBBCD"
+                            }
+                        },
+                        "titleColor": {
+                            "solid": {
+                                "color": "#AEBBCD"
+                            }
+                        },
+                        "gridlineColor": {
+                            "solid": {
+                                "color": "#354255"
+                            }
+                        }
+                    }
+                ],
+                "valueAxis": [
+                    {
+                        "labelColor": {
+                            "solid": {
+                                "color": "#AEBBCD"
+                            }
+                        },
+                        "titleColor": {
+                            "solid": {
+                                "color": "#AEBBCD"
+                            }
+                        },
+                        "gridlineColor": {
+                            "solid": {
+                                "color": "#354255"
+                            }
+                        }
+                    }
+                ],
+                "legend": [
+                    {
+                        "show": true,
+                        "fontFamily": "Segoe UI",
+                        "labelColor": {
+                            "solid": {
+                                "color": "#D5DDE7"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

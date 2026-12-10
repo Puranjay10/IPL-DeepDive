@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "d784681d62114c3785f9",
+  "position": {
+    "x": 36,
+    "y": 145,
+    "z": 3,
+    "height": 112,
+    "width": 288
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics matchup_intelligence"
+                    }
+                  },
+                  "Property": "Total Matchups"
+                }
+              },
+              "queryRef": "ipl_analytics matchup_intelligence.Total Matchups",
+              "nativeQueryRef": "Total Matchups",
+              "displayName": "Total Matchups"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

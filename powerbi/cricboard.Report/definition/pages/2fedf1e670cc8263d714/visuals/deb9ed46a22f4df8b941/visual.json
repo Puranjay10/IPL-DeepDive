@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "deb9ed46a22f4df8b941",
+  "position": {
+    "x": 1586,
+    "y": 145,
+    "z": 8,
+    "height": 112,
+    "width": 288
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ipl_analytics matchup_intelligence"
+                    }
+                  },
+                  "Property": "Matchup Strike Rate"
+                }
+              },
+              "queryRef": "ipl_analytics matchup_intelligence.Matchup Strike Rate",
+              "nativeQueryRef": "Matchup Strike Rate",
+              "displayName": "Matchup Strike Rate"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
