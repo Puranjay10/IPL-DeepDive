@@ -6,7 +6,7 @@ The project transforms ball-by-ball cricket data into structured analytical data
 
 ## Live Dashboard
 
-**[Explore the IPL DeepDive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYmU0OWY2Y2MtMTU5Yi00YWQ4LTk1NDYtODFmYjY5NWI2ZDA2IiwidCI6IjU3NTM3Yjk2LTYyY2YtNGQ2MC05NmQ3LWM2NmQzYWJjYmFlMyJ9)**
+**[Explore the IPL DeepDive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYmU0OWY2Y2MtMTU5Yi00YWQ4LTk1NDYtODFmYjY5NWI2ZDA2IiwidCI6IjU3NTM3Yjk2LTYyY2YtNGQ2MC05NmQ3LWM2NmQzYWJjYmFlMyJ9&pageName=07b995dc1259b1cf761c)**
 
 ## Project Highlights
 
