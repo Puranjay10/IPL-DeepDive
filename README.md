@@ -1,12 +1,12 @@
-# IPLytics — IPL Analytics & Intelligence Dashboard
+# IPL DeepDive— IPL Analytics & Intelligence Dashboard
 
-**IPLytics** is an end-to-end cricket analytics project focused on exploring Indian Premier League (IPL) data using Python, MySQL, and Power BI.
+**IPL DeepDive** is an end-to-end cricket analytics project focused on exploring Indian Premier League (IPL) data using Python, MySQL, and Power BI.
 
 The project transforms ball-by-ball cricket data into structured analytical datasets and interactive dashboards, providing insights into batting and bowling performance, player matchups, team performance, and venue trends.
 
 ## Live Dashboard
 
-**[Explore the IPLytics Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYmU0OWY2Y2MtMTU5Yi00YWQ4LTk1NDYtODFmYjY5NWI2ZDA2IiwidCI6IjU3NTM3Yjk2LTYyY2YtNGQ2MC05NmQ3LWM2NmQzYWJjYmFlMyJ9)**
+**[Explore the IPL DeepDive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiYmU0OWY2Y2MtMTU5Yi00YWQ4LTk1NDYtODFmYjY5NWI2ZDA2IiwidCI6IjU3NTM3Yjk2LTYyY2YtNGQ2MC05NmQ3LWM2NmQzYWJjYmFlMyJ9)**
 
 ## Project Highlights
 
@@ -20,27 +20,39 @@ The project transforms ball-by-ball cricket data into structured analytical data
 
 ## Dashboard Preview
 
-IPLytics includes seven interactive Power BI pages covering different dimensions of IPL analytics.
+IPL DeepDive goes beyond conventional cricket dashboards that primarily display scores, rankings, and basic statistics. It is designed as a multi-dimensional IPL analytics platform, with each of its seven pages exploring a distinct aspect of the game.
+
+Rather than presenting isolated numbers, the dashboard connects player performance, batting and bowling patterns, tactical matchups, team strategies, and venue conditions to uncover deeper insights from ball-by-ball data.
+
+Each page serves a different analytical purpose, offering a combination of performance indicators, comparative analysis, player-level breakdowns, and interactive visualizations.
 
 ### 1. IPL Analytics Overview
+A high-level view of the league, bringing together key performance indicators, season trends, and overall competition insights.
 ![IPL Analytics Overview](docs/images/01-ipl-overview.png)
 
 ### 2. Batting Intelligence
+Explores batting performance through run-scoring patterns, strike rates, consistency, boundary contribution, and player comparisons.
 ![Batting Intelligence](docs/images/02-batting-intelligence.png)
 
 ### 3. Bowling Intelligence
+Examines bowling effectiveness through economy, wickets, averages, phase-wise performance, and bowler comparisons.
 ![Bowling Intelligence](docs/images/03-bowling-intelligence.png)
 
 ### 4. Matchup Intelligence
+Investigates player-versus-player performance to understand how individual batters and bowlers perform against specific opponents.
 ![Matchup Intelligence](docs/images/04-matchup-intelligence.png)
 
 ### 5. Team & Venue Intelligence
+ Studies team performance, win percentages, batting-first versus chasing trends, and venue-specific scoring patterns.
 ![Team and Venue Intelligence](docs/images/05-team-venue-intelligence.png)
 
 ### 6. Batting vs Bowling Styles
+Analyses batter performance against different bowling styles, including right-arm and left-arm pace, leg-spin, off-spin, left-arm orthodox, and left-arm wrist-spin.
 ![Batting vs Bowling Styles](docs/images/06-batting-vs-bowling-styles.png)
 
 ### 7. Bowling vs Batter Hand
+Compares bowling performance against left-handed and right-handed batters to identify differences in bowling effectiveness.
+
 ![Bowling vs Batter Hand](docs/images/07-bowling-vs-batter-hand.png)
 
 ## Technology Stack
@@ -68,7 +80,7 @@ The project follows a structured data-processing workflow:
 ## Repository Structure
 
 ```text
-IPLytics/
+IPL-DeepDive/
 │
 ├── data/
 │   ├── processed/          # Processed analytical datasets
