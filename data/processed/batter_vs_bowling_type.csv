@@ -228,7 +228,7 @@ AM Rahane,Left-arm wrist-spin,74.0,81.0,6.0,6,91.35802469135803,12.3333333333333
 AM Rahane,Leg-spin,707.0,571.0,29.0,27,123.81786339754817,24.379310344827587
 AM Rahane,Off-spin,379.0,310.0,16.0,21,122.25806451612904,23.6875
 AM Rahane,Right-arm pace,2620.0,2066.0,72.0,133,126.81510164569215,36.388888888888886
-AM Rahane,Unknown,5.0,2.0,0.0,1,250.0,
+AM Rahane,Left-arm orthodox,5.0,2.0,0.0,1,250.0,
 AN Ahmed,Left-arm orthodox,3.0,2.0,0.0,1,150.0,
 AN Ahmed,Left-arm pace,8.0,8.0,0.0,3,100.0,
 AN Ahmed,Off-spin,7.0,7.0,0.0,2,100.0,
@@ -2098,7 +2098,7 @@ R Dravid,Left-arm pace,272.0,224.0,8.0,16,121.42857142857143,34.0
 R Dravid,Leg-spin,142.0,131.0,4.0,8,108.3969465648855,35.5
 R Dravid,Off-spin,229.0,205.0,11.0,18,111.70731707317073,20.818181818181817
 R Dravid,Right-arm pace,1134.0,996.0,40.0,73,113.855421686747,28.35
-R Dravid,Unknown,6.0,4.0,0.0,1,150.0,
+R Dravid,Left-arm orthodox,6.0,4.0,0.0,1,150.0,
 R McLaren,Left-arm orthodox,10.0,14.0,0.0,3,71.42857142857143,
 R McLaren,Left-arm pace,31.0,32.0,2.0,6,96.875,15.5
 R McLaren,Leg-spin,26.0,23.0,1.0,3,113.04347826086956,26.0
