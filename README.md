@@ -27,33 +27,46 @@ Rather than presenting isolated numbers, the dashboard connects player performan
 Each page serves a different analytical purpose, offering a combination of performance indicators, comparative analysis, player-level breakdowns, and interactive visualizations.
 
 ### 1. IPL Analytics Overview
+
 A high-level view of the league, bringing together key performance indicators, season trends, and overall competition insights.
-![IPL Analytics Overview](docs/images/01-ipl-overview.png)
+
+<img src="docs/images/01-ipl-overview.png" alt="IPL Analytics Overview" width="700">
 
 ### 2. Batting Intelligence
+
 Explores batting performance through run-scoring patterns, strike rates, consistency, boundary contribution, and player comparisons.
-![Batting Intelligence](docs/images/02-batting-intelligence.png)
+
+<img src="docs/images/02-batting-intelligence.png" alt="Batting Intelligence" width="700">
 
 ### 3. Bowling Intelligence
+
 Examines bowling effectiveness through economy, wickets, averages, phase-wise performance, and bowler comparisons.
-![Bowling Intelligence](docs/images/03-bowling-intelligence.png)
+
+<img src="docs/images/03-bowling-intelligence.png" alt="Bowling Intelligence" width="700">
 
 ### 4. Matchup Intelligence
+
 Investigates player-versus-player performance to understand how individual batters and bowlers perform against specific opponents.
-![Matchup Intelligence](docs/images/04-matchup-intelligence.png)
+
+<img src="docs/images/04-matchup-intelligence.png" alt="Matchup Intelligence" width="700">
 
 ### 5. Team & Venue Intelligence
- Studies team performance, win percentages, batting-first versus chasing trends, and venue-specific scoring patterns.
-![Team and Venue Intelligence](docs/images/05-team-venue-intelligence.png)
+
+Studies team performance, win percentages, batting-first versus chasing trends, and venue-specific scoring patterns.
+
+<img src="docs/images/05-team-venue-intelligence.png" alt="Team and Venue Intelligence" width="700">
 
 ### 6. Batting vs Bowling Styles
+
 Analyses batter performance against different bowling styles, including right-arm and left-arm pace, leg-spin, off-spin, left-arm orthodox, and left-arm wrist-spin.
-![Batting vs Bowling Styles](docs/images/06-batting-vs-bowling-styles.png)
+
+<img src="docs/images/06-batting-vs-bowling-styles.png" alt="Batting vs Bowling Styles" width="700">
 
 ### 7. Bowling vs Batter Hand
+
 Compares bowling performance against left-handed and right-handed batters to identify differences in bowling effectiveness.
 
-![Bowling vs Batter Hand](docs/images/07-bowling-vs-batter-hand.png)
+<img src="docs/images/07-bowling-vs-batter-hand.png" alt="Bowling vs Batter Hand" width="700">
 
 ## Technology Stack
 
